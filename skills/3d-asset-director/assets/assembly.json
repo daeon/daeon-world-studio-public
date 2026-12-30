@@ -1,0 +1,24 @@
+{
+  "format": "assembly-2",
+  "units": "m",
+  "source": "Original signal post. All dimensions are design choices.",
+  "parameters": {
+    "height": {"value": 0.8, "min": 0.4, "max": 1.6},
+    "sides": {"value": 24, "min": 8, "max": 64}
+  },
+  "budget": 900,
+  "parts": [
+    {"id":"Base","shape":{"kind":"box","size":[0.6,0.08,0.55]},"rgb":[0.04,0.06,0.09]},
+    {"id":"Tower","parent":"Base","at":[0,0.08,0],
+     "shape":{"kind":"lathe","sides":"$sides","profile":[[0,0.24],[0.08,0.24],[{"param":"height","scale":0.75},0.13],["$height",0.15]]},
+     "dimensions":[0.48,"$height",0.48],"rgb":[0.015,0.27,0.23],"metal":0.32,"rough":0.44},
+    {"id":"Mount","parent":"Tower","at":[0,"$height",0]},
+    {"id":"Lens","parent":"Mount","shape":{"kind":"lathe","sides":"$sides","profile":[[0,0.15],[0.17,0.15],[0.21,0.06]]},"rgb":[0.95,0.31,0.03],"rough":0.18},
+    {"id":"Pointer","parent":"Lens","at":[0,0.02,0.2],"shape":{"kind":"box","size":[0.05,0.03,0.12]},"rgb":[0.85,0.42,0.08],"metal":0.7}
+  ],
+  "constraints": [
+    {"kind":"gap","axis":"y","a":"Base","b":"Tower","min":0,"max":0},
+    {"kind":"gap","axis":"y","a":"Tower","b":"Lens","min":0,"max":0},
+    {"kind":"distance","a":"Mount","b":"Lens","min":0,"max":0.0001}
+  ]
+}

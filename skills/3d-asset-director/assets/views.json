@@ -1,0 +1,10 @@
+{
+  "views":{
+    "front":{"origin_px":[300,600],"baseline_px":[[300,600],[300,200]],"length_m":0.8,
+             "points_px":{"Mount":[300,160],"Pointer":[300,150]}},
+    "side":{"origin_px":[300,600],"baseline_px":[[300,600],[300,200]],"length_m":0.8,
+             "points_px":{"Mount":[300,160],"Pointer":[200,150]}},
+    "top":{"origin_px":[300,300],"baseline_px":[[100,300],[500,300]],"length_m":0.8,
+           "points_px":{"Mount":[300,300],"Pointer":[300,400]}}
+  }
+}

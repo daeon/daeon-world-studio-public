@@ -1,0 +1,62 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "Daeon"
+  },
+  "description": "Design, build and verify living worlds, games, simulations and interactive experiences with eight coordinated craft studios.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Developer Tools",
+        "composerIcon": "./assets/studio.png",
+        "defaultPrompt": [
+          "Plan one memorable world interaction, choose the right specialists, and define how to test that it works.",
+          "Improve my game's mobile controls and tutorial without breaking its existing gameplay.",
+          "Review this 3D scene for realism, clarity and performance. Show the smallest high-impact experiment."
+        ],
+        "developerName": "Daeon",
+        "displayName": "Daeon World Studio",
+        "logo": "./assets/studio.png",
+        "longDescription": "Daeon World Studio is a practical creative-engineering toolkit for game developers, worldbuilders and interactive designers. Start with one player-facing outcome, select the smallest useful specialist team, and improve the project through concrete comparisons rather than generic checklists.\n\nEight studios cover world architecture, environments and storytelling, gameplay and simulation, 3D assets, rendering and materials, sound, player experience, and independent verification. Thirty-two specialist playbooks and 78 focused capability guides connect decisions to implementation experiments and review.\n\nUse it to diagnose a camera or controls problem, plan a photorealistic landscape, design meaningful environmental audio, build a tutorial, or compare a scene against an unaffected control. Optional local Python and Node utilities inspect routing, replay, simulation and presentation behavior. The public core contains the Shader Atlas index and local mathematical kernels; the separately reviewed media and offline upstream shader snapshot are not bundled.\n\nThe plugin provides instructions and optional project tools, not a standalone game engine or a guarantee of photorealism, physical-device frame rate or user outcomes. It uses the assistant's existing execution tools and permissions, if available.",
+        "shortDescription": "Build worlds with judgment"
+      },
+      "review": {
+        "prompts": [
+          "Help me turn a calm exploration concept into a playable browser world. Start with what visitors should be able to predict and verify.",
+          "My mobile player loses steering after closing the pause menu. Inspect the input and camera path and suggest a minimal regression test.",
+          "The world looks flat even at high resolution. Diagnose which materials, lighting or silhouettes matter before increasing resolution.",
+          "Design a soundscape in which sound helps players understand changes in the world, not just background decoration.",
+          "Design an optional interactive tutorial for a first-time flight player. Ensure progress comes from accepted actions, not UI clicks.",
+          "Compare a simulation fixture and a physical phone performance claim. Explain what evidence is missing and how to measure it.",
+          "I have only a screenshot and no runtime. Tell me what you can assess and what must remain unverified."
+        ],
+        "commerce": false,
+        "commerce_description": "The plugin is free and includes no purchase, subscription or payment feature."
+      },
+      "publication": {
+        "release_notes": "Public core candidate based on 6.5.0: eight coordinated studios, Player Experience Studio, 78 focused capabilities, local Simulation Lab, changed-place traversal, route memory and evidence-aware verification. Preview package excludes separately reviewed upstream shader sources and reference imagery.",
+        "countries": []
+      }
+    }
+  },
+  "name": "daeon-game-studio",
+  "version": "6.5.0",
+  "keywords": [
+    "game development",
+    "worldbuilding",
+    "interactive art",
+    "simulation",
+    "3D graphics",
+    "game design",
+    "rendering",
+    "UI UX",
+    "game audio",
+    "procedural generation",
+    "performance",
+    "playtesting",
+    "agent skills"
+  ]
+}

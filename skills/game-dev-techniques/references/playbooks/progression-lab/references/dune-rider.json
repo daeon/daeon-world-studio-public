@@ -1,0 +1,12 @@
+{
+  "start": {},
+  "goals": ["crest-face", "cross-wash"],
+  "actions": [
+    {"id":"trace-old-ruts", "seconds":30, "give":{"parts":2}},
+    {"id":"fit-low-gear", "cost":{"parts":2}, "seconds":5},
+    {"id":"fit-long-travel", "cost":{"parts":2}, "seconds":5},
+    {"id":"find-spares-on-stock-detour", "requires":["trace-old-ruts"], "seconds":60, "give":{"parts":2}},
+    {"id":"crest-face", "requires":["fit-low-gear"], "seconds":20},
+    {"id":"cross-wash", "requires":["fit-long-travel"], "seconds":30}
+  ]
+}

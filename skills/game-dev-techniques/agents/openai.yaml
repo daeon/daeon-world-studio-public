@@ -1,0 +1,8 @@
+interface:
+  display_name: "Interaction & Simulation"
+  short_description: "Design and build host rules, physics, controls, and play"
+  default_prompt: "Use $game-dev-techniques to tune one movement or encounter rule against a matched control and verify both an intentional line and a low-effort exploit."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

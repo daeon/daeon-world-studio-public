@@ -1,0 +1,8 @@
+interface:
+  display_name: "Verification Studio"
+  short_description: "Independently verify frames, pacing, replays, and evidence"
+  default_prompt: "Use $visual-critic to independently compare a candidate build against its control on matched inputs, reporting p95/p99 spikes, first divergence, and evidence gaps."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Descent · Terrain parity</title>
+<style>
+body{margin:8vh auto;padding:0 6vw;max-width:780px;background:#101c26;color:#eef6f8;font:17px/1.5 system-ui}
+small,output{color:#86decf;font:600 14px monospace}h1{font-size:clamp(30px,6vw,54px);letter-spacing:-.045em;margin:12px 0}canvas{display:block;width:100%;background:#182d3a;border-radius:14px;margin:22px 0}button{padding:12px 17px;border:1px solid #608695;background:#173441;color:white;font:inherit;border-radius:10px;margin:6px 6px 12px 0}button:enabled{cursor:pointer}button:disabled{opacity:.5}output{display:block;line-height:1.6}b{color:#ffb47e}
+</style>
+<small>DAEON / SIMULATION LAB / 02</small><h1>Can you trust the ridge?</h1>
+<p>Compare 129 heights along a synthetic crest. The teal line shows CPU contact. <b>Orange points</b> show WebGL2 vertex heights. A quarter-metre error exceeds the 2 cm tolerance.</p>
+<canvas width="960" height="340" aria-label="Crest profile and sampled heights"></canvas>
+<output aria-live="polite">Loading the local module. Serve this directory over HTTP.</output>
+<button id="toggle" disabled>Inject crest error</button><button id="save" disabled>Save samples</button>
+<p>These samples test one shader on this browser. They say nothing about frame rate or clearance in a production game.</p>
+<script type="module">
+import {terrainGLSL,height,parity} from './descent-model.mjs'
+const $=s=>document.querySelector(s), gl=document.createElement('canvas').getContext('webgl2')
+const c=$('canvas').getContext('2d'),out=$('output'),toggle=$('#toggle'),save=$('#save')
+let fault=false,rows=[]
+const xs=Array.from({length:129},(_,i)=>i/128)
+function draw(){
+ c.clearRect(0,0,960,340)
+ const x=u=>30+900*u,y=h=>300-27*(h-4100)
+ c.strokeStyle='#86decf';c.lineWidth=5;c.beginPath()
+ for(const u of xs)c.lineTo(x(u),y(height(u,4100,4100,9)))
+ c.stroke();c.fillStyle='#ffb47e'
+ for(const [u,,,,h] of rows)c.fillRect(x(u)-2,y(h)-2,4,4)
+}
+draw()
+function run(){
+ const values=new Float32Array(xs.length)
+ gl.uniform1f(gl.getUniformLocation(program,'bias'),fault?.25:0)
+ gl.enable(gl.RASTERIZER_DISCARD);gl.beginTransformFeedback(gl.POINTS)
+ gl.drawArrays(gl.POINTS,0,xs.length);gl.endTransformFeedback();gl.disable(gl.RASTERIZER_DISCARD)
+ gl.getBufferSubData(gl.TRANSFORM_FEEDBACK_BUFFER,0,values)
+ if(gl.getError()!==gl.NO_ERROR||gl.isContextLost())throw Error('Readback unavailable')
+ rows=xs.map((u,i)=>[u,4100,4100,9,values[i]])
+ const r=parity(rows)
+ out.textContent=(r.pass?'PASS':'MISMATCH')+' · '+r.samples+' samples · maximum error '+(100*r.maxErrorM).toFixed(2)+' cm'
+ toggle.textContent=fault?'Restore crest':'Inject crest error';draw()
+}
+const program=gl?.createProgram()
+try{
+ if(!gl)throw Error('WebGL2 unavailable')
+ for(const [type,body] of [[gl.VERTEX_SHADER,terrainGLSL+`
+ uniform float bias;out float h;
+ void main(){float u=float(gl_VertexID)/128.;h=ridge(u,4100.,4100.,9.)+bias*max(0.,1.-abs(u-.5)*10.);gl_Position=vec4(0.,0.,0.,1.);}`],
+ [gl.FRAGMENT_SHADER,'out vec4 color;void main(){color=vec4(1.);}']]){
+ const s=gl.createShader(type);gl.shaderSource(s,'#version 300 es\nprecision highp float;\n'+body);gl.compileShader(s)
+ if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s))
+ gl.attachShader(program,s)
+ }
+ gl.transformFeedbackVaryings(program,['h'],gl.INTERLEAVED_ATTRIBS);gl.linkProgram(program)
+ if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program))
+ gl.useProgram(program)
+ const buffer=gl.createBuffer()
+ gl.bindBufferBase(gl.TRANSFORM_FEEDBACK_BUFFER,0,buffer)
+ gl.bufferData(gl.TRANSFORM_FEEDBACK_BUFFER,xs.length*4,gl.DYNAMIC_READ)
+ run();toggle.disabled=save.disabled=false
+ toggle.onclick=()=>{fault=!fault;try{run()}catch(e){fail(e)}}
+ save.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(rows)],{type:'application/json'}));a.download='samples.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+}catch(e){fail(e)}
+function fail(e){rows=[];draw();toggle.disabled=save.disabled=true;out.textContent='CPU profile only · '+e.message}
+</script></html>

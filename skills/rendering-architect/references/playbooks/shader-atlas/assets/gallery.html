@@ -1,0 +1,22 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Shader Atlas</title>
+<style>body{background:#0b171e;color:#f6ead2;margin:4%;font:16px system-ui}h1{font:42px Georgia;margin:0}p{color:#b6c4c6}input,button,select{background:#203038;color:inherit;border:1px solid #627879;padding:12px;border-radius:8px;font:inherit;max-width:100%;margin:4px}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;margin:20px 0}a{color:#ecc785;text-decoration:none}img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#132730;border-radius:8px}small{display:block;color:#8cc9bf}</style>
+<h1>Shader Atlas</h1><p>Studies by <a href="https://github.com/gokayfem/glsl-studies">gokayfem</a> · Search offline. Animated previews and source links use GitHub.</p>
+<input type=search aria-label="Search" placeholder="Try dune or brocade"><select aria-label="Shortlist"><option value="">All studies</option><option>desert</option><option>textile</option><option>ocean</option><option>heritage</option><option>music</option></select>
+<button id="prev">Previous</button><button id="next">Next</button><span role=status></span><main></main>
+<script>
+const rows=/*DATA*/,q=document.querySelector('input'),group=document.querySelector('select'),main=document.querySelector('main')
+let start=0
+function show(){
+ const found=rows.filter(r=>(!group.value||r.group===group.value)&&q.value.toLowerCase().trim().split(/\s+/).every(w=>(r.title+' '+r.id).toLowerCase().includes(w)))
+ main.replaceChildren()
+ for(const r of found.slice(start,start+24)){
+ const a=document.createElement('a'),img=new Image(),tag=document.createElement('small')
+ a.href=r.source;img.loading='lazy';img.alt=r.title;img.src=r.preview;tag.textContent=r.category
+ a.append(img,tag,r.title);main.append(a)
+ }
+ document.querySelector('span').textContent=(found.length?start+1:0)+'–'+Math.min(found.length,start+24)+' / '+found.length
+ prev.disabled=!start;next.disabled=start+24>=found.length
+}
+q.oninput=group.onchange=()=>{start=0;show()}
+prev.onclick=()=>{start-=24;show()};next.onclick=()=>{start+=24;show()};show()
+</script>

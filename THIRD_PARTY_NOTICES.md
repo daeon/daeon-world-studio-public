@@ -1,0 +1,4 @@
+# Third-party material
+Original Daeon World Studio material is distributed under the bundled MIT license. Some retained components carry other notices, which remain intact: see the World Taste [license](skills/rendering-architect/references/playbooks/world-taste/LICENSE) and [library license](skills/rendering-architect/references/playbooks/world-taste/assets/lib/LICENSE), and the [Sound Studio license](skills/game-audio/LICENSE). Individual source links are citations, not a grant of rights to external assets.
+
+The public preview intentionally excludes the compressed upstream GLSL snapshot and all World Taste gallery JPGs. [Photo credits](skills/rendering-architect/references/playbooks/world-taste/assets/gallery/refs/CREDITS.md) are retained as attribution and source references; external artwork remains under its own terms. No upstream snapshots or reference image are claimed as MIT-licensed project-owned work.

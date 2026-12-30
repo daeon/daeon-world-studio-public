@@ -1,0 +1,46 @@
+{
+  "basis": "schedule",
+  "required": [
+    "which gate",
+    "closing"
+  ],
+  "last_input_ms": 1850,
+  "cues": [
+    {
+      "channel": "audio",
+      "at_ms": 450,
+      "facts": [
+        "closing"
+      ]
+    },
+    {
+      "channel": "world",
+      "at_ms": 760,
+      "facts": [
+        "which gate"
+      ]
+    },
+    {
+      "channel": "hud",
+      "at_ms": 890,
+      "facts": [
+        "closing"
+      ]
+    },
+    {
+      "channel": "caption",
+      "at_ms": 1000,
+      "facts": [
+        "which gate",
+        "closing"
+      ]
+    },
+    {
+      "channel": "world",
+      "at_ms": 2020,
+      "facts": [
+        "closing"
+      ]
+    }
+  ]
+}

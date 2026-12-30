@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wind School · Daeon</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101f28;color:#fcf6e8;font:17px/1.5 system-ui,sans-serif}
+main{max-width:680px;margin:auto;padding:clamp(14px,4vw,32px)}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{color:#acd5d4;font-size:.88rem}
+h1{font:normal clamp(32px,7vw,48px) Georgia,serif;margin:12px 0}
+:lang(fa){line-height:1.75}
+button{background:#1c3440;color:inherit;border:1px solid #66838c;border-radius:12px;font:inherit;min-height:48px;cursor:pointer;padding:8px 14px}
+button:hover{border-color:white}
+button:focus-visible{outline:3px solid #fbc469;outline-offset:3px}
+button:disabled{opacity:.58;cursor:default}
+nav{margin:16px 0;direction:ltr}
+nav button{background:#ffcf82;color:#152c34;flex:1;border:0;font-weight:650;min-height:60px}
+figure{margin:0;border-radius:18px;overflow:hidden;background:#203943}
+svg{width:100%;display:block}
+figcaption{padding:12px 16px;font-size:1.1rem}
+p{margin:12px 0}
+small{display:block;margin-top:20px;color:#acd5d4}
+#note{color:#ffd497;min-height:3em}
+[hidden]{display:none}
+</style>
+<main>
+<header><span id="mark">DAEON / PLAYER LAB</span><button id="lang" lang="fa">فارسی</button></header>
+<h1 id="title">Wind School</h1>
+<figure>
+<svg viewBox="0 0 600 178" aria-hidden="true">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#86baba"/><stop offset="1" stop-color="#ffe1ab"/></linearGradient></defs>
+<rect width="600" height="178" fill="url(#sky)"/>
+<circle cx="460" cy="64" r="38" fill="#ffecbb"/>
+<path fill="#769495" d="M0 108 82 66 127 90 218 50 262 88 317 77 372 113 478 80 600 120V178H0"/>
+<path fill="#41626a" d="M0 60 70 99 107 94 244 146 318 129 388 137 518 81 600 58V178H0"/>
+<path fill="#203943" d="M0 91 66 134 145 144 202 171 394 169 459 145 550 120 600 99V178H0"/>
+<path stroke="#ffefd2" stroke-width="3" stroke-dasharray="5 6" d="M300 76v102"/>
+<g id="wind" stroke="#142f37" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M216 38h168l-16 -14m16 14-16 14M242 52h73M271 24h62"/></g>
+<path id="bird" fill="#0b202a" stroke="#f7edcf" stroke-width="1.5" d="M233 120Q270 111 296 127L300 119 304 127Q330 111 367 120Q329 124 307 139L311 148H289L293 139Q271 124 233 120Z"/>
+</svg>
+<figcaption id="condition"></figcaption>
+</figure>
+<p id="goal"></p>
+<nav id="choices"><button id="left"></button><button id="right"></button></nav>
+<p role="status" id="note"></p>
+<footer><button id="hint"></button><button id="skip"></button><button id="again"></button></footer>
+<small id="progress"></small>
+</main>
+<script type="module">
+import {tutorial} from '../../../../../game-dev-techniques/scripts/tutorial-runtime.mjs'
+const el=id=>document.getElementById(id)
+const spec={id:'crosswind',version:1,steps:[{id:'align',action:'bank',outcome:'centered'}]}
+let fa=false,run=0,seq=0,side=1,message='welcome'
+const lesson=tutorial(spec,String(run))
+const word=(en,ir)=>fa?ir:en
+function open(){
+  lesson.observe({type:'open',step:'align',run:String(run),seq:++seq,context:side===1?'east':'west'})
+}
+function start(){
+  if(!run) lesson.command('start')
+  else lesson.command('replay',String(run))
+  seq=0
+  side=1
+  message='welcome'
+  open()
+  draw()
+}
+function choose(direction){
+  if(lesson.view().status!=='active')return
+  const offset=side+direction
+  const opportunity=seq
+  message=lesson.observe({type:'resolved',step:'align',run:String(run),seq:++seq,
+    opportunity,action:'bank',outcome:'centered',success:offset===0})
+  if(lesson.view().status==='active'){
+    if(!offset)side*=-1
+    open()
+  }
+  draw()
+  if(lesson.view().status==='complete')el('again').focus()
+}
+function draw(){
+  const v=lesson.view()
+  const active=v.status==='active'
+  document.documentElement.lang=fa?'fa':'en'
+  document.documentElement.dir=fa?'rtl':'ltr'
+  el('mark').textContent=word('DAEON / PLAYER LAB','دائون / آزمایشگاه بازیکن')
+  el('title').textContent=word('Wind School','مدرسهٔ پرواز')
+  document.title=el('title').textContent+' · Daeon'
+  el('lang').lang=fa?'en':'fa'
+  el('lang').textContent=fa?'English':'فارسی'
+  el('wind').setAttribute('transform',side===1?'':'translate(600 0) scale(-1 1)')
+  el('bird').setAttribute('transform',message==='retry'?'translate('+side*90+' 0)':'')
+  el('condition').textContent=side===1?word('Wind pushes right','باد شما را به راست می‌برد'):word('Wind pushes left','باد شما را به چپ می‌برد')
+  el('goal').textContent=word('A gust moves you one lane. Bank one lane to stay on the center line.','باد شما را یک مسیر جابه‌جا می‌کند. برای ماندن روی خط وسط، یک مسیر تغییر جهت دهید.')
+  el('left').textContent=word('← Bank left','چپ')
+  el('right').textContent=word('Bank right →','راست')
+  el('choices').hidden=el('goal').hidden=el('hint').hidden=el('skip').hidden=!active
+  el('hint').textContent=v.hint===2?word('Hide hint','پنهان کردن راهنما'):v.hint?word('Show move','نمایش حرکت'):word('Hint','راهنما')
+  el('skip').textContent=word('Skip','رد کردن')
+  el('again').textContent=word('Restart','شروع دوباره')
+  const notices={
+    welcome:word('Try either direction. You can retry freely.','هر دو جهت را امتحان کنید. می‌توانید دوباره تلاش کنید.'),
+    retry:word('That doubled the drift. Try again from the center.','انحراف دو برابر شد. دوباره از وسط امتحان کنید.'),
+    practice:word('Centered. The wind just changed. Try the new gust without a hint.','روی خط ماندید. باد تغییر کرد. این بار بدون راهنما امتحان کنید.'),
+    transfer:word('Centered in a different wind without a hint.','با باد متفاوت و بدون راهنما روی خط ماندید.'),
+    skipped:word('Practice closed. Restart whenever you like.','تمرین پایان یافت. هر زمان خواستید دوباره شروع کنید.')
+  }
+  el('note').textContent=v.hint===2?el(side===1?'left':'right').textContent:v.hint?
+    word('Bank against the wind.','خلاف جهت باد حرکت کنید.'):notices[message]
+  el('progress').textContent=word('Local practice · No data saved','تمرین محلی · داده‌ای ذخیره نمی‌شود')
+}
+el('left').onclick=()=>choose(-1)
+el('right').onclick=()=>choose(1)
+el('hint').onclick=()=>{lesson.command(lesson.view().hint===2?'dismiss':'help');draw()}
+el('skip').onclick=()=>{lesson.command('skip');message='skipped';draw();el('again').focus()}
+el('again').onclick=()=>{run++;start();el('left').focus()}
+el('lang').onclick=()=>{fa=!fa;draw()}
+start()
+</script>
+</html>

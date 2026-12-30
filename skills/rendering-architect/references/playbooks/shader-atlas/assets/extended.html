@@ -1,0 +1,111 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Shader Atlas · Extended</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1114;color:#f3f0df;font:14px system-ui}header,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{border-bottom:1px solid #283337;padding:16px 4%;justify-content:space-between}h1,h2{font:30px Georgia;margin:0}small{letter-spacing:.14em;color:#a9dec9;font:12px monospace}main{display:grid;grid-template-columns:310px 1fr;max-width:1530px;margin:auto}aside,article{padding:22px;min-width:0}button,select,input{background:#192326;border:1px solid #334243;color:inherit;padding:11px;border-radius:8px;font:inherit;cursor:pointer}button:hover,button.active{background:#21423e;color:#bcf6d9}input,aside select{width:100%;margin-bottom:8px}#list{overflow:auto;height:64vh;margin-top:12px}#list button{display:block;text-align:left;width:100%;border:0;background-color:transparent;border-bottom:1px solid #233134;border-radius:0}#list button.active{background:#25413e}#list button:hover{color:#86d6be}canvas{display:block;width:100%;max-height:55vh;object-fit:contain;background:#05080a;border-radius:10px;margin:15px 0}#play{background:#eee0ae;color:#10242b}pre{overflow:auto;max-height:52vh;background:#121e21;padding:15px;color:#d0ebdd;font-size:13px}summary{cursor:pointer;padding:12px 0}p{color:#afbec1;overflow-wrap:anywhere}h2{margin-top:8px}a{color:#b7dbcc}
+@media(max-width:800px){main{display:flex;flex-direction:column}article,aside{padding:12px 16px}#list{height:130px}h1,h2{font-size:23px}button,select{padding:9px}aside{display:grid;grid-template-columns:1fr 1fr;gap:4px}#list{grid-column:1/-1;margin:0}small{font-size:11px}}
+</style>
+<header><h1>Shader Atlas</h1><small>EXTENDED　/　1,000 STUDIES</small></header>
+<main><aside><input type=search id=q placeholder="Search studies" aria-label="Search studies"><select id=cat aria-label=Collection><option value="">All collections</option></select><div id=list></div></aside>
+<article><small id=where></small><h2 id=title></h2><canvas width=480 height=360></canvas>
+<nav><button id=prev>←</button><button id=play>Play</button><button id=next>→</button><select id=res aria-label="Render width"><option>256</option><option selected>480</option><option>800</option></select><button id=save>Save GLSL</button><button id=buffer hidden>Save pass A</button></nav>
+<p id=info role=status>Unpacking local sources…</p>
+<details><summary>Fragment source</summary><pre id=code></pre></details>
+<details><summary>Credits and licences</summary><p>GLSL Studies by Gökay Aydoğan · Shader Skills © 2026 gokayfem · MIT</p><pre id=license></pre></details>
+<p>From <a href="https://github.com/gokayfem/glsl-studies">gokayfem/glsl-studies</a> · <span id=rev></span></p>
+</article></main>
+<script>
+const rows=/*ROWS*/,$=k=>document.getElementById(k),canvas=document.querySelector('canvas')
+const packed='PACKED'
+let files,defaults,items=rows,active,program,aux,targets=[],frame=0,time=1.2,playing=false,last=0,gl,job
+const group=p=>p.startsWith('showcases/')?'showcases / '+p.split('/')[1]:p.split('/')[0]
+function compile(src){
+ const p=gl.createProgram()
+ for(const [type,s] of [[gl.VERTEX_SHADER,'#version 300 es\nvoid main(){gl_Position=vec4(vec2((gl_VertexID<<1)&2,gl_VertexID&2)*2.-1.,0.,1.);}'],[gl.FRAGMENT_SHADER,src]]){
+ const sh=gl.createShader(type);gl.shaderSource(sh,s);gl.compileShader(sh);gl.attachShader(p,sh);gl.deleteShader(sh)
+ }
+ gl.linkProgram(p)
+ if(!gl.getProgramParameter(p,gl.LINK_STATUS)){const msg=gl.getProgramInfoLog(p);gl.deleteProgram(p);throw Error(msg)}
+ const u={}
+ for(let i=0;i<gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i++){const {name,type}=gl.getActiveUniform(p,i);u[name]=[gl.getUniformLocation(p,name),type]}
+ return {p,u}
+}
+function pass(obj,dest,tex){
+ const w=dest?256:canvas.width,h=dest?256:canvas.height
+ gl.bindFramebuffer(gl.FRAMEBUFFER,dest?.f||null);gl.viewport(0,0,w,h);gl.useProgram(obj.p);gl.bindTexture(gl.TEXTURE_2D,tex?.t||null)
+ const data={...defaults[active[2]],uLoop:1,uTime:time%3,uResolution:[w,h],iResolution:[w,h,1],iTime:time,iTimeDelta:1/30,iFrameRate:30,iFrame:frame}
+ for(const [key,v] of Object.entries(data)){
+ if(!obj.u[key])continue
+ const [l,type]=obj.u[key]
+ if(type===gl.FLOAT_VEC3)gl.uniform3fv(l,v)
+ else if(type===gl.FLOAT_VEC2)gl.uniform2fv(l,v)
+ else if(type===gl.FLOAT)gl.uniform1f(l,v)
+ else gl.uniform1i(l,v)
+ }
+ gl.drawArrays(gl.TRIANGLES,0,3)
+}
+function draw(){
+ if(aux){pass(aux,targets[1],targets[0]);targets.reverse()}
+ pass(program,null,targets[0]);frame++
+}
+function pause(){playing=false;$('play').textContent='Play';cancelAnimationFrame(job)}
+function loop(ms){if(!playing)return;if(ms-last>=32){time+=Math.min(.1,(ms-last)/1000);last=ms;draw()}job=requestAnimationFrame(loop)}
+function render(){
+ if(!gl){$('info').textContent='WebGL2 unavailable. Source and export still work.';return}
+ try{
+ for(const x of [program,aux])if(x)gl.deleteProgram(x.p)
+ for(const x of targets){gl.deleteFramebuffer(x.f);gl.deleteTexture(x.t)}
+ targets=[];aux=program=null;frame=0;time=1.2
+ canvas.width=+$('res').value;canvas.height=canvas.width*(active[2].startsWith('showcases/')?9/16:.75)
+ const extra=files[active[2].replace('.glsl','-buffer-a.glsl')]
+ if(extra){
+ if(!gl.getExtension('EXT_color_buffer_float'))throw Error('Float targets required for this study')
+ aux=compile(extra)
+ for(let i=0;i<2;i++){
+ const f=gl.createFramebuffer(),t=gl.createTexture();targets.push({f,t});gl.bindTexture(gl.TEXTURE_2D,t)
+ gl.texStorage2D(gl.TEXTURE_2D,1,gl.RGBA32F,256,256)
+ for(const k of [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER])gl.texParameteri(gl.TEXTURE_2D,k,gl.NEAREST)
+ gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,t,0)
+ if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error('Incomplete target')
+ }}
+ program=compile(files[active[2]])
+ for(let i=0;i<(aux?12:1);i++)draw()
+ $('info').textContent=canvas.width+' × '+canvas.height+' · '+active[2]
+ }catch(e){$('info').textContent=e.message;program=null}
+}
+function choose(item){
+ if(!item)return
+ pause();active=item
+ $('code').textContent=files[item[2]];$('title').textContent=item[0]
+ $('where').textContent=group(item[2]).toUpperCase()+'　/　'+(items.indexOf(item)+1)+' OF '+items.length
+ $('buffer').hidden=!files[item[2].replace('.glsl','-buffer-a.glsl')]
+ document.querySelector('#list .active')?.classList.remove('active')
+ const btn=$('list').children[items.indexOf(item)];btn.classList.add('active')
+ if(btn.offsetTop<$('list').scrollTop||btn.offsetTop+btn.offsetHeight>$('list').scrollTop+$('list').clientHeight)$('list').scrollTop=btn.offsetTop
+ render()
+}
+function filter(){
+ pause();items=rows.filter(([title,,p])=>(!$('cat').value||group(p)===$('cat').value)&&$('q').value.toLowerCase().split(/\s+/).every(w=>(title+' '+p).toLowerCase().includes(w)))
+ $('list').replaceChildren()
+ for(const item of items){let b=document.createElement('button');b.textContent=item[0];b.onclick=()=>choose(item);$('list').append(b)}
+ if(!items.length)$('list').textContent='No matches'
+ $("where").textContent=items.length+' RESULTS · SELECT A STUDY'
+}
+function save(path){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([files[path]],{type:'text/plain'}));a.download=path.split('/').pop();a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+async function init(){
+ const stream=new Blob([Uint8Array.from(atob(packed),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('gzip'))
+ const data=await new Response(stream).json();files=data.files;defaults=data.defaults
+ $('license').textContent=[files.LICENSE,files['THIRD_PARTY_NOTICES.md'],files['credit.md']].join('\n')
+ $('rev').textContent=data.revision.slice(0,12)
+ gl=canvas.getContext('webgl2',{preserveDrawingBuffer:true})
+ for(const g of [...new Set(rows.map(r=>group(r[2])))].sort())$('cat').add(new Option(g,g))
+ $('list').style.position='relative'
+ $('q').oninput=$('cat').onchange=filter
+ $('res').onchange=()=>{pause();render()}
+ $('play').onclick=()=>{if(playing)return pause();if(program){playing=true;last=performance.now();$('play').textContent='Pause';job=requestAnimationFrame(loop)}}
+ $('prev').onclick=()=>choose(items[(items.indexOf(active)+items.length-1)%items.length])
+ $('next').onclick=()=>choose(items[(items.indexOf(active)+1)%items.length])
+ $('save').onclick=()=>save(active[2]);$('buffer').onclick=()=>save(active[2].replace('.glsl','-buffer-a.glsl'))
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()})
+ filter();choose(rows[624])
+}
+init().catch(e=>$('info').textContent=e.message)
+</script></html>

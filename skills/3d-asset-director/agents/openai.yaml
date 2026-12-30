@@ -1,0 +1,8 @@
+interface:
+  display_name: "Asset Studio"
+  short_description: "Construct geometry, rigs, procedural forms, splats, and bakes"
+  default_prompt: "Use $3d-asset-director to inspect one mesh, collision proxy, or rig candidate against its editable source and verify silhouette and clearance before export."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

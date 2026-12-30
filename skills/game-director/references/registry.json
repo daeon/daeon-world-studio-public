@@ -1,0 +1,157 @@
+{
+  "world": [
+    "world-director",
+    "scene",
+    "Scene brief, playable views, visual priorities and integrated art review"
+  ],
+  "art": [
+    "world-taste",
+    "scene",
+    "Reference targets, scale, framing and controlled captures"
+  ],
+  "story": [
+    "imminence",
+    "scene",
+    "Narrative transition rules, ordered choice memory and reveal cues for the host"
+  ],
+  "progression": [
+    "progression-lab",
+    "play",
+    "Qualifying events, rewards, trade-offs and persistence policy"
+  ],
+  "runtime": [
+    "game-dev-techniques",
+    "play",
+    "Authoritative game time, controls, simulation, events, transactions and saves"
+  ],
+  "simulation": [
+    "simulation-architect",
+    "simulation",
+    "Causal model, event lifetime, field updates, invariants and reproducible controls"
+  ],
+  "performance": [
+    "performance-director",
+    "performance",
+    "Measured budgets, quality adaptation, recovery and gameplay parity checks"
+  ],
+  "form": [
+    "morphogenesis",
+    "scene",
+    "Individual shape recipe, anchors, growth and deformation math"
+  ],
+  "asset": [
+    "3d-asset-director",
+    "asset",
+    "Assembly, rig, mounts, collision proxies and levels of detail"
+  ],
+  "bake": [
+    "blender-texture-bake",
+    "asset",
+    "Painted colour projection to an approved UV map and coverage report"
+  ],
+  "audio": [
+    "game-audio",
+    "audio",
+    "Cue mapping, audio assets, variations, mixing and playback rules"
+  ],
+  "shader": [
+    "shader-atlas",
+    "scene",
+    "Material and shader functions, coordinate spaces, displacement bounds, cost and fallback"
+  ],
+  "gpu": [
+    "procedural-webgpu",
+    "gpu",
+    "Procedural GPU execution, buffers, instance stability and profile"
+  ],
+  "environment": [
+    "living-worlds",
+    "scene",
+    "Environmental lighting, visual weather and spatial placement of existing ambient sounds"
+  ],
+  "perception": [
+    "perception-director",
+    "view",
+    "View response, occlusion, accessibility and reset tests with unchanged input"
+  ],
+  "critique": [
+    "visual-critic",
+    "review",
+    "Read-only visual verdict on matched views, holds, defects and retests"
+  ],
+  "splat": [
+    "gaussian-splat-director",
+    "representation",
+    "Representation choice, coverage and compositing limits, fallback and checks across moving views"
+  ],
+  "motion": [
+    "motion-biomechanics-director",
+    "motion",
+    "Anatomical pose, force phase, support constraints and a matched motion comparison"
+  ],
+  "encounter": [
+    "encounter-director",
+    "play",
+    "Pacing policy, legal entry conditions, recovery and pressure controls"
+  ],
+  "replay": [
+    "replay-verification-director",
+    "verification",
+    "Recorded conditions, checkpoints, first divergence and claim boundaries"
+  ],
+  "causality": [
+    "environmental-causality",
+    "simulation",
+    "Source, justified consequences, affected boundaries, release and a negative control"
+  ],
+  "rendering": [
+    "rendering-architect",
+    "rendering",
+    "Pass order, spaces, history lifetime, cheaper alternative and supported device path"
+  ],
+  "geo": [
+    "geospatial-world-director",
+    "geometry",
+    "Geographic frame, evidence, uncertainty and contact checks"
+  ],
+  "streaming": [
+    "world-streaming-director",
+    "stream",
+    "Residency policy, transitions, cancellation and warm/cold traces"
+  ],
+  "atmosphere": [
+    "atmospheric-simulation-director",
+    "simulation",
+    "Field units, causes, sampling time, bounds and reversal tests"
+  ],
+  "cinematography": [
+    "cinematography-director",
+    "scene",
+    "Shot purpose, framing, capture, exit state and playback checks"
+  ],
+  "embodiment": [
+    "embodiment-director",
+    "motion",
+    "Judge how controls, contact, body, sound and view combine into a physical experience"
+  ],
+  "memory": [
+    "material-memory-director",
+    "simulation",
+    "Decide what a material retains after contact, how it recovers and who can read it"
+  ],
+  "everyday": [
+    "everyday-life-director",
+    "simulation",
+    "Shape ordinary routines, social awareness, interruption and resumption in an inhabited place"
+  ],
+  "intrinsic": [
+    "intrinsic-play-director",
+    "play",
+    "Find voluntary experimentation, free exploration and mastery independent of rewards"
+  ],
+  "interface": [
+    "ui-ux-director",
+    "interface",
+    "Visitor journey, diegetic controls, semantic fallback, navigation, onboarding lesson and usability evidence"
+  ]
+}

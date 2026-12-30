@@ -1,0 +1,8 @@
+{
+  "topKmh": 50.4,
+  "gravity": 1,
+  "readoutScale": 1,
+  "streetMask": "curb-91",
+  "wetness": 0.25,
+  "voiceLocale": "fa-IR"
+}

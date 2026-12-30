@@ -1,0 +1,17 @@
+{
+  "goal": "Make the loaded stroke and rising air easier to read on the existing Iran flight model.",
+  "keys": ["motion", "splat"],
+  "mode": "test",
+  "lead": "World Architect",
+  "outcomes": {
+    "A loaded wing, a recovering wing and a tucked wing have distinct silhouettes": ["motion"],
+    "Airflow reads during a bank without obscuring the wingtips or altering the flight path": ["splat", "motion"]
+  },
+  "fields": [
+    {"id":"flight","class":"state","writer":"host","readers":["motion","splat"],"contract":"Fixed tick, position in metres, bank in radians, unwrapped beat in cycles, normalized effort and local wind in m/s. Discard stale samples on recovery."}
+  ],
+  "checks": {
+    "motion": "Replay the same climb and bank. Compare shoulder, wrist and tip timing with the existing stroke and an idle glide. Verify that pose changes preserve energy.",
+    "splat": "Compare the smallest working airflow cue against the existing one at a fixed flight tick and through a hard turn. Remove it if it costs visibility or obscures landing. Repeat without effects and verify identical position and reserve."
+  }
+}

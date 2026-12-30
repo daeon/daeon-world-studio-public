@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ridge crossing · Daeon Simulation Lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101b20;color:#f8f5e8;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1120px;margin:3vh auto;padding:0 4vw}header,section{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+small,output{font:13px/1.5 monospace;color:#a9d2c3}h1{font-size:clamp(24px,4vw,45px);letter-spacing:-.045em;margin:.1em 0 .45em}
+canvas{display:block;width:100%;aspect-ratio:16/9;background:#223943}button,select{font:inherit;border:1px solid #57817d;border-radius:4px;background:#1c3036;color:inherit;padding:.55em .85em}
+button{background:#caebce;color:#123334;min-width:90px}input{width:100%;margin:20px 0;accent-color:#b4dbbd}output{display:block;margin-top:16px}
+</style>
+<main><header><div><small>DAEON / SIMULATION LAB</small><h1>Ridge crossing</h1></div><small id="device">Preparing renderer…</small></header>
+<canvas width="960" height="540" aria-label="A mountain trail with walkers and an approaching shower"></canvas>
+<input type="range" min="0" max="600" value="0" aria-label="Route tick">
+<section><button id="play">Play</button><label>View <select id="view"><option>trail</option><option>ridge</option><option>reverse</option></select></label>
+<label>Detail <select id="tier"><option>high</option><option>medium</option><option>low</option></select></label>
+<label>Sky <select id="sky"><option>front</option><option>clear</option></select></label></section>
+<output id="report"></output></main><script type="module" src="./ridge.mjs"></script></html>

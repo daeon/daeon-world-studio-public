@@ -1,0 +1,2934 @@
+{
+  "schema_version": 2,
+  "decision_order": [
+    "world",
+    "art",
+    "story",
+    "progression",
+    "runtime",
+    "simulation",
+    "performance",
+    "form",
+    "asset",
+    "bake",
+    "audio",
+    "shader",
+    "gpu",
+    "environment",
+    "perception",
+    "critique",
+    "splat",
+    "motion",
+    "encounter",
+    "replay",
+    "causality",
+    "rendering",
+    "geo",
+    "streaming",
+    "atmosphere",
+    "cinematography",
+    "embodiment",
+    "memory",
+    "everyday",
+    "intrinsic",
+    "interface"
+  ],
+  "roles": {
+    "3d-asset-director": {
+      "identity": {
+        "title": "3D Asset Studio",
+        "codename": "3D Asset Director",
+        "when": "Change geometry, UV layout, joints, collision proxies or export",
+        "skip": "Approved geometry needs only paint projection. Use bake in this skill.",
+        "guide": "3d-asset-director/PLAYBOOK.md",
+        "aliases": [
+          "Asset Studio"
+        ]
+      },
+      "decision": {
+        "key": "asset",
+        "domain": "asset",
+        "deliverable": "Assembly, rig, mounts, collision proxies and levels of detail"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "3d-asset-director"
+    },
+    "world-taste": {
+      "identity": {
+        "title": "World Taste",
+        "codename": "World Taste",
+        "aliases": [
+          "Visual Design Critic"
+        ],
+        "when": "Set a reference target, calibrate framing, or prepare controlled visual comparisons",
+        "skip": "For a verdict on an integrated build choose Visual Critic.",
+        "guide": "rendering-architect/references/playbooks/world-taste/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "art",
+        "domain": "scene",
+        "deliverable": "Reference targets, scale, framing and controlled captures"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "rendering-architect"
+    },
+    "shader-atlas": {
+      "identity": {
+        "title": "Shader Atlas",
+        "codename": "Shader Atlas",
+        "aliases": [
+          "Shader & Material Engineer"
+        ],
+        "when": "Develop a material, field, displacement function or shader port",
+        "skip": "Light placement or a host rendering setting suffices.",
+        "guide": "rendering-architect/references/playbooks/shader-atlas/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "shader",
+        "domain": "scene",
+        "deliverable": "Material and shader functions, coordinate spaces, displacement bounds, cost and fallback"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "rendering-architect"
+    },
+    "procedural-webgpu": {
+      "identity": {
+        "title": "Procedural Rendering",
+        "codename": "Procedural WebGPU",
+        "aliases": [
+          "GPU & Procedural Rendering Engineer"
+        ],
+        "when": "Scale a population or change buffers, scheduling or fallback",
+        "skip": "Only an individual form or material equation changes.",
+        "guide": "rendering-architect/references/playbooks/procedural-webgpu/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "gpu",
+        "domain": "gpu",
+        "deliverable": "Procedural GPU execution, buffers, instance stability and profile"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "rendering-architect"
+    },
+    "game-dev-techniques": {
+      "identity": {
+        "title": "Interaction & Simulation",
+        "codename": "Game Dev Techniques",
+        "aliases": [
+          "Gameplay Engineer",
+          "Procedural Route Director"
+        ],
+        "when": "Change controls, physics, rules, AI, host events or saves",
+        "skip": "An unchanged host signal already supplies the needed input.",
+        "guide": "game-dev-techniques/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "runtime",
+        "domain": "play",
+        "deliverable": "Authoritative game time, controls, simulation, events, transactions and saves"
+      },
+      "authority": {
+        "write_classes": [
+          "state",
+          "event",
+          "policy",
+          "view"
+        ],
+        "read_view": false
+      },
+      "studio": "game-dev-techniques"
+    },
+    "simulation-architect": {
+      "identity": {
+        "title": "Simulation Architect",
+        "codename": "Simulation Architect",
+        "when": "Define how shared events, agents or environmental fields influence each other over time",
+        "skip": "One host rule or a purely visual response to existing data suffices.",
+        "guide": "game-dev-techniques/references/playbooks/simulation-architect/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "simulation",
+        "domain": "simulation",
+        "deliverable": "Causal model, event lifetime, field updates, invariants and reproducible controls"
+      },
+      "authority": {
+        "write_classes": [
+          "policy"
+        ],
+        "read_view": false
+      },
+      "studio": "game-dev-techniques"
+    },
+    "performance-director": {
+      "identity": {
+        "title": "Performance Director",
+        "codename": "Performance Director",
+        "when": "Diagnose pacing, set memory and time budgets or adapt detail under load",
+        "skip": "An agreed GPU implementation needs no new profiling or quality policy.",
+        "guide": "visual-critic/references/playbooks/performance-director/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "performance",
+        "domain": "performance",
+        "deliverable": "Measured budgets, quality adaptation, recovery and gameplay parity checks"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "visual-critic"
+    },
+    "imminence": {
+      "identity": {
+        "title": "Imminence",
+        "codename": "Imminence",
+        "aliases": [
+          "Environmental Narrative Designer"
+        ],
+        "when": "An earlier choice, discovery or detail changes what a visitor understands",
+        "skip": "Only the price, payout or save format changes.",
+        "guide": "world-director/references/playbooks/imminence/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "story",
+        "domain": "scene",
+        "deliverable": "Narrative transition rules, ordered choice memory and reveal cues for the host"
+      },
+      "authority": {
+        "write_classes": [
+          "policy"
+        ],
+        "read_view": false
+      },
+      "studio": "world-director"
+    },
+    "game-audio": {
+      "identity": {
+        "title": "Soundscapes & Audio",
+        "codename": "Game Audio",
+        "aliases": [
+          "Game Audio Designer",
+          "Acoustic Storytelling",
+          "Sound Studio"
+        ],
+        "when": "Create or edit sound, event cues, mix or playback. Shape a soundscape through expectation, silence, interruption and return.",
+        "skip": "An existing sound only needs positioning or drives a visual.",
+        "guide": "game-audio/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "audio",
+        "domain": "audio",
+        "deliverable": "Cue mapping, audio assets, variations, mixing and playback rules"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "game-audio"
+    },
+    "progression-lab": {
+      "identity": {
+        "title": "Progression Lab",
+        "codename": "Progression Lab",
+        "aliases": [
+          "Progression & Economy Designer"
+        ],
+        "when": "Set earning, spending, permanent benefits or mastery tradeoffs",
+        "skip": "A fixed reward simply needs reliable delivery.",
+        "guide": "game-dev-techniques/references/playbooks/progression-lab/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "progression",
+        "domain": "play",
+        "deliverable": "Qualifying events, rewards, trade-offs and persistence policy"
+      },
+      "authority": {
+        "write_classes": [
+          "policy"
+        ],
+        "read_view": false
+      },
+      "studio": "game-dev-techniques"
+    },
+    "living-worlds": {
+      "identity": {
+        "title": "Living Worlds",
+        "codename": "Living Worlds",
+        "aliases": [
+          "Environment & Atmosphere Designer"
+        ],
+        "when": "Shape environmental light, visual weather and spatial placement of existing ambience",
+        "skip": "Use Cinematography Director for authored camera blocking or Perception Director for player camera response. Physical fields belong to Atmosphere or Simulation.",
+        "guide": "world-director/references/playbooks/living-worlds/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "environment",
+        "domain": "scene",
+        "deliverable": "Environmental lighting, visual weather and spatial placement of existing ambient sounds"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "world-director"
+    },
+    "morphogenesis": {
+      "identity": {
+        "title": "Morphogenesis",
+        "codename": "Morphogenesis",
+        "aliases": [
+          "Procedural Form Designer"
+        ],
+        "when": "Design the structure, terrain or deformation of a specimen",
+        "skip": "An approved specimen only needs more instances.",
+        "guide": "3d-asset-director/references/playbooks/morphogenesis/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "form",
+        "domain": "scene",
+        "deliverable": "Individual shape recipe, anchors, growth and deformation math"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "3d-asset-director"
+    },
+    "world-director": {
+      "identity": {
+        "title": "World Art Director",
+        "codename": "World Director",
+        "when": "Compose a whole scene or combine scene decisions",
+        "skip": "Only one local surface, light or model changes.",
+        "guide": "world-director/PLAYBOOK.md",
+        "aliases": [
+          "World Design"
+        ]
+      },
+      "decision": {
+        "key": "world",
+        "domain": "scene",
+        "deliverable": "Scene brief, playable views, visual priorities and integrated art review"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "world-director"
+    },
+    "blender-texture-bake": {
+      "identity": {
+        "title": "Texture Baking",
+        "codename": "Blender Texture Bake",
+        "aliases": [
+          "Texture Baking Specialist"
+        ],
+        "guide": "3d-asset-director/references/texture-baking/guide.md",
+        "when": "Project painted views onto approved Blender UVs",
+        "skip": "The issue is mesh repair, procedural channel export or lighting."
+      },
+      "decision": {
+        "key": "bake",
+        "domain": "asset",
+        "deliverable": "Painted colour projection to an approved UV map and coverage report"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "3d-asset-director"
+    },
+    "game-director": {
+      "identity": {
+        "title": "World Architect",
+        "codename": "Game Director",
+        "aliases": [
+          "Game Designer",
+          "Emotional Direction"
+        ],
+        "when": "Direct an open brief or decide across systems. Coordinate anticipation, tension, release or wonder across disciplines.",
+        "skip": "One established craft can handle the request.",
+        "guide": "game-director/PLAYBOOK.md"
+      },
+      "decision": null,
+      "authority": {
+        "write_classes": [],
+        "read_view": true
+      },
+      "studio": "game-director"
+    },
+    "perception-director": {
+      "identity": {
+        "title": "Perception Director",
+        "codename": "Perception Director",
+        "aliases": [
+          "Player Camera",
+          "Sensory Realism",
+          "Play Camera Director"
+        ],
+        "when": "Shape player framing, camera motion, adaptation, perceived impact and comfort. Coordinate body, sightlines and sensory recovery without changing the rules.",
+        "skip": "Leave game rules, input mapping and authored lighting to their owners.",
+        "guide": "ui-ux-director/references/playbooks/perception-director/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "perception",
+        "domain": "view",
+        "deliverable": "View response, occlusion, accessibility and reset tests with unchanged input"
+      },
+      "authority": {
+        "write_classes": [
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "ui-ux-director"
+    },
+    "visual-critic": {
+      "identity": {
+        "title": "Visual Critic",
+        "codename": "Visual Critic",
+        "aliases": [
+          "Visual QA",
+          "Verification Studio"
+        ],
+        "when": "Independently inspect delivered frames, transitions and legibility, then retest defects",
+        "skip": "For reference gathering alone choose World Taste. Repairs belong to the maker.",
+        "guide": "visual-critic/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "critique",
+        "domain": "review",
+        "deliverable": "Read-only visual verdict on matched views, holds, defects and retests"
+      },
+      "authority": {
+        "write_classes": [],
+        "read_view": true
+      },
+      "studio": "visual-critic"
+    },
+    "gaussian-splat-director": {
+      "identity": {
+        "title": "Gaussian Splat Director",
+        "codename": "Gaussian Splat Director",
+        "aliases": [
+          "Gaussian Splatting",
+          "3DGS",
+          "Splats"
+        ],
+        "when": "Decide whether a captured, procedural or streamed splat layer earns its place, choose coverage, compositing and fallback",
+        "skip": "A stable opaque edge or reliable contact can stay on geometry. For an agreed pass that only needs batching, choose Procedural Rendering.",
+        "guide": "3d-asset-director/references/playbooks/gaussian-splat-director/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "splat",
+        "domain": "representation",
+        "deliverable": "Representation choice, coverage and compositing limits, fallback and checks across moving views"
+      },
+      "authority": {
+        "write_classes": [
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "3d-asset-director"
+    },
+    "motion-biomechanics-director": {
+      "identity": {
+        "title": "Motion & Biomechanics Director",
+        "codename": "Motion & Biomechanics Director",
+        "aliases": [
+          "Biomechanics",
+          "Motion Director"
+        ],
+        "when": "Make gait, articulation or load transfer credible, define which phase can perform work and which parts follow",
+        "skip": "For rigid suspension or fixed joints alone, choose 3D Asset Studio. For camera discomfort with a sound pose, choose Perception Director.",
+        "guide": "game-dev-techniques/references/playbooks/motion-biomechanics-director/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "motion",
+        "domain": "motion",
+        "deliverable": "Anatomical pose, force phase, support constraints and a matched motion comparison"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "game-dev-techniques"
+    },
+    "encounter-director": {
+      "identity": {
+        "title": "Encounter Director",
+        "codename": "Encounter Director",
+        "aliases": [
+          "Encounter Pacing"
+        ],
+        "when": "Choose the pressure curve, composition, eligibility or relief between demands",
+        "skip": "A reliable schedule only needs a single AI or input repair.",
+        "guide": "game-dev-techniques/references/playbooks/encounter-director/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "encounter",
+        "domain": "play",
+        "deliverable": "Pacing policy, legal entry conditions, recovery and pressure controls"
+      },
+      "authority": {
+        "write_classes": [
+          "policy"
+        ],
+        "read_view": false
+      },
+      "studio": "game-dev-techniques"
+    },
+    "replay-verification-director": {
+      "identity": {
+        "title": "Replay & Verification Director",
+        "codename": "Replay & Verification Director",
+        "aliases": [
+          "Replay Director",
+          "Replay Verification Director"
+        ],
+        "when": "Design playback, takeover or a repeatable regression and locate where histories diverge",
+        "skip": "A static visual verdict or a saved input mapping alone suffices.",
+        "guide": "visual-critic/references/playbooks/replay-verification-director/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "replay",
+        "domain": "verification",
+        "deliverable": "Recorded conditions, checkpoints, first divergence and claim boundaries"
+      },
+      "authority": {
+        "write_classes": [
+          "policy"
+        ],
+        "read_view": true
+      },
+      "studio": "visual-critic"
+    },
+    "environmental-causality": {
+      "identity": {
+        "title": "Environmental Causality",
+        "codename": "Environmental Causality",
+        "aliases": [
+          "Environmental Causality Director"
+        ],
+        "when": "Decide what one incident should change across the environment and what stays unaffected",
+        "skip": "The desired consequence is clear and only its local implementation is in question.",
+        "guide": "world-director/references/playbooks/environmental-causality/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "causality",
+        "domain": "simulation",
+        "deliverable": "Source, justified consequences, affected boundaries, release and a negative control"
+      },
+      "authority": {
+        "write_classes": [
+          "policy"
+        ],
+        "read_view": false
+      },
+      "studio": "world-director"
+    },
+    "rendering-architect": {
+      "identity": {
+        "title": "Rendering Architect",
+        "codename": "Rendering Architect",
+        "aliases": [
+          "Render Architect",
+          "Visual Studio"
+        ],
+        "when": "Select a pipeline or resolve a defect crossing render passes and temporal history",
+        "skip": "A single material, fixed light or known buffer needs a local fix.",
+        "guide": "rendering-architect/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "rendering",
+        "domain": "rendering",
+        "deliverable": "Pass order, spaces, history lifetime, cheaper alternative and supported device path"
+      },
+      "authority": {
+        "write_classes": [
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "rendering-architect"
+    },
+    "geospatial-world-director": {
+      "identity": {
+        "title": "Geospatial World Director",
+        "codename": "Geospatial World Director",
+        "when": "Choose and verify geographic coordinates, terrain data, scale and provenance for real places.",
+        "skip": "A fictional district needs only a stronger silhouette. Use World Art Director.",
+        "guide": "world-director/references/playbooks/geospatial-world-director/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "geo",
+        "domain": "geometry",
+        "deliverable": "Geographic frame, evidence, uncertainty and contact checks"
+      },
+      "authority": {
+        "write_classes": [
+          "policy"
+        ],
+        "read_view": false
+      },
+      "studio": "world-director"
+    },
+    "world-streaming-director": {
+      "identity": {
+        "title": "World Streaming Director",
+        "codename": "World Streaming Director",
+        "when": "Choose working sets, loading order, fallbacks and eviction for moving viewpoints or streamed worlds.",
+        "skip": "Everything fits and the steady frame is slow. Start with Performance Director.",
+        "guide": "rendering-architect/references/playbooks/world-streaming-director/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "streaming",
+        "domain": "stream",
+        "deliverable": "Residency policy, transitions, cancellation and warm/cold traces"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "rendering-architect"
+    },
+    "atmospheric-simulation-director": {
+      "identity": {
+        "title": "Atmospheric Simulation Director",
+        "codename": "Atmospheric Simulation Director",
+        "when": "Design spatial weather, winds, lift, turbulence, air visibility and live or deterministic atmospheric state.",
+        "skip": "Only the hue of distant mountains changes. Use Living Worlds or Shader Atlas.",
+        "guide": "world-director/references/playbooks/atmospheric-simulation-director/PLAYBOOK.md",
+        "aliases": [
+          "Atmosphere Director"
+        ]
+      },
+      "decision": {
+        "key": "atmosphere",
+        "domain": "simulation",
+        "deliverable": "Field units, causes, sampling time, bounds and reversal tests"
+      },
+      "authority": {
+        "write_classes": [
+          "policy"
+        ],
+        "read_view": false
+      },
+      "studio": "world-director"
+    },
+    "cinematography-director": {
+      "identity": {
+        "title": "Cinematography Director",
+        "codename": "Cinematography Director",
+        "when": "Design authored shot blocking, photo modes, directed shots, camera cuts, capture and reversible transitions into and out of play.",
+        "skip": "Continuous steering comfort belongs to Perception Director.",
+        "guide": "rendering-architect/references/playbooks/cinematography-director/PLAYBOOK.md",
+        "aliases": [
+          "Cinematic Camera Director"
+        ]
+      },
+      "decision": {
+        "key": "cinematography",
+        "domain": "scene",
+        "deliverable": "Shot purpose, framing, capture, exit state and playback checks"
+      },
+      "authority": {
+        "write_classes": [
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "rendering-architect"
+    },
+    "embodiment-director": {
+      "identity": {
+        "title": "Embodiment Director",
+        "codename": "Embodiment Director",
+        "when": "Judge how controls, contact, body, sound and view combine into a physical experience",
+        "skip": "Use Motion & Biomechanics for a joint problem alone or Perception for a lens change.",
+        "guide": "game-dev-techniques/references/playbooks/embodiment-director/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "embodiment",
+        "domain": "motion",
+        "deliverable": "Judge how controls, contact, body, sound and view combine into a physical experience"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "game-dev-techniques"
+    },
+    "material-memory-director": {
+      "identity": {
+        "title": "Material Memory Director",
+        "codename": "Material Memory Director",
+        "when": "Decide what a material retains after contact, how it recovers and who can read it",
+        "skip": "Use Environmental Causality for downstream event scope or Shader Atlas for a purely visual finish.",
+        "guide": "game-dev-techniques/references/playbooks/material-memory-director/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "memory",
+        "domain": "simulation",
+        "deliverable": "Decide what a material retains after contact, how it recovers and who can read it"
+      },
+      "authority": {
+        "write_classes": [
+          "policy"
+        ],
+        "read_view": false
+      },
+      "studio": "game-dev-techniques"
+    },
+    "everyday-life-director": {
+      "identity": {
+        "title": "Everyday Life Director",
+        "codename": "Everyday Life Director",
+        "when": "Shape ordinary routines, social awareness, interruption and resumption in an inhabited place",
+        "skip": "Use Living Worlds for broad ambience or Encounter Director for intentional pressure.",
+        "guide": "world-director/references/playbooks/everyday-life-director/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "everyday",
+        "domain": "simulation",
+        "deliverable": "Shape ordinary routines, social awareness, interruption and resumption in an inhabited place"
+      },
+      "authority": {
+        "write_classes": [
+          "policy"
+        ],
+        "read_view": false
+      },
+      "studio": "world-director"
+    },
+    "intrinsic-play-director": {
+      "identity": {
+        "title": "Intrinsic Play Director",
+        "codename": "Intrinsic Play Director",
+        "when": "Find voluntary experimentation, free exploration and mastery independent of rewards",
+        "skip": "Use Progression Lab for incentives alone or Encounter Director for scheduled danger.",
+        "guide": "game-dev-techniques/references/playbooks/intrinsic-play-director/PLAYBOOK.md",
+        "aliases": [
+          "Flow Director"
+        ]
+      },
+      "decision": {
+        "key": "intrinsic",
+        "domain": "play",
+        "deliverable": "Find voluntary experimentation, free exploration and mastery independent of rewards"
+      },
+      "authority": {
+        "write_classes": [
+          "policy"
+        ],
+        "read_view": false
+      },
+      "studio": "game-dev-techniques"
+    },
+    "ui-ux-director": {
+      "identity": {
+        "title": "UI/UX & Onboarding Director",
+        "codename": "UI UX Director",
+        "aliases": [
+          "UI/UX",
+          "UI UX",
+          "Game UI Designer",
+          "Tutorial Director",
+          "Experience Interface Director",
+          "Immersive Interface Design",
+          "Experience Design",
+          "Player Experience Studio"
+        ],
+        "when": "Design or fix a world-native interface, HUD, menus, navigation, controls discoverability, tutorial, help or accessibility journey. Make the interface, typography and teaching feel native to a place.",
+        "skip": "An existing interface works and only world rendering or actual physics changes. Use Perception Director for player-camera motion or Interaction & Simulation for input/runtime behavior alone.",
+        "guide": "ui-ux-director/PLAYBOOK.md"
+      },
+      "decision": {
+        "key": "interface",
+        "domain": "interface",
+        "deliverable": "Visitor journey, diegetic controls, semantic fallback, navigation, onboarding lesson and usability evidence"
+      },
+      "authority": {
+        "write_classes": [
+          "policy",
+          "view"
+        ],
+        "read_view": true
+      },
+      "studio": "ui-ux-director"
+    }
+  },
+  "studios": {
+    "game-director": {
+      "title": "World Architect",
+      "description": "Direct an integrated experience, decide emotional intent, scope, tradeoffs and accountable lead."
+    },
+    "world-director": {
+      "title": "World Design",
+      "description": "Shape the place itself: spatial composition, real geography, ecology, atmosphere, narrative and everyday life."
+    },
+    "game-dev-techniques": {
+      "title": "Interaction & Simulation",
+      "description": "Design and implement host rules, physics, controls, encounters, voluntary play, progression, embodied contact and persistent material state."
+    },
+    "3d-asset-director": {
+      "title": "Asset Studio",
+      "description": "Choose and construct geometry, rigging, texture baking, procedural specimens and captured detail."
+    },
+    "rendering-architect": {
+      "title": "Visual Studio",
+      "description": "Choose rendering, shader and material methods, lighting presentation, performance-aware detail streaming, visual taste and authored cameras."
+    },
+    "game-audio": {
+      "title": "Sound Studio",
+      "description": "Design acoustically meaningful soundscapes, emotional sound, cues, voice, mix and playback."
+    },
+    "ui-ux-director": {
+      "title": "Player Experience Studio",
+      "description": "Design player journeys, interfaces, learning, accessibility, localization, controls and perception. Coordinate host progress and independent evidence."
+    },
+    "visual-critic": {
+      "title": "Verification Studio",
+      "description": "Independently inspect evidence, motion, frame performance, replay, device behavior and limitations."
+    }
+  },
+  "capabilities": {
+    "flow-director": {
+      "title": "Flow Director",
+      "owner": "intrinsic-play-director",
+      "package_path": "references/flow-director.md",
+      "aliases": [
+        "Flow Director"
+      ],
+      "trigger": "Players stop experimenting once rewards disappear or traversal feels inert without scores.",
+      "exclude": "Reward payout schedules belong to Progression Lab; scheduled combat pressure belongs to Encounter Director.",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/flow-director.md",
+      "studio": "game-dev-techniques"
+    },
+    "procedural-route-director": {
+      "title": "Procedural Route Director",
+      "owner": "game-dev-techniques",
+      "package_path": "references/procedural-route-director.md",
+      "aliases": [
+        "Procedural Route Director"
+      ],
+      "trigger": "Possible traversal paths depend on momentum, swept clearance, reserve, wind or moving obstacles.",
+      "exclude": "Pure visual presentation of an agreed route belongs to Visual Studio or Experience Design.",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/procedural-route-director.md",
+      "studio": "game-dev-techniques"
+    },
+    "atmosphere-director": {
+      "title": "Atmosphere Director",
+      "owner": "atmospheric-simulation-director",
+      "package_path": "references/atmosphere-director.md",
+      "aliases": [
+        "Atmosphere Director"
+      ],
+      "trigger": "Players cannot infer what the air, lift, wind or weather will do from environmental evidence.",
+      "exclude": "Purely visual sky color grading without causal air/weather decisions belongs to Living Worlds or Shader Atlas.",
+      "required_receipt": true,
+      "path": "world-director/references/atmosphere-director.md",
+      "studio": "world-director"
+    },
+    "gameplay-camera": {
+      "title": "Play Camera Director",
+      "owner": "perception-director",
+      "package_path": "references/gameplay-camera.md",
+      "aliases": [
+        "Play Camera Director",
+        "Gameplay Camera"
+      ],
+      "trigger": "Continuous gameplay framing hides the next opening, causes horizon discomfort or detaches from the body.",
+      "exclude": "Authored shots, photo modes, camera cuts and capture belong to Cinematography Director (cinematic-camera).",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/gameplay-camera.md",
+      "studio": "ui-ux-director"
+    },
+    "cinematic-camera": {
+      "title": "Cinematic Camera Director",
+      "owner": "cinematography-director",
+      "package_path": "references/camera-director.md",
+      "aliases": [
+        "Cinematic Camera Director",
+        "Cinematic Camera"
+      ],
+      "trigger": "Authored shot blocking, photo modes, camera cuts, capture or reversible transitions into and out of gameplay.",
+      "exclude": "Continuous gameplay framing, horizon stability and steering comfort belong to Perception Director (gameplay-camera).",
+      "required_receipt": true,
+      "path": "rendering-architect/references/camera-director.md",
+      "studio": "rendering-architect"
+    },
+    "planetary-rendering": {
+      "title": "Planetary Rendering",
+      "owner": "geospatial-world-director",
+      "package_path": "references/planetary-rendering.md",
+      "required_receipt": true,
+      "aliases": [],
+      "trigger": "Bearings, height or sunlight slip as a real route spans local frames.",
+      "exclude": "For a fictional courtyard or a cosmetic sky change use a local frame or Living Worlds.",
+      "path": "world-director/references/planetary-rendering.md",
+      "studio": "world-director"
+    },
+    "volumetric-rendering": {
+      "title": "Volumetric Rendering",
+      "owner": "rendering-architect",
+      "package_path": "references/volumetric-rendering.md",
+      "required_receipt": true,
+      "aliases": [
+        "Volumetric Clouds"
+      ],
+      "trigger": "Depth inside a medium, cloud shadows or temporal ghosts change the reading of a moving scene.",
+      "exclude": "For wind that changes flight, route the field to Atmospheric Simulation. For static distance cues try haze.",
+      "path": "rendering-architect/references/volumetric-rendering.md",
+      "studio": "rendering-architect"
+    },
+    "particle-vfx-direction": {
+      "title": "Particle & VFX Direction",
+      "owner": "rendering-architect",
+      "package_path": "references/particle-vfx-direction.md",
+      "required_receipt": true,
+      "aliases": [
+        "particle-and-vfx-direction",
+        "particle-vfx"
+      ],
+      "trigger": "Decide what emits, follows or lingers and how to afford a transient effect.",
+      "exclude": "A persistent groove needs Material Memory. A new sprite sheet alone belongs to Asset Studio.",
+      "path": "rendering-architect/references/particle-vfx-direction.md",
+      "studio": "rendering-architect"
+    },
+    "image-pipeline-architecture": {
+      "title": "Image Pipeline Architecture",
+      "owner": "rendering-architect",
+      "package_path": "references/image-pipeline-architecture.md",
+      "required_receipt": true,
+      "aliases": [
+        "Image Pipeline"
+      ],
+      "trigger": "Several layers disagree about depth, light, output colour, history or pass order.",
+      "exclude": "If one material looks wrong under every exposure, test that material before changing passes.",
+      "path": "rendering-architect/references/image-pipeline-architecture.md",
+      "studio": "rendering-architect"
+    },
+    "spatial-audio-engineering": {
+      "title": "Spatial Audio Engineering",
+      "owner": "game-audio",
+      "package_path": "references/spatial-audio-engineering.md",
+      "required_receipt": true,
+      "aliases": [
+        "Spatial Audio"
+      ],
+      "trigger": "A moving cue changes direction, disappears in a crowd or returns incorrectly after interruption.",
+      "exclude": "For positioning existing ambience without playback changes use Living Worlds.",
+      "path": "game-audio/references/spatial-audio-engineering.md",
+      "studio": "game-audio"
+    },
+    "multisensory-integration": {
+      "title": "Multisensory Integration",
+      "owner": "simulation-architect",
+      "package_path": "references/multisensory-integration.md",
+      "required_receipt": true,
+      "aliases": [
+        "Multisensory Feedback"
+      ],
+      "trigger": "Contact, movement, sound and visual cues disagree about one physical cause or its lifetime.",
+      "exclude": "An isolated sample, sprite or lens adjustment stays with the presenting craft.",
+      "path": "game-dev-techniques/references/multisensory-integration.md",
+      "studio": "game-dev-techniques"
+    },
+    "render-diagnostics": {
+      "title": "Render Diagnostics",
+      "owner": "rendering-architect",
+      "package_path": "references/render-diagnostics.md",
+      "required_receipt": true,
+      "aliases": [
+        "Pass Inspection"
+      ],
+      "trigger": "A cue disappears only in the composed image, on a second camera or after a quality switch.",
+      "exclude": "Use Image Pipeline Architecture for redesign once a dependency is known.",
+      "path": "rendering-architect/references/render-diagnostics.md",
+      "studio": "rendering-architect"
+    },
+    "environmental-consistency": {
+      "title": "Environmental Consistency",
+      "owner": "environmental-causality",
+      "package_path": "references/environmental-consistency.md",
+      "required_receipt": true,
+      "aliases": [
+        "Weather Consistency"
+      ],
+      "trigger": "Separate weather, surface or sound cues imply contradictory causes, histories or arrival times.",
+      "exclude": "Keep an isolated wind equation with Atmospheric Simulation.",
+      "path": "world-director/references/environmental-consistency.md",
+      "studio": "world-director"
+    },
+    "perceptual-geometry": {
+      "title": "Perceptual Geometry",
+      "owner": "3d-asset-director",
+      "package_path": "references/perceptual-geometry.md",
+      "required_receipt": true,
+      "aliases": [
+        "Projected Detail"
+      ],
+      "trigger": "A distant outline or contact surface matters more than an equally expensive patch nearby.",
+      "exclude": "When the right shape arrives too late, use World Streaming.",
+      "path": "3d-asset-director/references/perceptual-geometry.md",
+      "studio": "3d-asset-director"
+    },
+    "world-streaming": {
+      "title": "World Streaming",
+      "owner": "world-streaming-director",
+      "package_path": "references/world-streaming.md",
+      "required_receipt": true,
+      "aliases": [
+        "Residency Budget"
+      ],
+      "trigger": "A turn, fast approach or cancelled load exposes a gap, stall or stale replacement.",
+      "exclude": "A scene that fits and runs slowly while stationary needs a cost trace first.",
+      "path": "rendering-architect/references/world-streaming.md",
+      "studio": "rendering-architect"
+    },
+    "adaptive-quality": {
+      "title": "Adaptive Quality",
+      "owner": "performance-director",
+      "package_path": "references/adaptive-quality.md",
+      "required_receipt": true,
+      "aliases": [
+        "Quality Recovery"
+      ],
+      "trigger": "Decide when measured pressure warrants a cheaper presentation and when to restore it.",
+      "exclude": "A single unexplained stall needs attribution before a policy change.",
+      "path": "visual-critic/references/adaptive-quality.md",
+      "studio": "visual-critic"
+    },
+    "autonomous-playtesting": {
+      "title": "Autonomous Playtesting",
+      "owner": "replay-verification-director",
+      "package_path": "references/autonomous-playtesting.md",
+      "required_receipt": true,
+      "aliases": [
+        "Scripted Playtest"
+      ],
+      "trigger": "Reproduce a reported failure through inputs, observations and adverse controls on the same route.",
+      "exclude": "Use independent visual critique for a verdict on a supplied capture.",
+      "path": "visual-critic/references/autonomous-playtesting.md",
+      "studio": "visual-critic"
+    },
+    "disturbance-fields": {
+      "title": "Disturbance Fields",
+      "owner": "environmental-causality",
+      "package_path": "references/disturbance-fields.md",
+      "required_receipt": true,
+      "aliases": [
+        "Disturbance Fields"
+      ],
+      "trigger": "A wake follows the actor or disappears when the source leaves.",
+      "exclude": "Permanent compaction belongs to Material Memory.",
+      "path": "world-director/references/disturbance-fields.md",
+      "studio": "world-director"
+    },
+    "analytical-effects": {
+      "title": "Analytical Effects",
+      "owner": "shader-atlas",
+      "package_path": "references/analytical-effects.md",
+      "required_receipt": true,
+      "aliases": [
+        "Analytical Effects"
+      ],
+      "trigger": "Seeking or changing cadence breaks a predictable effect.",
+      "exclude": "Use stateful simulation for collisions, feedback or interacting droplets.",
+      "path": "rendering-architect/references/analytical-effects.md",
+      "studio": "rendering-architect"
+    },
+    "observer-dynamics": {
+      "title": "Observer Dynamics",
+      "owner": "cinematography-director",
+      "package_path": "references/observer-dynamics.md",
+      "required_receipt": true,
+      "aliases": [
+        "Observer Dynamics"
+      ],
+      "trigger": "An authored tracking shot or spectator pan loses its subject during a bank.",
+      "exclude": "Continuous steering and horizon comfort belong to gameplay-camera. Rejected input belongs to runtime.",
+      "path": "rendering-architect/references/observer-dynamics.md",
+      "studio": "rendering-architect"
+    },
+    "acoustic-propagation": {
+      "title": "Acoustic Propagation",
+      "owner": "game-audio",
+      "package_path": "references/acoustic-propagation.md",
+      "required_receipt": true,
+      "aliases": [
+        "Acoustic Propagation"
+      ],
+      "trigger": "A remote sound arrives with the image or follows the current emitter position.",
+      "exclude": "Immediate confirmations and local control feedback should stay prompt.",
+      "path": "game-audio/references/acoustic-propagation.md",
+      "studio": "game-audio"
+    },
+    "participating-media": {
+      "title": "Participating Media",
+      "owner": "atmospheric-simulation-director",
+      "package_path": "references/participating-media.md",
+      "required_receipt": true,
+      "aliases": [
+        "Participating Media"
+      ],
+      "trigger": "Terrain, subject and sky disagree at a fog boundary.",
+      "exclude": "A single bad tint belongs with the material or grade.",
+      "path": "world-director/references/participating-media.md",
+      "studio": "world-director"
+    },
+    "temporal-orchestration": {
+      "title": "Temporal Orchestration",
+      "owner": "simulation-architect",
+      "package_path": "references/temporal-orchestration.md",
+      "required_receipt": true,
+      "aliases": [
+        "Temporal Orchestration"
+      ],
+      "trigger": "Speed, replay or a pause changes unrelated world processes.",
+      "exclude": "Frame pacing alone belongs to Performance Director.",
+      "path": "game-dev-techniques/references/temporal-orchestration.md",
+      "studio": "game-dev-techniques"
+    },
+    "animal-behaviour-director": {
+      "title": "Animal Behaviour Director",
+      "aliases": [
+        "Animal Behaviour Director"
+      ],
+      "trigger": "Individual reactions depend on senses, memory or motivation.",
+      "exclude": "A wrong foot pose belongs to Motion.",
+      "owner": "simulation-architect",
+      "package_path": "references/animal-behaviour-director.md",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/animal-behaviour-director.md",
+      "studio": "game-dev-techniques"
+    },
+    "predator-prey-director": {
+      "title": "Predator–Prey Director",
+      "aliases": [
+        "Predator–Prey Director"
+      ],
+      "trigger": "A pursuit needs a fair detection, interception and escape rule.",
+      "exclude": "Use Animal Behaviour for a single uninvolved observer.",
+      "owner": "game-dev-techniques",
+      "package_path": "references/predator-prey-director.md",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/predator-prey-director.md",
+      "studio": "game-dev-techniques"
+    },
+    "scale-perspective-director": {
+      "title": "Scale & Perspective Director",
+      "aliases": [
+        "Scale & Perspective Director"
+      ],
+      "trigger": "Body size changes what terrain or danger can be read.",
+      "exclude": "Correct wrong physical dimensions in Asset Studio first.",
+      "owner": "perception-director",
+      "package_path": "references/scale-perspective-director.md",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/scale-perspective-director.md",
+      "studio": "ui-ux-director"
+    },
+    "tension-director": {
+      "title": "Tension Director",
+      "aliases": [
+        "Tension Director"
+      ],
+      "trigger": "Warnings compete with relief, curiosity or voluntary exploration.",
+      "exclude": "A broken damage rule belongs to runtime.",
+      "owner": "encounter-director",
+      "package_path": "references/tension-director.md",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/tension-director.md",
+      "studio": "game-dev-techniques"
+    },
+    "collective-intelligence-director": {
+      "title": "Collective Intelligence Director",
+      "aliases": [
+        "Collective Intelligence Director"
+      ],
+      "trigger": "A local witness changes flock, colony or crowd behaviour.",
+      "exclude": "Use individual behaviour for independent reactions.",
+      "owner": "simulation-architect",
+      "package_path": "references/collective-intelligence-director.md",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/collective-intelligence-director.md",
+      "studio": "game-dev-techniques"
+    },
+    "environmental-interaction-director": {
+      "title": "Environmental Interaction Director",
+      "aliases": [
+        "Environmental Interaction Director"
+      ],
+      "trigger": "Movement leaves a local trace or changes nearby decisions.",
+      "exclude": "An isolated surface treatment belongs to the shader specialist.",
+      "owner": "environmental-causality",
+      "package_path": "references/environmental-interaction-director.md",
+      "required_receipt": true,
+      "path": "world-director/references/environmental-interaction-director.md",
+      "studio": "world-director"
+    },
+    "hydrology-aquatic-environments-director": {
+      "title": "Hydrology & Aquatic Environments Director",
+      "aliases": [
+        "hydrology",
+        "aquatic environments",
+        "hydrology and aquatic environments"
+      ],
+      "trigger": "Water depth, connected basins, grounding or shoreline exposure disagree across systems.",
+      "exclude": "For an isolated reflection loss with correct depth, use Rendering Architect.",
+      "owner": "environmental-causality",
+      "package_path": "references/hydrology-aquatic-environments-director.md",
+      "required_receipt": true,
+      "path": "world-director/references/hydrology-aquatic-environments-director.md",
+      "studio": "world-director"
+    },
+    "ecological-succession-habitat-director": {
+      "title": "Ecological Succession & Habitat Director",
+      "aliases": [
+        "ecological succession",
+        "habitat suitability",
+        "ecological succession and habitat"
+      ],
+      "trigger": "Disturbance, shelter or elapsed seasons should change which plants can occupy a patch.",
+      "exclude": "For the branching shape of one specimen use Morphogenesis.",
+      "owner": "world-director",
+      "package_path": "references/ecological-succession-habitat-director.md",
+      "required_receipt": true,
+      "path": "world-director/references/ecological-succession-habitat-director.md",
+      "studio": "world-director"
+    },
+    "wildlife-social-ecology-director": {
+      "title": "Wildlife Behaviour & Social Ecology Director",
+      "aliases": [
+        "wildlife behavior and social ecology director",
+        "wildlife behaviour and social ecology",
+        "wildlife behavior and social ecology",
+        "wildlife social ecology",
+        "social ecology"
+      ],
+      "trigger": "A lasting bond or dependence changes an animal’s choice even with the same information.",
+      "exclude": "Use Animal Behaviour for individual sensing or Collective Intelligence for spreading a signal.",
+      "owner": "simulation-architect",
+      "package_path": "references/wildlife-social-ecology-director.md",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/wildlife-social-ecology-director.md",
+      "studio": "game-dev-techniques"
+    },
+    "human-activities-social-choreography-director": {
+      "title": "Human Activities & Social Choreography Director",
+      "aliases": [
+        "social choreography",
+        "human activities",
+        "human activities and social choreography"
+      ],
+      "trigger": "People coordinate work through shared objects, attention, turn taking or recovery after interruption.",
+      "exclude": "A sliding hand during an otherwise correct exchange belongs to Motion & Biomechanics.",
+      "owner": "everyday-life-director",
+      "package_path": "references/human-activities-social-choreography-director.md",
+      "required_receipt": true,
+      "path": "world-director/references/human-activities-social-choreography-director.md",
+      "studio": "world-director"
+    },
+    "material-history-weathering-director": {
+      "title": "Material History & Weathering Director",
+      "aliases": [
+        "material weathering",
+        "material history",
+        "material history and weathering"
+      ],
+      "trigger": "Use, shelter and repairs should leave distinct surface histories under changing light.",
+      "exclude": "Use Material Memory for persistent contact that affects a later decision and Texture Baking for projection alone.",
+      "owner": "shader-atlas",
+      "package_path": "references/material-history-weathering-director.md",
+      "required_receipt": true,
+      "path": "rendering-architect/references/material-history-weathering-director.md",
+      "studio": "rendering-architect"
+    },
+    "environmental-discovery-traversal-director": {
+      "title": "Environmental Discovery & Traversal Director",
+      "aliases": [
+        "environmental discovery",
+        "environmental discovery and traversal",
+        "landmark wayfinding"
+      ],
+      "trigger": "A change of approach, height or travel mode makes a viable destination or return hard to infer.",
+      "exclude": "For impossible clearance use Procedural Route. For an unclear control on a known route use Experience Design.",
+      "owner": "world-director",
+      "package_path": "references/environmental-discovery-traversal-director.md",
+      "required_receipt": true,
+      "path": "world-director/references/environmental-discovery-traversal-director.md",
+      "studio": "world-director"
+    },
+    "cinematic-composition": {
+      "title": "Cinematic Composition",
+      "owner": "world-taste",
+      "package_path": "references/cinematic-composition.md",
+      "aliases": [
+        "Cinematic Composition",
+        "landmark hierarchy"
+      ],
+      "trigger": "The postcard works but the approaching player follows the wrong landmark.",
+      "exclude": "Camera control and cut timing have their own owners.",
+      "required_receipt": true,
+      "path": "rendering-architect/references/cinematic-composition.md",
+      "studio": "rendering-architect"
+    },
+    "diegetic-interface-design": {
+      "title": "Diegetic Interface Design",
+      "owner": "ui-ux-director",
+      "package_path": "references/diegetic-interface-design.md",
+      "aliases": [
+        "Diegetic Interface Design",
+        "world anchored controls"
+      ],
+      "trigger": "A place should offer an action without hiding its meaning or blocking an equivalent input.",
+      "exclude": "Decorative continuity belongs to visual identity. Host actions stay in runtime.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/diegetic-interface-design.md",
+      "studio": "ui-ux-director"
+    },
+    "temporal-gameplay": {
+      "title": "Temporal Gameplay",
+      "owner": "encounter-director",
+      "package_path": "references/temporal-gameplay.md",
+      "aliases": [
+        "Temporal Gameplay",
+        "day night decisions"
+      ],
+      "trigger": "Waiting or calling the next phase should change the available strategy.",
+      "exclude": "Clock integration belongs to temporal orchestration. Local routines belong to everyday life.",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/temporal-gameplay.md",
+      "studio": "game-dev-techniques"
+    },
+    "traversal-validation": {
+      "title": "Traversal Validation",
+      "owner": "replay-verification-director",
+      "package_path": "references/traversal-validation.md",
+      "aliases": [
+        "Traversal Validation",
+        "traversal reliability"
+      ],
+      "trigger": "A plausible route traps bodies, drops a buffered action or permits an unintended crossing.",
+      "exclude": "Route generation and host repairs stay with their implementation owners.",
+      "required_receipt": true,
+      "path": "visual-critic/references/traversal-validation.md",
+      "studio": "visual-critic"
+    },
+    "visual-identity": {
+      "title": "Visual Identity",
+      "owner": "world-taste",
+      "package_path": "references/visual-identity.md",
+      "aliases": [
+        "Visual Identity",
+        "motif semantics"
+      ],
+      "trigger": "A recurring shape or material should carry a stable meaning across scenes and controls.",
+      "exclude": "Use interface design for selection and composition for a single sightline.",
+      "required_receipt": true,
+      "path": "rendering-architect/references/visual-identity.md",
+      "studio": "rendering-architect"
+    },
+    "risk-reward-economy": {
+      "title": "Risk and Reward Economy",
+      "owner": "progression-lab",
+      "package_path": "references/risk-reward-economy.md",
+      "aliases": [
+        "Risk and Reward Economy",
+        "bank or continue"
+      ],
+      "trigger": "Players can secure gains or expose a bounded stake to another attempt.",
+      "exclude": "Encounter difficulty and persistence bugs need separate owners.",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/risk-reward-economy.md",
+      "studio": "game-dev-techniques"
+    },
+    "environmental-progression": {
+      "title": "Environmental Progression",
+      "owner": "environmental-causality",
+      "package_path": "references/environmental-progression.md",
+      "aliases": [
+        "Environmental Progression",
+        "visible world progression"
+      ],
+      "trigger": "A lasting achievement should be inferable from how a place changes or functions.",
+      "exclude": "Reward pricing stays with progression. Weathering alone concerns material history.",
+      "required_receipt": true,
+      "path": "world-director/references/environmental-progression.md",
+      "studio": "world-director"
+    },
+    "contextual-onboarding": {
+      "title": "Contextual Onboarding",
+      "owner": "ui-ux-director",
+      "package_path": "references/contextual-onboarding.md",
+      "aliases": [
+        "Contextual Onboarding",
+        "teach through play"
+      ],
+      "trigger": "A player can finish by accident without understanding the action or its consequence.",
+      "exclude": "Input loss belongs to runtime. Voluntary mastery belongs to intrinsic play.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/contextual-onboarding.md",
+      "studio": "ui-ux-director"
+    },
+    "adaptive-tutorial-director": {
+      "title": "Adaptive Tutorial Director",
+      "owner": "ui-ux-director",
+      "package_path": "references/adaptive-tutorial-director.md",
+      "aliases": [
+        "adaptive onboarding"
+      ],
+      "trigger": "A demonstration works but players depend on it on the next route.",
+      "exclude": "Investigate lost input before escalating help.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/adaptive-tutorial-director.md",
+      "studio": "ui-ux-director"
+    },
+    "player-psychology-director": {
+      "title": "Player Psychology Director",
+      "owner": "ui-ux-director",
+      "package_path": "references/player-psychology-director.md",
+      "aliases": [
+        "player motivation"
+      ],
+      "trigger": "A pause or quick exit has several plausible explanations.",
+      "exclude": "Do not infer emotions from behavior alone.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/player-psychology-director.md",
+      "studio": "ui-ux-director"
+    },
+    "mobile-ergonomics-director": {
+      "title": "Mobile Ergonomics Director",
+      "owner": "ui-ux-director",
+      "package_path": "references/mobile-ergonomics-director.md",
+      "aliases": [
+        "thumb reach"
+      ],
+      "trigger": "A reachable control becomes awkward during steering or rotation.",
+      "exclude": "Send stuck pointer capture to runtime.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/mobile-ergonomics-director.md",
+      "studio": "ui-ux-director"
+    },
+    "interaction-feedback-director": {
+      "title": "Interaction Feedback Director",
+      "owner": "ui-ux-director",
+      "package_path": "references/interaction-feedback-director.md",
+      "aliases": [
+        "interaction feedback"
+      ],
+      "trigger": "A player mistakes a request for a confirmed result.",
+      "exclude": "A duplicate transaction requires a host fix.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/interaction-feedback-director.md",
+      "studio": "ui-ux-director"
+    },
+    "ux-research-lab": {
+      "title": "UX Research Lab",
+      "owner": "replay-verification-director",
+      "package_path": "references/playbooks/replay-verification-director/references/ux-research-lab.md",
+      "aliases": [
+        "usability research"
+      ],
+      "trigger": "The team needs a fair test of understanding or preference.",
+      "exclude": "Use replay for purely mechanical agreement.",
+      "required_receipt": true,
+      "path": "visual-critic/references/playbooks/replay-verification-director/references/ux-research-lab.md",
+      "studio": "visual-critic"
+    },
+    "tutorial-runtime": {
+      "title": "Tutorial Runtime",
+      "owner": "game-dev-techniques",
+      "package_path": "references/tutorial-runtime.md",
+      "aliases": [
+        "lesson state machine"
+      ],
+      "trigger": "Progress must survive interruption without accepting stale or assisted results as transfer.",
+      "exclude": "For wording alone keep the existing host.",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/tutorial-runtime.md",
+      "studio": "game-dev-techniques"
+    },
+    "design-system-director": {
+      "title": "Design System Director",
+      "owner": "ui-ux-director",
+      "package_path": "references/design-system-director.md",
+      "aliases": [
+        "design tokens"
+      ],
+      "trigger": "A shared component must preserve intent across themes, states and scenes.",
+      "exclude": "Avoid a global token for an isolated material.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/design-system-director.md",
+      "studio": "ui-ux-director"
+    },
+    "accessibility-director": {
+      "title": "Accessibility Director",
+      "owner": "ui-ux-director",
+      "package_path": "references/accessibility-director.md",
+      "aliases": [
+        "accessible journeys"
+      ],
+      "trigger": "A missing channel, remap or assist changes the available decision.",
+      "exclude": "Do not certify compliance from a fixture.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/accessibility-director.md",
+      "studio": "ui-ux-director"
+    },
+    "information-architecture-director": {
+      "title": "Information Architecture Director",
+      "owner": "ui-ux-director",
+      "package_path": "references/information-architecture-director.md",
+      "aliases": [
+        "menu navigation"
+      ],
+      "trigger": "A detour, deep link or cancellation loses the player’s place.",
+      "exclude": "Use localization for translation-only ambiguity.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/information-architecture-director.md",
+      "studio": "ui-ux-director"
+    },
+    "player-analytics-director": {
+      "title": "Player Analytics Director",
+      "owner": "replay-verification-director",
+      "package_path": "references/playbooks/replay-verification-director/references/player-analytics-director.md",
+      "aliases": [
+        "player analytics"
+      ],
+      "trigger": "Eligibility, skips or missing outcomes could change the interpretation.",
+      "exclude": "Separate aggregate observation from causal research.",
+      "required_receipt": true,
+      "path": "visual-critic/references/playbooks/replay-verification-director/references/player-analytics-director.md",
+      "studio": "visual-critic"
+    },
+    "localization-director": {
+      "title": "Localization Director",
+      "owner": "ui-ux-director",
+      "package_path": "references/localization-director.md",
+      "aliases": [
+        "Persian RTL"
+      ],
+      "trigger": "Reading order, shaping or translation changes a live decision.",
+      "exclude": "Do not mirror physical controls with prose.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/localization-director.md",
+      "studio": "ui-ux-director"
+    },
+    "geological-reconstruction": {
+      "title": "Geological Reconstruction",
+      "owner": "geospatial-world-director",
+      "package_path": "references/geological-reconstruction.md",
+      "aliases": [
+        "Geological Reconstruction",
+        "repair survey relief"
+      ],
+      "trigger": "A coarse survey erases saddles that determine the route.",
+      "exclude": "The correct crest vanishes only in a distant mesh. See Perceptual Geometry.",
+      "required_receipt": true,
+      "path": "world-director/references/geological-reconstruction.md",
+      "studio": "world-director"
+    },
+    "atmospheric-simulation": {
+      "title": "Atmospheric Simulation",
+      "owner": "atmospheric-simulation-director",
+      "package_path": "references/atmospheric-simulation.md",
+      "aliases": [
+        "Atmospheric Simulation",
+        "altitude visibility coupling"
+      ],
+      "trigger": "Wind moves snow east but a stationary haze boundary hides the exit at every altitude.",
+      "exclude": "Density is right but light shafts flicker under camera motion. See Participating Media.",
+      "required_receipt": true,
+      "path": "world-director/references/atmospheric-simulation.md",
+      "studio": "world-director"
+    },
+    "adaptive-performance-controller": {
+      "title": "Adaptive Performance Controller",
+      "owner": "performance-director",
+      "package_path": "references/adaptive-performance-controller.md",
+      "aliases": [
+        "Adaptive Performance Controller",
+        "bottleneck probe"
+      ],
+      "trigger": "Lower resolution makes the ridge blurrier while late frames persist.",
+      "exclude": "A measured fill bottleneck needs a fixed low tier for a kiosk. See Adaptive Quality.",
+      "required_receipt": true,
+      "path": "visual-critic/references/adaptive-performance-controller.md",
+      "studio": "visual-critic"
+    },
+    "embodied-camera": {
+      "title": "Embodied Camera",
+      "owner": "embodiment-director",
+      "package_path": "references/embodied-camera.md",
+      "aliases": [
+        "Embodied Camera",
+        "body driven viewpoint"
+      ],
+      "trigger": "Wingbeats feel disconnected from lift even though steering responds immediately.",
+      "exclude": "A wall hides the exit even with camera inertia disabled. See Play Camera Director.",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/embodied-camera.md",
+      "studio": "game-dev-techniques"
+    },
+    "surface-memory": {
+      "title": "Surface Memory",
+      "owner": "material-memory-director",
+      "package_path": "references/surface-memory.md",
+      "aliases": [
+        "Surface Memory",
+        "local trace retention"
+      ],
+      "trigger": "Old tracks appear on untouched sand after crossing a streaming boundary.",
+      "exclude": "A passing wing should bend grass only while it is overhead. See Disturbance Fields.",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/surface-memory.md",
+      "studio": "game-dev-techniques"
+    },
+    "procedural-soundscape": {
+      "title": "Procedural Soundscape",
+      "owner": "game-audio",
+      "package_path": "references/procedural-soundscape.md",
+      "aliases": [
+        "Procedural Soundscape",
+        "motion sound synthesis"
+      ],
+      "trigger": "A bird in a tailwind sounds faster than the same bird in still air at equal airspeed.",
+      "exclude": "A stable bell crosses sealed walls without attenuation. See Acoustic Propagation.",
+      "required_receipt": true,
+      "path": "game-audio/references/procedural-soundscape.md",
+      "studio": "game-audio"
+    },
+    "journey-director": {
+      "title": "Journey Director",
+      "owner": "imminence",
+      "package_path": "references/journey-director.md",
+      "aliases": [
+        "Journey Director",
+        "landmark journey pacing"
+      ],
+      "trigger": "Taking a shortcut makes the guide describe a ridge already behind the player.",
+      "exclude": "A gate closes before the shortest legal input can complete. See Temporal Gameplay.",
+      "required_receipt": true,
+      "path": "world-director/references/journey-director.md",
+      "studio": "world-director"
+    },
+    "physiological-simulation": {
+      "title": "Physiological Simulation",
+      "owner": "simulation-architect",
+      "package_path": "references/physiological-simulation.md",
+      "aliases": [
+        "Physiological Simulation",
+        "exertion recovery budget"
+      ],
+      "trigger": "Repeated short climbs exhaust a creature even after a long sheltered rest.",
+      "exclude": "Rest works correctly but pays more tokens than finishing. See Risk and Reward Economy.",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/physiological-simulation.md",
+      "studio": "game-dev-techniques"
+    },
+    "geometry-intelligence": {
+      "title": "Geometry Intelligence",
+      "owner": "rendering-architect",
+      "package_path": "references/geometry-intelligence.md",
+      "aliases": [
+        "Cluster selection"
+      ],
+      "trigger": "A ridge breaks up as the lens narrows or a dense block overwhelms submission.",
+      "exclude": "Use Perceptual Geometry for one shape without a representation choice.",
+      "required_receipt": true,
+      "path": "rendering-architect/references/geometry-intelligence.md",
+      "studio": "rendering-architect"
+    },
+    "visibility-intelligence": {
+      "title": "Visibility Intelligence",
+      "owner": "rendering-architect",
+      "package_path": "references/visibility-intelligence.md",
+      "aliases": [
+        "Pass specific culling"
+      ],
+      "trigger": "A reveal, reflection or shadow disappears when its source leaves the eye view.",
+      "exclude": "Use world streaming if no coarse object is resident.",
+      "required_receipt": true,
+      "path": "rendering-architect/references/visibility-intelligence.md",
+      "studio": "rendering-architect"
+    },
+    "temporal-stability-director": {
+      "title": "Temporal Stability Director",
+      "owner": "rendering-architect",
+      "package_path": "references/temporal-stability-director.md",
+      "aliases": [
+        "History validity"
+      ],
+      "trigger": "A cue trails, crawls or doubles during motion.",
+      "exclude": "A defect already visible in a fresh unjittered frame belongs upstream.",
+      "required_receipt": true,
+      "path": "rendering-architect/references/temporal-stability-director.md",
+      "studio": "rendering-architect"
+    },
+    "illumination-systems": {
+      "title": "Illumination Systems",
+      "owner": "rendering-architect",
+      "package_path": "references/illumination-systems.md",
+      "aliases": [
+        "Shadow reuse"
+      ],
+      "trigger": "A shaded space loses readable contact or a shadow detaches as the sun moves.",
+      "exclude": "Use material inspection first if the error survives unlit.",
+      "required_receipt": true,
+      "path": "rendering-architect/references/illumination-systems.md",
+      "studio": "rendering-architect"
+    },
+    "adaptive-rendering-governor": {
+      "title": "Adaptive Rendering Governor",
+      "owner": "performance-director",
+      "package_path": "references/adaptive-rendering-governor.md",
+      "aliases": [
+        "Bottleneck attribution"
+      ],
+      "trigger": "A timing trace needs a concrete hold, rollback or promotion rule after attribution.",
+      "exclude": "Use Adaptive Performance Controller for initial diagnosis. Keep manual quality fixed and report unresolved cost when attribution is absent.",
+      "required_receipt": true,
+      "path": "visual-critic/references/adaptive-rendering-governor.md",
+      "studio": "visual-critic"
+    },
+    "rendering-diagnostics": {
+      "title": "Rendering Diagnostics",
+      "owner": "visual-critic",
+      "package_path": "references/rendering-diagnostics.md",
+      "aliases": [
+        "Pass evidence"
+      ],
+      "trigger": "Several rendering passes could explain the same visible failure.",
+      "exclude": "Use Render Diagnostics for the maker's local repair. This review independently tests attribution.",
+      "required_receipt": true,
+      "path": "visual-critic/references/rendering-diagnostics.md",
+      "studio": "visual-critic"
+    },
+    "perceptual-sampling": {
+      "title": "Perceptual Sampling",
+      "owner": "rendering-architect",
+      "package_path": "references/perceptual-sampling.md",
+      "aliases": [
+        "Emitter coverage"
+      ],
+      "trigger": "Small lights pulse or a fine cable vanishes between samples.",
+      "exclude": "A broad halo around a stable source belongs to the finish pass.",
+      "required_receipt": true,
+      "path": "rendering-architect/references/perceptual-sampling.md",
+      "studio": "rendering-architect"
+    },
+    "rendering-qualification": {
+      "title": "Rendering Qualification",
+      "owner": "replay-verification-director",
+      "package_path": "references/rendering-qualification.md",
+      "aliases": [
+        "Reference disagreement"
+      ],
+      "trigger": "A faster candidate passes one visual reference and fails another.",
+      "exclude": "A single screenshot cannot establish stability or sustained performance.",
+      "required_receipt": true,
+      "path": "visual-critic/references/rendering-qualification.md",
+      "studio": "visual-critic"
+    },
+    "artistic-world-transformation": {
+      "title": "Artistic World Transformation",
+      "owner": "world-taste",
+      "package_path": "references/artistic-world-transformation.md",
+      "aliases": [
+        "Spatial art direction"
+      ],
+      "trigger": "A painted district loses its character as soon as the camera orbits.",
+      "exclude": "If marks should belong to a page held by the viewer, screen space is honest. If only distant marks shimmer, filter them before rebuilding geometry.",
+      "required_receipt": true,
+      "path": "rendering-architect/references/artistic-world-transformation.md",
+      "studio": "rendering-architect"
+    },
+    "perceptual-identity-and-continuity": {
+      "title": "Perceptual Identity and Continuity",
+      "owner": "perception-director",
+      "package_path": "references/perceptual-identity-and-continuity.md",
+      "aliases": [
+        "Identity across styles"
+      ],
+      "trigger": "Players lose track of a familiar companion after its silhouette changes.",
+      "exclude": "If players identify the character but cannot follow its next move, improve anticipation. When disguise is the point, test the later reveal instead.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/perceptual-identity-and-continuity.md",
+      "studio": "ui-ux-director"
+    },
+    "environmental-transition-director": {
+      "title": "Environmental Transition Director",
+      "owner": "world-streaming-director",
+      "package_path": "references/environmental-transition-director.md",
+      "aliases": [
+        "Reversible world crossings"
+      ],
+      "trigger": "Turning back halfway through a reveal duplicates the destination event.",
+      "exclude": "A one-way collapse may be deliberate. Require a readable commitment point there. A cold stall without any state error calls for a residency trace.",
+      "required_receipt": true,
+      "path": "rendering-architect/references/environmental-transition-director.md",
+      "studio": "rendering-architect"
+    },
+    "companion-intelligence": {
+      "title": "Companion Intelligence",
+      "owner": "living-worlds",
+      "package_path": "references/companion-intelligence.md",
+      "aliases": [
+        "Voluntary reunion"
+      ],
+      "trigger": "A guide crowds the player after a detour or silently solves every fork.",
+      "exclude": "A required accessibility guide should respond predictably on request. If strangers also jam at a doorway, fix local steering first.",
+      "required_receipt": true,
+      "path": "world-director/references/companion-intelligence.md",
+      "studio": "world-director"
+    },
+    "living-cultural-references": {
+      "title": "Living Cultural References",
+      "owner": "encounter-director",
+      "package_path": "references/living-cultural-references.md",
+      "aliases": [
+        "Situated cultural encounter"
+      ],
+      "trigger": "A local craft appears everywhere but changes no decision.",
+      "exclude": "Do not invent a ritual to justify a reward. Mark fictional interpretations and seek informed review before claiming authenticity. A quiet historic object can deserve stillness.",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/living-cultural-references.md",
+      "studio": "game-dev-techniques"
+    },
+    "environmental-memory": {
+      "title": "Environmental Memory",
+      "owner": "environmental-causality",
+      "package_path": "references/environmental-memory.md",
+      "aliases": [
+        "Persistent event traces"
+      ],
+      "trigger": "Returning after eviction restores an object already carried away.",
+      "exclude": "A new race may reset temporary evidence. A permanent reward must survive cosmetic eviction. If a scuff merely looks fresh, investigate material ageing.",
+      "required_receipt": true,
+      "path": "world-director/references/environmental-memory.md",
+      "studio": "world-director"
+    },
+    "living-cartography": {
+      "title": "Living Cartography",
+      "owner": "ui-ux-director",
+      "package_path": "references/living-cartography.md",
+      "aliases": [
+        "Map to ground transfer"
+      ],
+      "trigger": "The map looks familiar yet sends players to the wrong side of the bridge.",
+      "exclude": "An itinerary can distort distance if duration is clear. If a target is right but hard to touch, test hit areas before redrawing routes.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/living-cartography.md",
+      "studio": "ui-ux-director"
+    },
+    "emotional-pacing-director": {
+      "title": "Emotional Pacing Director",
+      "owner": "imminence",
+      "package_path": "references/emotional-pacing-director.md",
+      "aliases": [
+        "Voluntary dramatic pacing"
+      ],
+      "trigger": "Successive discoveries interrupt reflection or drown out warnings.",
+      "exclude": "Do not infer delight from time spent stuck. A deliberately relentless escape may need pressure. If safe pauses exist but terrain forces sprinting, inspect route effort.",
+      "required_receipt": true,
+      "path": "world-director/references/emotional-pacing-director.md",
+      "studio": "world-director"
+    }
+  },
+  "ambiguous_aliases": {
+    "Camera Director": {
+      "v4_compat_owner": "cinematography-director",
+      "v4_compat_capability": "cinematic-camera",
+      "candidates": [
+        "gameplay-camera",
+        "cinematic-camera"
+      ],
+      "handoff_pair": [
+        "gameplay-camera",
+        "cinematic-camera"
+      ],
+      "reason": "Bare 'Camera Director' spans continuous gameplay framing (Perception Director / gameplay-camera) and authored shots or cuts (Cinematography Director / cinematic-camera). Select one, request both for an explicit view-only handoff, or pass --compat v4 for legacy cinematography-director routing."
+    }
+  },
+  "lead_rules": {
+    "scene_auto_compose": {
+      "id": "scene_auto_compose",
+      "domain": "scene",
+      "min_scene_decisions": 2,
+      "any_of": [
+        "art",
+        "environment"
+      ],
+      "all_of_sets": [
+        [
+          "form",
+          "shader"
+        ]
+      ],
+      "add_decision": "world",
+      "description": "Auto-assign World Art Director when unpartitioned scene work includes art/environment alongside another scene decision, or combines form and shader."
+    },
+    "world_led_allowed_decisions": [
+      "world",
+      "art",
+      "form",
+      "shader",
+      "environment",
+      "cinematography",
+      "asset",
+      "bake",
+      "audio"
+    ],
+    "pair_overrides": [
+      {
+        "id": "pair_motion_asset",
+        "decisions": [
+          "motion",
+          "asset"
+        ],
+        "lead_decision": "motion",
+        "reason": "Motion & Biomechanics leads coupled articulation and asset changes."
+      },
+      {
+        "id": "pair_splat_gpu",
+        "decisions": [
+          "splat",
+          "gpu"
+        ],
+        "lead_decision": "splat",
+        "reason": "Gaussian Splat Director leads coupled splat representation and GPU execution."
+      },
+      {
+        "id": "pair_form_gpu",
+        "decisions": [
+          "form",
+          "gpu"
+        ],
+        "lead_decision": "gpu",
+        "reason": "Procedural Rendering leads coupled procedural form scaling and GPU execution."
+      },
+      {
+        "id": "pair_audio_environment",
+        "decisions": [
+          "audio",
+          "environment"
+        ],
+        "lead_decision": "environment",
+        "reason": "Living Worlds leads new sound paired with spatial environmental placement."
+      }
+    ]
+  },
+  "outcome_rules": {
+    "contact": {
+      "preferred": "embodiment",
+      "within": [
+        "embodiment",
+        "motion",
+        "perception",
+        "audio",
+        "asset",
+        "interface"
+      ],
+      "reason": "The support trace is fixed. Coordinate what the player can feel across senses."
+    },
+    "paint": {
+      "preferred": "bake",
+      "within": [
+        "asset",
+        "bake"
+      ],
+      "reason": "The approved mesh stays fixed. Texture Baking owns projection and coverage."
+    },
+    "timing": {
+      "preferred": "runtime",
+      "within": [
+        "runtime",
+        "simulation",
+        "motion",
+        "memory",
+        "encounter"
+      ],
+      "reason": "Start at the first accepted input or committed tick."
+    },
+    "coupled-model": {
+      "preferred": "simulation",
+      "within": [
+        "simulation",
+        "motion",
+        "memory",
+        "encounter"
+      ],
+      "reason": "Define the causal model before its presentation."
+    },
+    "orientation": {
+      "preferred": "perception",
+      "within": [
+        "perception",
+        "interface"
+      ],
+      "reason": "Check continuous framing before teaching a control."
+    },
+    "replay": {
+      "preferred": "replay",
+      "within": [
+        "performance",
+        "replay",
+        "critique"
+      ],
+      "reason": "Verify comparable routes before diagnosing timing or appearance."
+    },
+    "profile": {
+      "preferred": "performance",
+      "within": [
+        "performance",
+        "critique"
+      ],
+      "reason": "Profile a matched view before trading its detail."
+    }
+  },
+  "resources": {
+    "3d-asset-director": {
+      "kind": "playbook",
+      "owner": "3d-asset-director",
+      "studio": "3d-asset-director",
+      "path": "3d-asset-director/PLAYBOOK.md",
+      "package_path": "PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "world-taste": {
+      "kind": "playbook",
+      "owner": "world-taste",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/playbooks/world-taste/PLAYBOOK.md",
+      "package_path": "references/playbooks/world-taste/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "shader-atlas": {
+      "kind": "playbook",
+      "owner": "shader-atlas",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/playbooks/shader-atlas/PLAYBOOK.md",
+      "package_path": "references/playbooks/shader-atlas/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "procedural-webgpu": {
+      "kind": "playbook",
+      "owner": "procedural-webgpu",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/playbooks/procedural-webgpu/PLAYBOOK.md",
+      "package_path": "references/playbooks/procedural-webgpu/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "game-dev-techniques": {
+      "kind": "playbook",
+      "owner": "game-dev-techniques",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/PLAYBOOK.md",
+      "package_path": "PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "simulation-architect": {
+      "kind": "playbook",
+      "owner": "simulation-architect",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/playbooks/simulation-architect/PLAYBOOK.md",
+      "package_path": "references/playbooks/simulation-architect/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "performance-director": {
+      "kind": "playbook",
+      "owner": "performance-director",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/playbooks/performance-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/performance-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "imminence": {
+      "kind": "playbook",
+      "owner": "imminence",
+      "studio": "world-director",
+      "path": "world-director/references/playbooks/imminence/PLAYBOOK.md",
+      "package_path": "references/playbooks/imminence/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "game-audio": {
+      "kind": "playbook",
+      "owner": "game-audio",
+      "studio": "game-audio",
+      "path": "game-audio/PLAYBOOK.md",
+      "package_path": "PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "progression-lab": {
+      "kind": "playbook",
+      "owner": "progression-lab",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/playbooks/progression-lab/PLAYBOOK.md",
+      "package_path": "references/playbooks/progression-lab/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "living-worlds": {
+      "kind": "playbook",
+      "owner": "living-worlds",
+      "studio": "world-director",
+      "path": "world-director/references/playbooks/living-worlds/PLAYBOOK.md",
+      "package_path": "references/playbooks/living-worlds/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "morphogenesis": {
+      "kind": "playbook",
+      "owner": "morphogenesis",
+      "studio": "3d-asset-director",
+      "path": "3d-asset-director/references/playbooks/morphogenesis/PLAYBOOK.md",
+      "package_path": "references/playbooks/morphogenesis/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "world-director": {
+      "kind": "playbook",
+      "owner": "world-director",
+      "studio": "world-director",
+      "path": "world-director/PLAYBOOK.md",
+      "package_path": "PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "blender-texture-bake": {
+      "kind": "recipe",
+      "owner": "blender-texture-bake",
+      "studio": "3d-asset-director",
+      "path": "3d-asset-director/references/texture-baking/guide.md",
+      "package_path": "references/texture-baking/guide.md",
+      "required_receipt": true
+    },
+    "game-director": {
+      "kind": "playbook",
+      "owner": "game-director",
+      "studio": "game-director",
+      "path": "game-director/PLAYBOOK.md",
+      "package_path": "PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "perception-director": {
+      "kind": "playbook",
+      "owner": "perception-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/playbooks/perception-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/perception-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "visual-critic": {
+      "kind": "playbook",
+      "owner": "visual-critic",
+      "studio": "visual-critic",
+      "path": "visual-critic/PLAYBOOK.md",
+      "package_path": "PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "gaussian-splat-director": {
+      "kind": "playbook",
+      "owner": "gaussian-splat-director",
+      "studio": "3d-asset-director",
+      "path": "3d-asset-director/references/playbooks/gaussian-splat-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/gaussian-splat-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "motion-biomechanics-director": {
+      "kind": "playbook",
+      "owner": "motion-biomechanics-director",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/playbooks/motion-biomechanics-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/motion-biomechanics-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "encounter-director": {
+      "kind": "playbook",
+      "owner": "encounter-director",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/playbooks/encounter-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/encounter-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "replay-verification-director": {
+      "kind": "playbook",
+      "owner": "replay-verification-director",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/playbooks/replay-verification-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/replay-verification-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "environmental-causality": {
+      "kind": "playbook",
+      "owner": "environmental-causality",
+      "studio": "world-director",
+      "path": "world-director/references/playbooks/environmental-causality/PLAYBOOK.md",
+      "package_path": "references/playbooks/environmental-causality/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "rendering-architect": {
+      "kind": "playbook",
+      "owner": "rendering-architect",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/PLAYBOOK.md",
+      "package_path": "PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "geospatial-world-director": {
+      "kind": "playbook",
+      "owner": "geospatial-world-director",
+      "studio": "world-director",
+      "path": "world-director/references/playbooks/geospatial-world-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/geospatial-world-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "world-streaming-director": {
+      "kind": "playbook",
+      "owner": "world-streaming-director",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/playbooks/world-streaming-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/world-streaming-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "atmospheric-simulation-director": {
+      "kind": "playbook",
+      "owner": "atmospheric-simulation-director",
+      "studio": "world-director",
+      "path": "world-director/references/playbooks/atmospheric-simulation-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/atmospheric-simulation-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "cinematography-director": {
+      "kind": "playbook",
+      "owner": "cinematography-director",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/playbooks/cinematography-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/cinematography-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "embodiment-director": {
+      "kind": "playbook",
+      "owner": "embodiment-director",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/playbooks/embodiment-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/embodiment-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "material-memory-director": {
+      "kind": "playbook",
+      "owner": "material-memory-director",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/playbooks/material-memory-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/material-memory-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "everyday-life-director": {
+      "kind": "playbook",
+      "owner": "everyday-life-director",
+      "studio": "world-director",
+      "path": "world-director/references/playbooks/everyday-life-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/everyday-life-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "intrinsic-play-director": {
+      "kind": "playbook",
+      "owner": "intrinsic-play-director",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/playbooks/intrinsic-play-director/PLAYBOOK.md",
+      "package_path": "references/playbooks/intrinsic-play-director/PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "ui-ux-director": {
+      "kind": "playbook",
+      "owner": "ui-ux-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/PLAYBOOK.md",
+      "package_path": "PLAYBOOK.md",
+      "required_receipt": true
+    },
+    "flow-director": {
+      "kind": "capability",
+      "owner": "intrinsic-play-director",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/flow-director.md",
+      "package_path": "references/flow-director.md",
+      "required_receipt": true
+    },
+    "procedural-route-director": {
+      "kind": "capability",
+      "owner": "game-dev-techniques",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/procedural-route-director.md",
+      "package_path": "references/procedural-route-director.md",
+      "required_receipt": true
+    },
+    "atmosphere-director": {
+      "kind": "capability",
+      "owner": "atmospheric-simulation-director",
+      "studio": "world-director",
+      "path": "world-director/references/atmosphere-director.md",
+      "package_path": "references/atmosphere-director.md",
+      "required_receipt": true
+    },
+    "gameplay-camera": {
+      "kind": "capability",
+      "owner": "perception-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/gameplay-camera.md",
+      "package_path": "references/gameplay-camera.md",
+      "required_receipt": true
+    },
+    "cinematic-camera": {
+      "kind": "capability",
+      "owner": "cinematography-director",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/camera-director.md",
+      "package_path": "references/camera-director.md",
+      "required_receipt": true
+    },
+    "planetary-rendering": {
+      "kind": "capability",
+      "owner": "geospatial-world-director",
+      "studio": "world-director",
+      "path": "world-director/references/planetary-rendering.md",
+      "package_path": "references/planetary-rendering.md",
+      "required_receipt": true
+    },
+    "volumetric-rendering": {
+      "kind": "capability",
+      "owner": "rendering-architect",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/volumetric-rendering.md",
+      "package_path": "references/volumetric-rendering.md",
+      "required_receipt": true
+    },
+    "particle-vfx-direction": {
+      "kind": "capability",
+      "owner": "rendering-architect",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/particle-vfx-direction.md",
+      "package_path": "references/particle-vfx-direction.md",
+      "required_receipt": true
+    },
+    "image-pipeline-architecture": {
+      "kind": "capability",
+      "owner": "rendering-architect",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/image-pipeline-architecture.md",
+      "package_path": "references/image-pipeline-architecture.md",
+      "required_receipt": true
+    },
+    "spatial-audio-engineering": {
+      "kind": "capability",
+      "owner": "game-audio",
+      "studio": "game-audio",
+      "path": "game-audio/references/spatial-audio-engineering.md",
+      "package_path": "references/spatial-audio-engineering.md",
+      "required_receipt": true
+    },
+    "multisensory-integration": {
+      "kind": "capability",
+      "owner": "simulation-architect",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/multisensory-integration.md",
+      "package_path": "references/multisensory-integration.md",
+      "required_receipt": true
+    },
+    "render-diagnostics": {
+      "kind": "capability",
+      "owner": "rendering-architect",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/render-diagnostics.md",
+      "package_path": "references/render-diagnostics.md",
+      "required_receipt": true
+    },
+    "environmental-consistency": {
+      "kind": "capability",
+      "owner": "environmental-causality",
+      "studio": "world-director",
+      "path": "world-director/references/environmental-consistency.md",
+      "package_path": "references/environmental-consistency.md",
+      "required_receipt": true
+    },
+    "perceptual-geometry": {
+      "kind": "capability",
+      "owner": "3d-asset-director",
+      "studio": "3d-asset-director",
+      "path": "3d-asset-director/references/perceptual-geometry.md",
+      "package_path": "references/perceptual-geometry.md",
+      "required_receipt": true
+    },
+    "world-streaming": {
+      "kind": "capability",
+      "owner": "world-streaming-director",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/world-streaming.md",
+      "package_path": "references/world-streaming.md",
+      "required_receipt": true
+    },
+    "adaptive-quality": {
+      "kind": "capability",
+      "owner": "performance-director",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/adaptive-quality.md",
+      "package_path": "references/adaptive-quality.md",
+      "required_receipt": true
+    },
+    "autonomous-playtesting": {
+      "kind": "capability",
+      "owner": "replay-verification-director",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/autonomous-playtesting.md",
+      "package_path": "references/autonomous-playtesting.md",
+      "required_receipt": true
+    },
+    "disturbance-fields": {
+      "kind": "capability",
+      "owner": "environmental-causality",
+      "studio": "world-director",
+      "path": "world-director/references/disturbance-fields.md",
+      "package_path": "references/disturbance-fields.md",
+      "required_receipt": true
+    },
+    "analytical-effects": {
+      "kind": "capability",
+      "owner": "shader-atlas",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/analytical-effects.md",
+      "package_path": "references/analytical-effects.md",
+      "required_receipt": true
+    },
+    "observer-dynamics": {
+      "kind": "capability",
+      "owner": "cinematography-director",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/observer-dynamics.md",
+      "package_path": "references/observer-dynamics.md",
+      "required_receipt": true
+    },
+    "acoustic-propagation": {
+      "kind": "capability",
+      "owner": "game-audio",
+      "studio": "game-audio",
+      "path": "game-audio/references/acoustic-propagation.md",
+      "package_path": "references/acoustic-propagation.md",
+      "required_receipt": true
+    },
+    "participating-media": {
+      "kind": "capability",
+      "owner": "atmospheric-simulation-director",
+      "studio": "world-director",
+      "path": "world-director/references/participating-media.md",
+      "package_path": "references/participating-media.md",
+      "required_receipt": true
+    },
+    "temporal-orchestration": {
+      "kind": "capability",
+      "owner": "simulation-architect",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/temporal-orchestration.md",
+      "package_path": "references/temporal-orchestration.md",
+      "required_receipt": true
+    },
+    "animal-behaviour-director": {
+      "kind": "capability",
+      "owner": "simulation-architect",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/animal-behaviour-director.md",
+      "package_path": "references/animal-behaviour-director.md",
+      "required_receipt": true
+    },
+    "predator-prey-director": {
+      "kind": "capability",
+      "owner": "game-dev-techniques",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/predator-prey-director.md",
+      "package_path": "references/predator-prey-director.md",
+      "required_receipt": true
+    },
+    "scale-perspective-director": {
+      "kind": "capability",
+      "owner": "perception-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/scale-perspective-director.md",
+      "package_path": "references/scale-perspective-director.md",
+      "required_receipt": true
+    },
+    "tension-director": {
+      "kind": "capability",
+      "owner": "encounter-director",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/tension-director.md",
+      "package_path": "references/tension-director.md",
+      "required_receipt": true
+    },
+    "collective-intelligence-director": {
+      "kind": "capability",
+      "owner": "simulation-architect",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/collective-intelligence-director.md",
+      "package_path": "references/collective-intelligence-director.md",
+      "required_receipt": true
+    },
+    "environmental-interaction-director": {
+      "kind": "capability",
+      "owner": "environmental-causality",
+      "studio": "world-director",
+      "path": "world-director/references/environmental-interaction-director.md",
+      "package_path": "references/environmental-interaction-director.md",
+      "required_receipt": true
+    },
+    "hydrology-aquatic-environments-director": {
+      "kind": "capability",
+      "owner": "environmental-causality",
+      "studio": "world-director",
+      "path": "world-director/references/hydrology-aquatic-environments-director.md",
+      "package_path": "references/hydrology-aquatic-environments-director.md",
+      "required_receipt": true
+    },
+    "ecological-succession-habitat-director": {
+      "kind": "capability",
+      "owner": "world-director",
+      "studio": "world-director",
+      "path": "world-director/references/ecological-succession-habitat-director.md",
+      "package_path": "references/ecological-succession-habitat-director.md",
+      "required_receipt": true
+    },
+    "wildlife-social-ecology-director": {
+      "kind": "capability",
+      "owner": "simulation-architect",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/wildlife-social-ecology-director.md",
+      "package_path": "references/wildlife-social-ecology-director.md",
+      "required_receipt": true
+    },
+    "human-activities-social-choreography-director": {
+      "kind": "capability",
+      "owner": "everyday-life-director",
+      "studio": "world-director",
+      "path": "world-director/references/human-activities-social-choreography-director.md",
+      "package_path": "references/human-activities-social-choreography-director.md",
+      "required_receipt": true
+    },
+    "material-history-weathering-director": {
+      "kind": "capability",
+      "owner": "shader-atlas",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/material-history-weathering-director.md",
+      "package_path": "references/material-history-weathering-director.md",
+      "required_receipt": true
+    },
+    "environmental-discovery-traversal-director": {
+      "kind": "capability",
+      "owner": "world-director",
+      "studio": "world-director",
+      "path": "world-director/references/environmental-discovery-traversal-director.md",
+      "package_path": "references/environmental-discovery-traversal-director.md",
+      "required_receipt": true
+    },
+    "cinematic-composition": {
+      "kind": "capability",
+      "owner": "world-taste",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/cinematic-composition.md",
+      "package_path": "references/cinematic-composition.md",
+      "required_receipt": true
+    },
+    "diegetic-interface-design": {
+      "kind": "capability",
+      "owner": "ui-ux-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/diegetic-interface-design.md",
+      "package_path": "references/diegetic-interface-design.md",
+      "required_receipt": true
+    },
+    "temporal-gameplay": {
+      "kind": "capability",
+      "owner": "encounter-director",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/temporal-gameplay.md",
+      "package_path": "references/temporal-gameplay.md",
+      "required_receipt": true
+    },
+    "traversal-validation": {
+      "kind": "capability",
+      "owner": "replay-verification-director",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/traversal-validation.md",
+      "package_path": "references/traversal-validation.md",
+      "required_receipt": true
+    },
+    "visual-identity": {
+      "kind": "capability",
+      "owner": "world-taste",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/visual-identity.md",
+      "package_path": "references/visual-identity.md",
+      "required_receipt": true
+    },
+    "risk-reward-economy": {
+      "kind": "capability",
+      "owner": "progression-lab",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/risk-reward-economy.md",
+      "package_path": "references/risk-reward-economy.md",
+      "required_receipt": true
+    },
+    "environmental-progression": {
+      "kind": "capability",
+      "owner": "environmental-causality",
+      "studio": "world-director",
+      "path": "world-director/references/environmental-progression.md",
+      "package_path": "references/environmental-progression.md",
+      "required_receipt": true
+    },
+    "contextual-onboarding": {
+      "kind": "capability",
+      "owner": "ui-ux-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/contextual-onboarding.md",
+      "package_path": "references/contextual-onboarding.md",
+      "required_receipt": true
+    },
+    "adaptive-tutorial-director": {
+      "kind": "capability",
+      "owner": "ui-ux-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/adaptive-tutorial-director.md",
+      "package_path": "references/adaptive-tutorial-director.md",
+      "required_receipt": true
+    },
+    "player-psychology-director": {
+      "kind": "capability",
+      "owner": "ui-ux-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/player-psychology-director.md",
+      "package_path": "references/player-psychology-director.md",
+      "required_receipt": true
+    },
+    "mobile-ergonomics-director": {
+      "kind": "capability",
+      "owner": "ui-ux-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/mobile-ergonomics-director.md",
+      "package_path": "references/mobile-ergonomics-director.md",
+      "required_receipt": true
+    },
+    "interaction-feedback-director": {
+      "kind": "capability",
+      "owner": "ui-ux-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/interaction-feedback-director.md",
+      "package_path": "references/interaction-feedback-director.md",
+      "required_receipt": true
+    },
+    "ux-research-lab": {
+      "kind": "capability",
+      "owner": "replay-verification-director",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/playbooks/replay-verification-director/references/ux-research-lab.md",
+      "package_path": "references/playbooks/replay-verification-director/references/ux-research-lab.md",
+      "required_receipt": true
+    },
+    "tutorial-runtime": {
+      "kind": "capability",
+      "owner": "game-dev-techniques",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/tutorial-runtime.md",
+      "package_path": "references/tutorial-runtime.md",
+      "required_receipt": true
+    },
+    "design-system-director": {
+      "kind": "capability",
+      "owner": "ui-ux-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/design-system-director.md",
+      "package_path": "references/design-system-director.md",
+      "required_receipt": true
+    },
+    "accessibility-director": {
+      "kind": "capability",
+      "owner": "ui-ux-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/accessibility-director.md",
+      "package_path": "references/accessibility-director.md",
+      "required_receipt": true
+    },
+    "information-architecture-director": {
+      "kind": "capability",
+      "owner": "ui-ux-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/information-architecture-director.md",
+      "package_path": "references/information-architecture-director.md",
+      "required_receipt": true
+    },
+    "player-analytics-director": {
+      "kind": "capability",
+      "owner": "replay-verification-director",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/playbooks/replay-verification-director/references/player-analytics-director.md",
+      "package_path": "references/playbooks/replay-verification-director/references/player-analytics-director.md",
+      "required_receipt": true
+    },
+    "localization-director": {
+      "kind": "capability",
+      "owner": "ui-ux-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/localization-director.md",
+      "package_path": "references/localization-director.md",
+      "required_receipt": true
+    },
+    "geological-reconstruction": {
+      "kind": "capability",
+      "owner": "geospatial-world-director",
+      "studio": "world-director",
+      "path": "world-director/references/geological-reconstruction.md",
+      "package_path": "references/geological-reconstruction.md",
+      "required_receipt": true
+    },
+    "atmospheric-simulation": {
+      "kind": "capability",
+      "owner": "atmospheric-simulation-director",
+      "studio": "world-director",
+      "path": "world-director/references/atmospheric-simulation.md",
+      "package_path": "references/atmospheric-simulation.md",
+      "required_receipt": true
+    },
+    "adaptive-performance-controller": {
+      "kind": "capability",
+      "owner": "performance-director",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/adaptive-performance-controller.md",
+      "package_path": "references/adaptive-performance-controller.md",
+      "required_receipt": true
+    },
+    "embodied-camera": {
+      "kind": "capability",
+      "owner": "embodiment-director",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/embodied-camera.md",
+      "package_path": "references/embodied-camera.md",
+      "required_receipt": true
+    },
+    "surface-memory": {
+      "kind": "capability",
+      "owner": "material-memory-director",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/surface-memory.md",
+      "package_path": "references/surface-memory.md",
+      "required_receipt": true
+    },
+    "procedural-soundscape": {
+      "kind": "capability",
+      "owner": "game-audio",
+      "studio": "game-audio",
+      "path": "game-audio/references/procedural-soundscape.md",
+      "package_path": "references/procedural-soundscape.md",
+      "required_receipt": true
+    },
+    "journey-director": {
+      "kind": "capability",
+      "owner": "imminence",
+      "studio": "world-director",
+      "path": "world-director/references/journey-director.md",
+      "package_path": "references/journey-director.md",
+      "required_receipt": true
+    },
+    "physiological-simulation": {
+      "kind": "capability",
+      "owner": "simulation-architect",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/physiological-simulation.md",
+      "package_path": "references/physiological-simulation.md",
+      "required_receipt": true
+    },
+    "geometry-intelligence": {
+      "kind": "capability",
+      "owner": "rendering-architect",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/geometry-intelligence.md",
+      "package_path": "references/geometry-intelligence.md",
+      "required_receipt": true
+    },
+    "visibility-intelligence": {
+      "kind": "capability",
+      "owner": "rendering-architect",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/visibility-intelligence.md",
+      "package_path": "references/visibility-intelligence.md",
+      "required_receipt": true
+    },
+    "temporal-stability-director": {
+      "kind": "capability",
+      "owner": "rendering-architect",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/temporal-stability-director.md",
+      "package_path": "references/temporal-stability-director.md",
+      "required_receipt": true
+    },
+    "illumination-systems": {
+      "kind": "capability",
+      "owner": "rendering-architect",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/illumination-systems.md",
+      "package_path": "references/illumination-systems.md",
+      "required_receipt": true
+    },
+    "adaptive-rendering-governor": {
+      "kind": "capability",
+      "owner": "performance-director",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/adaptive-rendering-governor.md",
+      "package_path": "references/adaptive-rendering-governor.md",
+      "required_receipt": true
+    },
+    "rendering-diagnostics": {
+      "kind": "capability",
+      "owner": "visual-critic",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/rendering-diagnostics.md",
+      "package_path": "references/rendering-diagnostics.md",
+      "required_receipt": true
+    },
+    "perceptual-sampling": {
+      "kind": "capability",
+      "owner": "rendering-architect",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/perceptual-sampling.md",
+      "package_path": "references/perceptual-sampling.md",
+      "required_receipt": true
+    },
+    "rendering-qualification": {
+      "kind": "capability",
+      "owner": "replay-verification-director",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/rendering-qualification.md",
+      "package_path": "references/rendering-qualification.md",
+      "required_receipt": true
+    },
+    "artistic-world-transformation": {
+      "kind": "capability",
+      "owner": "world-taste",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/artistic-world-transformation.md",
+      "package_path": "references/artistic-world-transformation.md",
+      "required_receipt": true
+    },
+    "perceptual-identity-and-continuity": {
+      "kind": "capability",
+      "owner": "perception-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/perceptual-identity-and-continuity.md",
+      "package_path": "references/perceptual-identity-and-continuity.md",
+      "required_receipt": true
+    },
+    "environmental-transition-director": {
+      "kind": "capability",
+      "owner": "world-streaming-director",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/environmental-transition-director.md",
+      "package_path": "references/environmental-transition-director.md",
+      "required_receipt": true
+    },
+    "companion-intelligence": {
+      "kind": "capability",
+      "owner": "living-worlds",
+      "studio": "world-director",
+      "path": "world-director/references/companion-intelligence.md",
+      "package_path": "references/companion-intelligence.md",
+      "required_receipt": true
+    },
+    "living-cultural-references": {
+      "kind": "capability",
+      "owner": "encounter-director",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/living-cultural-references.md",
+      "package_path": "references/living-cultural-references.md",
+      "required_receipt": true
+    },
+    "environmental-memory": {
+      "kind": "capability",
+      "owner": "environmental-causality",
+      "studio": "world-director",
+      "path": "world-director/references/environmental-memory.md",
+      "package_path": "references/environmental-memory.md",
+      "required_receipt": true
+    },
+    "living-cartography": {
+      "kind": "capability",
+      "owner": "ui-ux-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/living-cartography.md",
+      "package_path": "references/living-cartography.md",
+      "required_receipt": true
+    },
+    "emotional-pacing-director": {
+      "kind": "capability",
+      "owner": "imminence",
+      "studio": "world-director",
+      "path": "world-director/references/emotional-pacing-director.md",
+      "package_path": "references/emotional-pacing-director.md",
+      "required_receipt": true
+    }
+  },
+  "release_expectations": {
+    "public_studios": 8,
+    "roles": 32,
+    "decision_keys": 31,
+    "capabilities": 78,
+    "dedicated_eval_suites": 32
+  }
+}

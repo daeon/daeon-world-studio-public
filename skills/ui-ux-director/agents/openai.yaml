@@ -1,0 +1,8 @@
+interface:
+  display_name: "Player Experience Studio"
+  short_description: "Design player journeys, adaptive help, controls and access"
+  default_prompt: "Use $ui-ux-director to audit one player decision with the HUD hidden and audio muted, verifying legibility, safe reach, and accessible fallbacks."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,157 @@
+{
+  "damavand": {
+    "facts": ["huntingEnabledByDefault", "huntingCostPerAction", "perchRules", "flightDragModel", "travelMultiplier", "simulationRate"],
+    "decisions": {
+      "huntEntry": {
+        "depends": ["huntingEnabledByDefault"],
+        "owner": "encounter",
+        "check": "Start with a fresh save and fly past prey. Confirm peaceful flight until the player deliberately enables hunting."
+      },
+      "staminaDebit": {
+        "depends": ["huntEntry", "huntingCostPerAction", "perchRules"],
+        "owner": "runtime",
+        "check": "Match reserve changes to charge IDs. Charge an eligible action once and repeat during a tour and on a perch with zero hunting debit."
+      },
+      "peacefulReplay": {
+        "depends": ["staminaDebit"],
+        "owner": "replay",
+        "check": "Perch during a chase, resume touring and compare the next wildlife encounter with a peaceful control. Check for stale chase events and keep unrelated wildlife active."
+      },
+      "glideEnergy": {
+        "depends": ["flightDragModel", "simulationRate"],
+        "owner": "simulation",
+        "check": "Compare still-air unpowered glides with drag enabled and disabled. Account for speed and altitude in J/kg separately from hunting stamina."
+      },
+      "wingLoads": {
+        "depends": ["glideEnergy", "travelMultiplier"],
+        "owner": "motion",
+        "check": "Compare wing loading and stroke timing through the same bank at normal and accelerated travel. Use the declared simulation clock."
+      },
+      "stormClock": {
+        "depends": ["travelMultiplier", "simulationRate"],
+        "owner": "atmosphere",
+        "check": "Track a cloud front at a fixed world point through a speed change. Check drift against elapsed weather time, independent of distance flown."
+      }
+    }
+  },
+  "nabard": {
+    "facts": ["capturePolicy", "resumeInputPolicy", "yawSensitivity", "cameraSmoothing", "touchMapping"],
+    "decisions": {
+      "relativeInput": {
+        "depends": ["capturePolicy", "resumeInputPolicy"],
+        "owner": "runtime",
+        "check": "Pause with Escape and resume twice. Record relative deltas through a movement longer than the screen width and reject stale motion on resume."
+      },
+      "acceptedYaw": {
+        "depends": ["relativeInput", "yawSensitivity"],
+        "owner": "runtime",
+        "check": "Compare accumulated yaw for equal relative motion before and after each pause. Check for a stop or reversal at a screen edge."
+      },
+      "displayedHeading": {
+        "depends": ["acceptedYaw", "cameraSmoothing"],
+        "owner": "perception",
+        "check": "Compare displayed heading with recorded yaw through a full turn. Locate the first frame of any freeze or delayed recovery."
+      },
+      "captureFallback": {
+        "depends": ["capturePolicy", "resumeInputPolicy"],
+        "owner": "interface",
+        "check": "Deny pointer capture, then return to controls using the keyboard and confirm the player can resume or leave."
+      },
+      "touchSteering": {
+        "depends": ["touchMapping", "resumeInputPolicy", "yawSensitivity"],
+        "owner": "replay",
+        "check": "Repeat a touch drag across pause and resume. Check that lifting the old finger stops rotation and a fresh drag steers normally."
+      }
+    }
+  },
+  "dune-rider": {
+    "facts": ["suspensionModel", "terrainContact", "seatResponse", "impactMix", "cameraResponse", "vehicleSpecialization", "questPolicy"],
+    "decisions": {
+      "wheelSupport": {
+        "depends": ["suspensionModel", "terrainContact", "vehicleSpecialization"],
+        "owner": "simulation",
+        "check": "Replay one crest and an airborne near miss. Compare per-wheel load with the contact tick and verify zero tire support in the air."
+      },
+      "landingEvent": {
+        "depends": ["wheelSupport"],
+        "owner": "runtime",
+        "check": "Verify a single touchdown event per qualifying contact and confirm that an airborne near miss emits none."
+      },
+      "seatLoad": {
+        "depends": ["landingEvent", "seatResponse"],
+        "owner": "motion",
+        "check": "Compare seat compression onset and recovery against the same contact trace with the seat response enabled and disabled."
+      },
+      "impactSound": {
+        "depends": ["landingEvent", "impactMix"],
+        "owner": "audio",
+        "check": "Record sound onset against the landing event. Mute the cue, repeat the crest and compare the unchanged suspension trace."
+      },
+      "driverView": {
+        "depends": ["landingEvent", "cameraResponse"],
+        "owner": "perception",
+        "check": "Compare the next ridge's visibility from the driver seat with the landing camera response enabled and disabled."
+      },
+      "feltContact": {
+        "depends": ["seatLoad", "impactSound", "driverView"],
+        "owner": "embodiment",
+        "check": "Remove each channel separately and ask a driver when the tires regained support. Compare the answer with the first loaded tick."
+      },
+      "openDesert": {
+        "depends": ["vehicleSpecialization", "questPolicy"],
+        "owner": "intrinsic",
+        "check": "Decline quests and drive the stock buggy freely. Compare a specialized route and check whether a visitor chooses to retry it without rewards."
+      }
+    }
+  },
+  "bam": {
+    "facts": ["approachSpeed", "jumpWindowTicks", "touchConsumption", "cameraLead", "recoveryTicks", "readoutScale"],
+    "decisions": {
+      "jumpCommit": {
+        "depends": ["approachSpeed", "jumpWindowTicks", "touchConsumption"],
+        "owner": "runtime",
+        "check": "Tap one tick inside and outside the legal window on the same approach. Repeat with a held finger, cancellation and a long frame. Require at most one committed jump."
+      },
+      "gapSightline": {
+        "depends": ["approachSpeed", "cameraLead"],
+        "owner": "perception",
+        "check": "Record the first usable view of the landing edge along a clean line and a near miss in portrait and landscape."
+      },
+      "warningMargin": {
+        "depends": ["gapSightline", "jumpCommit"],
+        "owner": "interface",
+        "check": "Compare the first usable warning with the last valid tap on each route. Identify where the cue arrives after commitment."
+      },
+      "landingAgency": {
+        "depends": ["jumpCommit", "recoveryTicks"],
+        "owner": "replay",
+        "check": "Compare the first accepted steering or jump input after landing across display rates, pause and retry. Preserve deliberate recovery time."
+      },
+      "speedReadout": {
+        "depends": ["readoutScale", "approachSpeed"],
+        "owner": "interface",
+        "check": "Change only the displayed units and verify the label and digits at peak speed. The recorded jump tick and landing position must remain unchanged."
+      }
+    }
+  },
+  "mcboat": {
+    "facts": ["questPolicy", "stockBoatHandling", "vehicleSpecialization", "upgradeRequirements"],
+    "decisions": {
+      "freeLaunch": {
+        "depends": ["questPolicy", "upgradeRequirements"],
+        "owner": "progression",
+        "check": "Start a fresh trip, decline quests and upgrades and verify that the stock boat can depart, explore and return."
+      },
+      "routeChoice": {
+        "depends": ["stockBoatHandling", "vehicleSpecialization"],
+        "owner": "simulation",
+        "check": "Replay a familiar turn in the stock and specialized boat from the same starting conditions. Identify the line or use that actually changes."
+      },
+      "voluntaryReturn": {
+        "depends": ["freeLaunch", "routeChoice"],
+        "owner": "intrinsic",
+        "check": "Hide rewards and offer the original route again. Observe whether a visitor voluntarily uses the specialization and compare a trip with upgrades absent."
+      }
+    }
+  }
+}

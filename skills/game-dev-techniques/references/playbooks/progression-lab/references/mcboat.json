@@ -1,0 +1,12 @@
+{
+  "start": {},
+  "goals": ["cross-swell", "read-channel"],
+  "actions": [
+    {"id":"survey-breakwater", "seconds":40, "give":{"salvage":2}},
+    {"id":"level-2", "requires":["survey-breakwater"]},
+    {"id":"fit-fins", "requires":["level-2"], "cost":{"salvage":2}, "seconds":5},
+    {"id":"fit-sonar", "requires":["level-2"], "cost":{"salvage":2}, "seconds":5},
+    {"id":"cross-swell", "requires":["fit-fins"], "seconds":35},
+    {"id":"read-channel", "requires":["fit-sonar"], "seconds":25}
+  ]
+}

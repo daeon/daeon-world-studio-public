@@ -1,0 +1,22 @@
+{
+  "project": "bam-demo",
+  "tool": "Daeon audio bank",
+  "version": "4.1.0",
+  "operation": "bank",
+  "inputs": {
+    "recipe": "../game-audio/scripts/tick.json",
+    "source": "../game-audio/scripts/sound.mjs",
+    "renderer": "../game-audio/scripts/audio.mjs"
+  },
+  "settings": {
+    "bus": "effects",
+    "trigger": "confirmed streak"
+  },
+  "cost": {
+    "amount": 0,
+    "unit": "local"
+  },
+  "rights": "Original procedural effect, review any added layers independently.",
+  "fallback": "Keep the existing confirmation or a visual-only cue.",
+  "acceptance": "Compare matched event IDs, peak, master mute, resume and repeated taps on target playback."
+}

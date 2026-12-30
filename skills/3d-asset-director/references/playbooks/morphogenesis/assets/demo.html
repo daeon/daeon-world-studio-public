@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morphogenesis · Rosette</title>
+<style>
+body{background:#091f27;color:#ffe3b2;text-align:center;font:16px system-ui;margin:0}
+canvas{width:min(95vw,65vh);display:block;margin:auto}
+fieldset{display:flex;justify-content:center;flex-wrap:wrap;border:0;gap:1em}
+input{accent-color:#eebb7b;vertical-align:middle}button{background:#19414a;color:inherit;border:1px solid #b79668;padding:.7em 1em;border-radius:2em;font:inherit}
+</style>
+<h1>Rosette</h1><canvas width="800" height="800" aria-label="Three tiers of jade petals with gold edges"></canvas>
+<button id="motion">Pause</button> <button id="choose">Mark next petal</button> <button id="reset">Reset</button>
+<div id="panel"></div>
+<script type="module">
+import {rosette} from './lib/specimen.mjs'
+import {inspect} from './lib/inspector.mjs'
+const $=id=>document.getElementById(id),ctx=document.querySelector('canvas').getContext('2d'),evaluate=rosette()
+const s={time:0,seed:11,petals:12,wind:.5,progress:.8,choices:[],beat:'return'}
+let paused=matchMedia('(prefers-reduced-motion: reduce)').matches,last=0
+inspect($('panel'),{seed:[1,99,1],petals:[4,24,1],wind:[0,2,.1],progress:[0,1,.01]},s,()=>{s.choices.length=Math.min(s.choices.length,s.petals);draw()})
+function draw(){
+ const {geometry:g,petals}=evaluate(s)
+ ctx.clearRect(0,0,800,800)
+ for(let tier=0;tier<3;tier++)for(const p of petals){
+  ctx.save();ctx.translate(400,400);ctx.rotate(p.angle+tier*Math.PI/s.petals)
+  const r=345*p.scale*(1-.26*tier),a=p.lift+tier*.13
+  const grad=ctx.createLinearGradient(0,0,r,0)
+  grad.addColorStop(0,'#082029');grad.addColorStop(.65,'hsl('+p.color*360+' 60% '+(28+10*tier)+'%)');grad.addColorStop(1,'#f7cf88')
+  ctx.fillStyle=grad;ctx.strokeStyle=p.accent?'#fff4bf':'#be9b64';ctx.lineWidth=p.accent?4:1
+  const point=i=>ctx.lineTo(r*(g.position[i]*Math.cos(a)-g.position[i+2]*Math.sin(a)),r*g.position[i+1])
+  ctx.beginPath()
+  for(let i=0;i<g.position.length;i+=3*g.columns)point(i)
+  for(let i=g.position.length-3;i>=0;i-=3*g.columns)point(i)
+  ctx.closePath();ctx.fill();ctx.stroke()
+  if(tier===0&&p.marked){ctx.translate(r*.64,0);ctx.rotate(-p.angle);ctx.fillStyle='#fff';ctx.font='bold 20px sans-serif';ctx.fillText(p.order,-6,6)}
+  ctx.restore()
+ }
+ $('motion').textContent=paused?'Play':'Pause'
+}
+$('motion').onclick=()=>{paused=!paused;draw()}
+$('choose').onclick=()=>{if(s.choices.length<s.petals)s.choices.push(s.choices.length);draw()}
+$('reset').onclick=()=>{s.time=0;s.choices=[];draw()}
+function frame(t){if(!paused&&!document.hidden){s.time+=Math.min(.05,(t-last)/1000);draw()}last=t;requestAnimationFrame(frame)}
+draw();requestAnimationFrame(frame)
+</script></html>

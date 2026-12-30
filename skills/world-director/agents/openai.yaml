@@ -1,0 +1,8 @@
+interface:
+  display_name: "World Design"
+  short_description: "Shape place, geography, ecology, atmosphere, and daily life"
+  default_prompt: "Use $world-director to compose one approach and reverse sightline around a changing light or weather state while keeping navigation landmarks invariant."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "nabard.crossing.en",
+    "locale": "en-US",
+    "text": "Stop! Enghelab is blocked.",
+    "caption": "Stop! Enghelab is blocked.",
+    "delivery": "Urgent, first word clear over traffic",
+    "pronunciation": "Confirm Enghelab with a Tehran speaker.",
+    "route": "kokoro",
+    "captionStartMs": 0, "actionableMs": 350, "captionEndMs": 2200, "deadlineMs": 950
+  },
+  {
+    "id": "nabard.crossing.fa",
+    "locale": "fa-IR",
+    "text": "وایسا! انقلاب بسته‌ست.",
+    "caption": "وایسا! انقلاب بسته‌ست.",
+    "delivery": "Urgent, first word clear over traffic",
+    "pronunciation": "Confirm colloquial Tehran delivery with a fluent listener.",
+    "route": "existing",
+    "captionStartMs": 0, "actionableMs": 450, "captionEndMs": 2200, "deadlineMs": 950
+  }
+]

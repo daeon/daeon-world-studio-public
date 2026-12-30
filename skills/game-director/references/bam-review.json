@@ -1,0 +1,13 @@
+{
+  "goal":"Keep the landing readable without changing player control.",
+  "keys":["perception","critique"],
+  "mode":"build",
+  "lead":"game-director",
+  "writes":{"perception":["dist/view.js","dist/perception.js"]},
+  "fields":[
+    {"id":"resolved-contact","class":"event","writer":"host","readers":["perception"],"contract":"Time in seconds, surface and normalized impact before velocity clamping"},
+    {"id":"camera","class":"view","writer":"perception","readers":["critique"],"contract":"Pose in metres, vertical FOV in degrees and real HUD in CSS pixels"}
+  ],
+  "handoffs":[{"from":"perception","to":"critique","output":"Same-route frames plus a held-out aspect","test":"Compare the lip, apex, contact, recovery and restart with the original input trace"}],
+  "checks":{"perception":"Confirm unchanged host trace at three cadences and steady mode","critique":"Rank visibility faults and recheck the withheld view on the final build"}
+}

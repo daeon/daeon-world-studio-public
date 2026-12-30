@@ -1,0 +1,25 @@
+{
+  "project": "enghelab-demo",
+  "tool": "Daeon repair surface",
+  "version": "4.1.0",
+  "operation": "bake",
+  "inputs": {
+    "baker": "../rendering-architect/scripts/material_family.py"
+  },
+  "settings": {
+    "seed": 91,
+    "weather": 35,
+    "sizes": [
+      512,
+      256,
+      128
+    ]
+  },
+  "cost": {
+    "amount": 0,
+    "unit": "local"
+  },
+  "rights": "Original procedural recipe. Track donor references separately if introduced.",
+  "fallback": "Keep the previous surface until the curb and highlight match.",
+  "acceptance": "Check the structural mask and normals across weather and inspect material channels at each tier."
+}

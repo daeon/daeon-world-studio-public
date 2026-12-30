@@ -1,0 +1,2592 @@
+{
+  "schema_version": 1,
+  "purpose": "Routing index only. Read the referenced guidance and assess project constraints before choosing or implementing a technique. Tags are discovery aids, not compatibility guarantees.",
+  "techniques": [
+    {
+      "id": "input-buffering",
+      "name": "Input buffering",
+      "domain": "mechanics",
+      "summary": "Preserve short-lived action intent until the next valid state.",
+      "tags": [
+        "input",
+        "game-feel",
+        "action",
+        "platformer",
+        "latency"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "coyote-time",
+      "name": "Grounding grace and coyote time",
+      "domain": "mechanics",
+      "summary": "Permit a bounded action window around a lost grounding condition.",
+      "tags": [
+        "input",
+        "game-feel",
+        "platformer",
+        "movement"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "variable-jump",
+      "name": "Variable jump and controlled movement",
+      "domain": "mechanics",
+      "summary": "Tune acceleration, release response and commitment around intended control.",
+      "tags": [
+        "movement",
+        "action",
+        "platformer",
+        "control"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "movement-response",
+      "name": "Movement and steering response",
+      "domain": "mechanics",
+      "summary": "Make acceleration, braking, turning and recovery predictable.",
+      "tags": [
+        "racing",
+        "sports",
+        "action",
+        "game-feel"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "selection-and-targeting",
+      "name": "Selection and targeting",
+      "domain": "mechanics",
+      "summary": "Resolve intended targets through explicit priority, preview and cancellation.",
+      "tags": [
+        "strategy",
+        "tactics",
+        "input",
+        "interface"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "combat-telegraphs",
+      "name": "Combat telegraphs and commitments",
+      "domain": "mechanics",
+      "summary": "Expose windup, commitment, active effect and recovery so decisions are readable.",
+      "tags": [
+        "combat",
+        "action",
+        "readability"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "hit-resolution",
+      "name": "Hit and damage resolution",
+      "domain": "mechanics",
+      "summary": "Separate detecting an interaction from applying rules and presenting feedback.",
+      "tags": [
+        "combat",
+        "physics",
+        "authority",
+        "feedback"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "action-previews",
+      "name": "Action previews",
+      "domain": "mechanics",
+      "summary": "Show guaranteed outcomes and distinguish uncertainty before commitment.",
+      "tags": [
+        "tactics",
+        "board",
+        "puzzle",
+        "interface"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "turn-resolution",
+      "name": "Turn and phase resolution",
+      "domain": "mechanics",
+      "summary": "Define ordering, legal actions, simultaneous effects and terminal states.",
+      "tags": [
+        "turn-based",
+        "card",
+        "board",
+        "tactics"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "order-queues",
+      "name": "Orders and action queues",
+      "domain": "mechanics",
+      "summary": "Let players express deliberate plans with visible timing and cancellation.",
+      "tags": [
+        "strategy",
+        "simulation",
+        "commands"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "rule-oracles",
+      "name": "Explicit rules and legal-action models",
+      "domain": "mechanics",
+      "summary": "Represent legality and state transitions independently from presentation.",
+      "tags": [
+        "board",
+        "card",
+        "puzzle",
+        "text",
+        "testing"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "puzzle-constraints",
+      "name": "Puzzle constraints and deduction",
+      "domain": "mechanics",
+      "summary": "Design a small rule vocabulary with reachable solutions and legible inference.",
+      "tags": [
+        "puzzle",
+        "logic",
+        "solvability"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "undo-redo",
+      "name": "Undo and reversible experiments",
+      "domain": "mechanics",
+      "summary": "Restore meaningful state after exploratory or mistaken actions.",
+      "tags": [
+        "puzzle",
+        "creative",
+        "board",
+        "accessibility"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "source-sink-economy",
+      "name": "Source and sink economy analysis",
+      "domain": "mechanics",
+      "summary": "Track creation, conversion and removal of resources across viable strategies.",
+      "tags": [
+        "economy",
+        "idle",
+        "builder",
+        "rpg",
+        "balance"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "progression-dependencies",
+      "name": "Progression dependency graphs",
+      "domain": "mechanics",
+      "summary": "Expose prerequisites, opportunities and recovery routes for growth.",
+      "tags": [
+        "progression",
+        "rpg",
+        "educational",
+        "unlocks"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "difficulty-tuning",
+      "name": "Difficulty and challenge tuning",
+      "domain": "mechanics",
+      "summary": "Adjust the relevant skill demands while preserving understandable rules.",
+      "tags": [
+        "difficulty",
+        "learning",
+        "assistance",
+        "balance"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "feedback-loops",
+      "name": "Gameplay feedback loops",
+      "domain": "mechanics",
+      "summary": "Connect decisions and consequences without uncontrolled runaway advantages.",
+      "tags": [
+        "economy",
+        "strategy",
+        "balance",
+        "systems"
+      ],
+      "reference": "references/experience-and-mechanics.md"
+    },
+    {
+      "id": "level-topology",
+      "name": "Level topology",
+      "domain": "world",
+      "summary": "Design connectivity, loops, routes and bottlenecks around player decisions.",
+      "tags": [
+        "level-design",
+        "spatial",
+        "graph",
+        "exploration"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "landmarks-and-wayfinding",
+      "name": "Landmarks and wayfinding",
+      "domain": "world",
+      "summary": "Make orientation and goal discovery possible through recognizable structure.",
+      "tags": [
+        "exploration",
+        "navigation",
+        "readability"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "encounter-pacing",
+      "name": "Encounter and tension pacing",
+      "domain": "world",
+      "summary": "Sequence decisions, recovery and information according to the session experience.",
+      "tags": [
+        "pacing",
+        "horror",
+        "action",
+        "narrative"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "progression-gates",
+      "name": "Progression gates and alternate routes",
+      "domain": "world",
+      "summary": "Model access constraints without unintended softlocks or wasted exploration.",
+      "tags": [
+        "level-design",
+        "keys",
+        "quests",
+        "solvability"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "modular-worlds",
+      "name": "Modular world composition",
+      "domain": "world",
+      "summary": "Assemble reusable spaces under explicit connection and art constraints.",
+      "tags": [
+        "world",
+        "modular",
+        "production",
+        "level-design"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "authored-generated-hybrid",
+      "name": "Authored and generated composition",
+      "domain": "world",
+      "summary": "Preserve designed meaning while varying selected structures or details.",
+      "tags": [
+        "procedural",
+        "authored",
+        "world",
+        "roguelike"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "environmental-storytelling",
+      "name": "Environmental storytelling",
+      "domain": "world",
+      "summary": "Place evidence and consequences in spaces players can inspect and interpret.",
+      "tags": [
+        "narrative",
+        "world",
+        "discovery",
+        "exploration"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "world-state-consistency",
+      "name": "World state consistency",
+      "domain": "world",
+      "summary": "Keep location, knowledge, ownership and persistent consequences coherent.",
+      "tags": [
+        "world",
+        "simulation",
+        "narrative",
+        "persistence"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "narrative-facts",
+      "name": "Narrative facts and knowledge",
+      "domain": "narrative",
+      "summary": "Separate world truth, character beliefs and player knowledge with stable identifiers.",
+      "tags": [
+        "narrative",
+        "text",
+        "state",
+        "hidden-information"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "stateful-reconvergence",
+      "name": "Stateful branching and reconvergence",
+      "domain": "narrative",
+      "summary": "Rejoin narrative paths while preserving meaningful earlier consequences.",
+      "tags": [
+        "branching",
+        "visual-novel",
+        "dialogue",
+        "text"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "quest-state-machines",
+      "name": "Quest state machines",
+      "domain": "narrative",
+      "summary": "Model objective lifecycle, prerequisites and repeat-safe reward outcomes.",
+      "tags": [
+        "quests",
+        "rpg",
+        "progression",
+        "state"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "quest-dependency-graphs",
+      "name": "Quest dependency graphs",
+      "domain": "narrative",
+      "summary": "Validate alternative completion paths, missing actors and out-of-order progress.",
+      "tags": [
+        "quests",
+        "graph",
+        "solvability",
+        "rpg"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "conditional-dialogue",
+      "name": "Conditional dialogue",
+      "domain": "narrative",
+      "summary": "Select content from explicit facts, relationships and eligibility rules.",
+      "tags": [
+        "dialogue",
+        "text",
+        "rpg",
+        "npc"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "parser-affordances",
+      "name": "Parser vocabulary and disambiguation",
+      "domain": "narrative",
+      "summary": "Make plausible commands discoverable and clarify ambiguous references.",
+      "tags": [
+        "parser",
+        "text",
+        "interactive-fiction",
+        "usability"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "narrative-recap",
+      "name": "Transcripts and narrative recap",
+      "domain": "narrative",
+      "summary": "Help players reconstruct decisions, clues and goals across sessions.",
+      "tags": [
+        "text",
+        "visual-novel",
+        "accessibility",
+        "recap"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "narrative-validation",
+      "name": "Narrative reachability validation",
+      "domain": "narrative",
+      "summary": "Find missing continuations, contradictory facts and unintended dead ends.",
+      "tags": [
+        "narrative",
+        "testing",
+        "solvability",
+        "branching"
+      ],
+      "reference": "references/worlds-and-narrative.md"
+    },
+    {
+      "id": "fixed-timestep",
+      "name": "Fixed timestep and bounded catch-up",
+      "domain": "simulation",
+      "summary": "Advance authoritative simulation in explicit quanta with an overload policy.",
+      "tags": [
+        "physics",
+        "clock",
+        "timing",
+        "determinism"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "render-interpolation",
+      "name": "Simulation-to-render interpolation",
+      "domain": "simulation",
+      "summary": "Present between known states while preserving simulation ownership.",
+      "tags": [
+        "rendering",
+        "motion",
+        "timing",
+        "latency"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "named-clocks",
+      "name": "Explicit clock domains",
+      "domain": "simulation",
+      "summary": "Separate simulation, presentation, audio, monotonic and calendar time.",
+      "tags": [
+        "clock",
+        "timing",
+        "rhythm",
+        "idle",
+        "pause"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "discrete-event-simulation",
+      "name": "Discrete-event and turn simulation",
+      "domain": "simulation",
+      "summary": "Advance directly to meaningful events when continuous stepping adds no value.",
+      "tags": [
+        "turn-based",
+        "simulation",
+        "board",
+        "performance"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "kinematic-controller",
+      "name": "Kinematic character controller",
+      "domain": "simulation",
+      "summary": "Resolve authored movement with explicit slope, step and collision policies.",
+      "tags": [
+        "movement",
+        "platformer",
+        "physics",
+        "action"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "rigid-body-dynamics",
+      "name": "Rigid-body dynamics",
+      "domain": "simulation",
+      "summary": "Use forces, contacts and constraints for relevant emergent physical interactions.",
+      "tags": [
+        "physics",
+        "vehicles",
+        "simulation",
+        "destruction"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "analytic-motion",
+      "name": "Analytic motion",
+      "domain": "simulation",
+      "summary": "Evaluate closed-form trajectories when forces and constraints permit.",
+      "tags": [
+        "motion",
+        "physics",
+        "determinism",
+        "projectiles"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "semi-implicit-integration",
+      "name": "Semi-implicit integration",
+      "domain": "simulation",
+      "summary": "Update velocity before position in a bounded-step custom motion model.",
+      "tags": [
+        "physics",
+        "motion",
+        "numerics"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "spatial-partitioning",
+      "name": "Spatial grids and hashes",
+      "domain": "simulation",
+      "summary": "Restrict local interaction queries to relevant spatial neighborhoods.",
+      "tags": [
+        "scale",
+        "physics",
+        "simulation",
+        "crowds",
+        "performance"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "bounding-hierarchies",
+      "name": "Bounding hierarchies and broad phase",
+      "domain": "simulation",
+      "summary": "Prune spatial candidate pairs using distributions and update patterns.",
+      "tags": [
+        "physics",
+        "bvh",
+        "collision",
+        "performance"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "continuous-collision",
+      "name": "Sweeps and continuous collision detection",
+      "domain": "simulation",
+      "summary": "Test motion intervals for fast objects crossing thin or small geometry.",
+      "tags": [
+        "physics",
+        "collision",
+        "projectiles",
+        "tunneling"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "constraint-solving",
+      "name": "Constraint solving and substeps",
+      "domain": "simulation",
+      "summary": "Tune solver iterations and integration steps for required contacts and joints.",
+      "tags": [
+        "physics",
+        "stability",
+        "joints",
+        "simulation"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "sensors-and-queries",
+      "name": "Sensors and collision queries",
+      "domain": "simulation",
+      "summary": "Detect relevant interaction regions without requiring physical response.",
+      "tags": [
+        "triggers",
+        "collision",
+        "perception",
+        "queries"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "large-world-coordinates",
+      "name": "Large-world coordinate strategies",
+      "domain": "simulation",
+      "summary": "Preserve useful precision with regional coordinates or coordinated rebasing.",
+      "tags": [
+        "open-world",
+        "precision",
+        "physics",
+        "coordinates"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "component-composition",
+      "name": "Component composition",
+      "domain": "simulation",
+      "summary": "Combine capabilities with explicit ownership and lifecycle boundaries.",
+      "tags": [
+        "architecture",
+        "entities",
+        "composition"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "state-machines",
+      "name": "Finite and hierarchical state machines",
+      "domain": "simulation",
+      "summary": "Make legal transitions, interruption and orthogonal modes explicit.",
+      "tags": [
+        "state",
+        "architecture",
+        "actions",
+        "menus"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "commands-and-events",
+      "name": "Commands and bounded events",
+      "domain": "simulation",
+      "summary": "Separate requested intent from completed facts with defined identity and ordering.",
+      "tags": [
+        "commands",
+        "events",
+        "replay",
+        "architecture"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "entity-component-systems",
+      "name": "Entity-component systems",
+      "domain": "simulation",
+      "summary": "Use data and scheduling boundaries when composition or measured scale warrants them.",
+      "tags": [
+        "ecs",
+        "architecture",
+        "scale",
+        "performance"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "data-oriented-storage",
+      "name": "Data-oriented storage",
+      "domain": "simulation",
+      "summary": "Organize hot fields for actual access patterns and measured iteration costs.",
+      "tags": [
+        "soa",
+        "architecture",
+        "memory",
+        "performance"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "object-pooling",
+      "name": "Object pooling",
+      "domain": "simulation",
+      "summary": "Reuse measured high-churn objects while fully resetting ownership and state.",
+      "tags": [
+        "allocation",
+        "memory",
+        "particles",
+        "performance"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "deterministic-replay",
+      "name": "Deterministic replay",
+      "domain": "simulation",
+      "summary": "Control inputs, ordering, random streams and numerical assumptions within a declared environment.",
+      "tags": [
+        "replay",
+        "determinism",
+        "rollback",
+        "testing"
+      ],
+      "reference": "references/simulation-and-architecture.md"
+    },
+    {
+      "id": "behavior-trees",
+      "name": "Behavior trees",
+      "domain": "ai",
+      "summary": "Compose reactive tasks with explicit running, success, failure and abort semantics.",
+      "tags": [
+        "npc",
+        "behavior",
+        "ai",
+        "reactive"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "utility-ai",
+      "name": "Utility selection",
+      "domain": "ai",
+      "summary": "Choose actions from comparable scores with commitment and hysteresis.",
+      "tags": [
+        "npc",
+        "ai",
+        "needs",
+        "decisions"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "planning-goap",
+      "name": "Goal-oriented action planning",
+      "domain": "ai",
+      "summary": "Search preconditions, effects and costs to construct plans with recovery.",
+      "tags": [
+        "npc",
+        "ai",
+        "goap",
+        "planning"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "hierarchical-task-networks",
+      "name": "Hierarchical task decomposition",
+      "domain": "ai",
+      "summary": "Expand authored high-level goals into context-dependent subtasks.",
+      "tags": [
+        "npc",
+        "ai",
+        "htn",
+        "planning"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "minimax-search",
+      "name": "Minimax and alpha-beta search",
+      "domain": "ai",
+      "summary": "Evaluate adversarial legal move trees under an explicit search budget.",
+      "tags": [
+        "board",
+        "card",
+        "turn-based",
+        "ai",
+        "search"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "monte-carlo-tree-search",
+      "name": "Monte Carlo tree search",
+      "domain": "ai",
+      "summary": "Allocate bounded simulations to choose moves when useful rollout models exist.",
+      "tags": [
+        "board",
+        "turn-based",
+        "mcts",
+        "ai",
+        "search"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "learned-policies",
+      "name": "Learned policies",
+      "domain": "ai",
+      "summary": "Use trained action mappings only with an appropriate evaluation and fallback.",
+      "tags": [
+        "ai",
+        "ml",
+        "training",
+        "npc"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "bounded-generative-ai",
+      "name": "Bounded runtime generative AI",
+      "domain": "ai",
+      "summary": "Validate generated dialogue or candidate actions against game rules and budgets.",
+      "tags": [
+        "ai",
+        "llm",
+        "dialogue",
+        "runtime",
+        "offline"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "perception-and-memory",
+      "name": "Perception and memory",
+      "domain": "ai",
+      "summary": "Filter sensed evidence and retain last-known facts without granting omniscience.",
+      "tags": [
+        "npc",
+        "stealth",
+        "ai",
+        "hidden-information"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "pathfinding",
+      "name": "Graph pathfinding",
+      "domain": "ai",
+      "summary": "Choose BFS, Dijkstra or A-star from costs, graph representation and optimality needs.",
+      "tags": [
+        "navigation",
+        "astar",
+        "path",
+        "graph",
+        "npc"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "flow-fields",
+      "name": "Navigation flow fields",
+      "domain": "ai",
+      "summary": "Share directional cost guidance across many actors with similar destinations.",
+      "tags": [
+        "navigation",
+        "crowds",
+        "strategy",
+        "scale"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "local-avoidance",
+      "name": "Local avoidance and coordination",
+      "domain": "ai",
+      "summary": "Resolve nearby motion conflicts without confusing local steering with global planning.",
+      "tags": [
+        "navigation",
+        "crowds",
+        "steering",
+        "npc"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "boids",
+      "name": "Boids and flocking",
+      "domain": "ai",
+      "summary": "Combine local separation, alignment and cohesion for group motion.",
+      "tags": [
+        "crowds",
+        "flocking",
+        "simulation",
+        "particles"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "seeded-random-streams",
+      "name": "Seeded random streams and versioning",
+      "domain": "procedural",
+      "summary": "Give subsystems stable random ownership and preserve generator identity for persistence.",
+      "tags": [
+        "procedural",
+        "seeds",
+        "reproducibility",
+        "persistence"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "constraint-generation",
+      "name": "Constraint-based generation",
+      "domain": "procedural",
+      "summary": "Encode required content properties and validate them before accepting output.",
+      "tags": [
+        "procedural",
+        "puzzle",
+        "solvability",
+        "level-design"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "wave-function-collapse",
+      "name": "Wave Function Collapse",
+      "domain": "procedural",
+      "summary": "Propagate local adjacency constraints with bounded retries or backtracking.",
+      "tags": [
+        "wfc",
+        "procedural",
+        "tiles",
+        "constraints"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "bsp-and-graphs",
+      "name": "BSP and graph-based layouts",
+      "domain": "procedural",
+      "summary": "Generate structured spaces and routes from explicit partitions or connectivity.",
+      "tags": [
+        "dungeons",
+        "procedural",
+        "graph",
+        "layout"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "noise-fields",
+      "name": "Noise fields and domain warping",
+      "domain": "procedural",
+      "summary": "Generate controlled variation through sampled fields and coordinate transformations.",
+      "tags": [
+        "terrain",
+        "procedural",
+        "noise",
+        "materials"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "terrain-erosion",
+      "name": "Terrain erosion",
+      "domain": "procedural",
+      "summary": "Model selected transport and deposition processes when terrain form requires it.",
+      "tags": [
+        "terrain",
+        "procedural",
+        "landscape",
+        "simulation"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "poisson-sampling",
+      "name": "Poisson disk and constrained sampling",
+      "domain": "procedural",
+      "summary": "Distribute objects with meaningful spacing and placement constraints.",
+      "tags": [
+        "placement",
+        "procedural",
+        "vegetation",
+        "sampling"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "lsystems-grammars",
+      "name": "L-systems and grammars",
+      "domain": "procedural",
+      "summary": "Expand structured rules into plants, architecture or other hierarchical forms.",
+      "tags": [
+        "procedural",
+        "plants",
+        "grammar",
+        "architecture"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "space-colonization",
+      "name": "Space colonization growth",
+      "domain": "procedural",
+      "summary": "Grow branching forms toward attraction regions under bounded rules.",
+      "tags": [
+        "procedural",
+        "plants",
+        "roots",
+        "growth"
+      ],
+      "reference": "references/ai-and-procedural-generation.md#space-colonization"
+    },
+    {
+      "id": "cellular-automata",
+      "name": "Cellular automata",
+      "domain": "procedural",
+      "summary": "Apply local state rules to materials, caves, growth or decay.",
+      "tags": [
+        "procedural",
+        "simulation",
+        "materials",
+        "destruction"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "reaction-diffusion",
+      "name": "Reaction-diffusion fields",
+      "domain": "procedural",
+      "summary": "Evolve interacting fields to produce organic patterns under controlled parameters.",
+      "tags": [
+        "procedural",
+        "patterns",
+        "simulation",
+        "materials"
+      ],
+      "reference": "references/ai-and-procedural-generation.md#reaction-diffusion"
+    },
+    {
+      "id": "scalar-field-meshing",
+      "name": "Scalar fields and contour extraction",
+      "domain": "procedural",
+      "summary": "Convert implicit fields into surfaces with compatible collision and topology.",
+      "tags": [
+        "sdf",
+        "meshing",
+        "terrain",
+        "marching-cubes"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "voronoi-fracture",
+      "name": "Voronoi fracture and destruction",
+      "domain": "procedural",
+      "summary": "Partition structures and reconcile debris, collision, navigation and persistent identity.",
+      "tags": [
+        "fracture",
+        "destruction",
+        "physics",
+        "procedural"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "chunk-generation",
+      "name": "Deterministic chunk generation",
+      "domain": "procedural",
+      "summary": "Generate neighbors in any order while preserving boundaries and persistent changes.",
+      "tags": [
+        "open-world",
+        "streaming",
+        "procedural",
+        "seeds"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "playability-validation",
+      "name": "Generated-content validation and repair",
+      "domain": "procedural",
+      "summary": "Check actual movement and progression constraints with bounded repair or fallback.",
+      "tags": [
+        "procedural",
+        "solvability",
+        "testing",
+        "puzzle"
+      ],
+      "reference": "references/ai-and-procedural-generation.md"
+    },
+    {
+      "id": "network-authority",
+      "name": "Network authority",
+      "domain": "networking",
+      "summary": "Assign who decides state and validate commands at the correct trust boundary.",
+      "tags": [
+        "multiplayer",
+        "server",
+        "security",
+        "authority"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "turn-command-protocol",
+      "name": "Asynchronous turn commands",
+      "domain": "networking",
+      "summary": "Sequence validated actions, acknowledgments and retries for discrete matches.",
+      "tags": [
+        "multiplayer",
+        "turn-based",
+        "card",
+        "board",
+        "async"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "snapshot-interpolation",
+      "name": "Snapshot interpolation",
+      "domain": "networking",
+      "summary": "Render delayed remote states smoothly within a declared latency tradeoff.",
+      "tags": [
+        "multiplayer",
+        "network",
+        "snapshots",
+        "motion"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "client-prediction",
+      "name": "Client prediction and reconciliation",
+      "domain": "networking",
+      "summary": "Predict local actions and correct from authoritative outcomes.",
+      "tags": [
+        "multiplayer",
+        "network",
+        "latency",
+        "action"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "rollback-netcode",
+      "name": "Rollback networking",
+      "domain": "networking",
+      "summary": "Restore and resimulate deterministic state when late input changes history.",
+      "tags": [
+        "multiplayer",
+        "network",
+        "rollback",
+        "fighting",
+        "latency"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "lockstep",
+      "name": "Deterministic lockstep",
+      "domain": "networking",
+      "summary": "Exchange inputs while participants advance an agreed reproducible simulation.",
+      "tags": [
+        "multiplayer",
+        "network",
+        "determinism",
+        "strategy"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "lag-compensation",
+      "name": "Lag compensation",
+      "domain": "networking",
+      "summary": "Evaluate interactions against a bounded historical view under explicit fairness rules.",
+      "tags": [
+        "multiplayer",
+        "network",
+        "shooter",
+        "latency"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "interest-management",
+      "name": "Interest management and relevancy",
+      "domain": "networking",
+      "summary": "Send only authorized, relevant state at appropriate detail and rates.",
+      "tags": [
+        "multiplayer",
+        "network",
+        "scale",
+        "hidden-information"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "network-budgeting",
+      "name": "Network bandwidth and update budgets",
+      "domain": "networking",
+      "summary": "Budget messages, state sizes, rate, loss handling and server work per workload.",
+      "tags": [
+        "multiplayer",
+        "network",
+        "bandwidth",
+        "performance"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "reconnect-resynchronization",
+      "name": "Reconnect and resynchronization",
+      "domain": "networking",
+      "summary": "Restore identity and consistent public/private state after interruptions.",
+      "tags": [
+        "multiplayer",
+        "network",
+        "reconnect",
+        "recovery"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "lobby-session-lifecycle",
+      "name": "Lobby and session lifecycle",
+      "domain": "networking",
+      "summary": "Define join, leave, ownership, disconnect and end-of-match behavior.",
+      "tags": [
+        "multiplayer",
+        "lobby",
+        "session",
+        "party"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "persistent-world-ownership",
+      "name": "Persistent-world ownership",
+      "domain": "networking",
+      "summary": "Define regional or service boundaries and durable actions for shared worlds.",
+      "tags": [
+        "mmo",
+        "server",
+        "scale",
+        "persistence"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "versioned-saves",
+      "name": "Versioned saves and migrations",
+      "domain": "persistence",
+      "summary": "Serialize stable semantic data and migrate older versions without silently losing progress.",
+      "tags": [
+        "saves",
+        "persistence",
+        "migration",
+        "compatibility"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "atomic-save-recovery",
+      "name": "Atomic save and recovery",
+      "domain": "persistence",
+      "summary": "Preserve a known-good state across interrupted or failed writes.",
+      "tags": [
+        "saves",
+        "persistence",
+        "recovery",
+        "crash"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "stable-identity",
+      "name": "Stable object identity",
+      "domain": "persistence",
+      "summary": "Use durable identifiers for content and entities across reloads and updates.",
+      "tags": [
+        "saves",
+        "persistence",
+        "ids",
+        "procedural"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "snapshot-event-history",
+      "name": "Snapshots and event history",
+      "domain": "persistence",
+      "summary": "Combine recoverable state with bounded histories where replay or audit needs justify it.",
+      "tags": [
+        "saves",
+        "events",
+        "replay",
+        "persistence"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "cloud-save-conflicts",
+      "name": "Cloud save conflict resolution",
+      "domain": "persistence",
+      "summary": "Handle concurrent progress and device histories with a defined policy.",
+      "tags": [
+        "saves",
+        "cloud",
+        "conflicts",
+        "persistence"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "idempotent-transactions",
+      "name": "Idempotent commands and transactions",
+      "domain": "persistence",
+      "summary": "Make retried externally meaningful actions apply their effect at most once.",
+      "tags": [
+        "transactions",
+        "retries",
+        "rewards",
+        "network"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "bounded-offline-progress",
+      "name": "Bounded offline progression",
+      "domain": "persistence",
+      "summary": "Compute elapsed progression with caps, clock policy and repeat-safe rewards.",
+      "tags": [
+        "idle",
+        "offline",
+        "economy",
+        "time",
+        "persistence"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "untrusted-save-validation",
+      "name": "Untrusted save and content validation",
+      "domain": "persistence",
+      "summary": "Bound parsing and validate externally supplied state before applying it.",
+      "tags": [
+        "saves",
+        "mods",
+        "security",
+        "ugc"
+      ],
+      "reference": "references/networking-and-persistence.md"
+    },
+    {
+      "id": "readability-first-rendering",
+      "name": "Readability-first rendering",
+      "domain": "rendering",
+      "summary": "Prioritize action, navigation and information before decorative visual complexity.",
+      "tags": [
+        "rendering",
+        "readability",
+        "camera",
+        "text"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "camera-design",
+      "name": "Camera framing and behavior",
+      "domain": "rendering",
+      "summary": "Frame decisions with controlled follow, occlusion and transition behavior.",
+      "tags": [
+        "camera",
+        "action",
+        "3d",
+        "2d",
+        "readability"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "pixel-art-rendering",
+      "name": "Pixel-art rendering pipeline",
+      "domain": "rendering",
+      "summary": "Control sampling, resolution, alignment, palette and camera coherence.",
+      "tags": [
+        "pixel",
+        "2d",
+        "rendering",
+        "sampling"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "pixelated-3d",
+      "name": "Pixelated 3D presentation",
+      "domain": "rendering",
+      "summary": "Render geometry under deliberate resolution, edge and motion constraints.",
+      "tags": [
+        "pixel",
+        "3d",
+        "stylized",
+        "rendering"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "vector-ui-rendering",
+      "name": "Vector and UI-driven presentation",
+      "domain": "rendering",
+      "summary": "Use resolution-aware shapes and typography for diagrammatic or interface-led games.",
+      "tags": [
+        "vector",
+        "ui",
+        "board",
+        "text",
+        "rendering"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "pbr-materials",
+      "name": "Physically based material workflow",
+      "domain": "rendering",
+      "summary": "Use consistent material conventions where the desired image benefits from them.",
+      "tags": [
+        "pbr",
+        "3d",
+        "materials",
+        "lighting"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "normal-map-lighting",
+      "name": "Normal-map lighting",
+      "domain": "rendering",
+      "summary": "Add directional surface response to suitable sprites or meshes.",
+      "tags": [
+        "normals",
+        "2d",
+        "3d",
+        "lighting"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "palette-lighting",
+      "name": "Palette-constrained lighting",
+      "domain": "rendering",
+      "summary": "Map light response through authored color choices that preserve style.",
+      "tags": [
+        "palette",
+        "pixel",
+        "lighting",
+        "art-direction"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "color-lut",
+      "name": "Color lookup and grading",
+      "domain": "rendering",
+      "summary": "Transform color consistently for atmosphere without replacing spatial lighting.",
+      "tags": [
+        "color",
+        "lut",
+        "grading",
+        "mood"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "baked-lighting",
+      "name": "Baked lighting and lightmaps",
+      "domain": "rendering",
+      "summary": "Move suitable lighting work offline for a stable authored environment.",
+      "tags": [
+        "lighting",
+        "baking",
+        "performance",
+        "3d"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "realtime-lighting",
+      "name": "Real-time lights and shadows",
+      "domain": "rendering",
+      "summary": "Update lighting for dynamic scenes within target hardware budgets.",
+      "tags": [
+        "lighting",
+        "shadows",
+        "3d",
+        "dynamic"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "radiance-cascades",
+      "name": "Radiance cascades",
+      "domain": "rendering",
+      "summary": "Explore hierarchical radiance sampling only against measured scene and renderer needs.",
+      "tags": [
+        "lighting",
+        "gi",
+        "research",
+        "rendering"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "stable-dither",
+      "name": "Surface-stable dithering",
+      "domain": "rendering",
+      "summary": "Quantize shading with patterns whose coordinates suit the intended motion.",
+      "tags": [
+        "dither",
+        "stylized",
+        "3d",
+        "pixel"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "signed-distance-fields",
+      "name": "Signed distance fields",
+      "domain": "rendering",
+      "summary": "Represent boundaries implicitly for suitable shapes, masks and effects.",
+      "tags": [
+        "sdf",
+        "shapes",
+        "materials",
+        "rendering"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "metaballs",
+      "name": "Metaball field rendering",
+      "domain": "rendering",
+      "summary": "Accumulate and threshold fields to present connected organic shapes.",
+      "tags": [
+        "metaballs",
+        "liquid",
+        "fields",
+        "organic"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "procedural-particles",
+      "name": "Procedural particles",
+      "domain": "rendering",
+      "summary": "Generate parameterized visual events with bounded counts and readable priorities.",
+      "tags": [
+        "vfx",
+        "particles",
+        "combat",
+        "weather"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "persistent-trails",
+      "name": "Persistent trails and interaction fields",
+      "domain": "rendering",
+      "summary": "Store environmental traces and decide which are visual versus gameplay state.",
+      "tags": [
+        "trails",
+        "memory",
+        "snow",
+        "fields",
+        "persistence"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "sprite-disintegration",
+      "name": "Sprite disintegration and crumble",
+      "domain": "rendering",
+      "summary": "Transform images into bounded material or particle effects with clear lifetime.",
+      "tags": [
+        "vfx",
+        "pixel",
+        "destruction",
+        "particles"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "foil-and-masked-highlights",
+      "name": "Foil and masked highlights",
+      "domain": "rendering",
+      "summary": "Use controlled view-dependent highlights to communicate surface or item identity.",
+      "tags": [
+        "card",
+        "foil",
+        "shader",
+        "ui"
+      ],
+      "reference": "references/rendering-and-vfx.md#foil-and-masked-highlights"
+    },
+    {
+      "id": "render-lod",
+      "name": "Geometry and shading LOD",
+      "domain": "rendering",
+      "summary": "Reduce presentation detail while preserving important silhouettes and information.",
+      "tags": [
+        "lod",
+        "performance",
+        "3d",
+        "scale"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "impostors",
+      "name": "Impostor rendering",
+      "domain": "rendering",
+      "summary": "Replace suitable distant geometry with cheaper representations under tested views.",
+      "tags": [
+        "impostors",
+        "performance",
+        "3d",
+        "distance"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "render-batching",
+      "name": "Batching and instancing",
+      "domain": "rendering",
+      "summary": "Group compatible draw work when measured submission or repetition warrants it.",
+      "tags": [
+        "batching",
+        "instancing",
+        "performance",
+        "rendering"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "transparency-order",
+      "name": "Transparency and effect ordering",
+      "domain": "rendering",
+      "summary": "Choose blending and ordering rules that preserve intended composition.",
+      "tags": [
+        "alpha",
+        "transparency",
+        "vfx",
+        "rendering"
+      ],
+      "reference": "references/rendering-and-vfx.md#transparency-and-ordering"
+    },
+    {
+      "id": "postprocess-order",
+      "name": "Post-processing order and color spaces",
+      "domain": "rendering",
+      "summary": "Compose grading, quantization and effects in compatible spaces and order.",
+      "tags": [
+        "postprocess",
+        "color",
+        "hdr",
+        "rendering"
+      ],
+      "reference": "references/rendering-and-vfx.md"
+    },
+    {
+      "id": "perceptual-rendering-budget",
+      "name": "Perceptual rendering budgets",
+      "domain": "rendering",
+      "summary": "Allocate visual work by player information, actual constraints and the limiting resource.",
+      "tags": [
+        "perceptual",
+        "rendering",
+        "budget",
+        "quality",
+        "performance"
+      ],
+      "reference": "references/visual-performance.md#define-the-outcome"
+    },
+    {
+      "id": "render-approximation-contract",
+      "name": "Rendering approximation contracts",
+      "domain": "rendering",
+      "summary": "State omitted information, validity, failure probes, invalidation and fallback for a visual approximation.",
+      "tags": [
+        "approximation",
+        "rendering",
+        "baking",
+        "caching",
+        "validity"
+      ],
+      "reference": "references/visual-performance.md#write-an-approximation-contract"
+    },
+    {
+      "id": "temporal-reconstruction",
+      "name": "Temporal reconstruction and history validity",
+      "domain": "rendering",
+      "summary": "Reuse prior image information with correspondence, rejection, lifecycle and motion-quality checks.",
+      "tags": [
+        "temporal",
+        "taa",
+        "upscaling",
+        "ghosting",
+        "history",
+        "reconstruction"
+      ],
+      "reference": "references/visual-performance.md#validate-temporal-reuse"
+    },
+    {
+      "id": "hybrid-rendering",
+      "name": "Hybrid rendering composition",
+      "domain": "rendering",
+      "summary": "Combine complementary methods with explicit coverage, ownership, transitions and fallback.",
+      "tags": [
+        "hybrid",
+        "rendering",
+        "reflections",
+        "ssr",
+        "fallback"
+      ],
+      "reference": "references/visual-performance.md#compose-hybrid-techniques"
+    },
+    {
+      "id": "frame-time-distributions",
+      "name": "Frame-time distribution analysis",
+      "domain": "quality",
+      "summary": "Analyze ordered captured durations, percentile tails and over-budget runs without combining overlapping timers.",
+      "tags": [
+        "frame-time",
+        "profiling",
+        "csv",
+        "p95",
+        "p99",
+        "performance"
+      ],
+      "reference": "references/visual-performance.md#analyze-captured-frame-times"
+    },
+    {
+      "id": "adaptive-rendering-quality",
+      "name": "Adaptive visual quality and tiers",
+      "domain": "quality",
+      "summary": "Scale presentation using measured bottlenecks while preserving essential cues and stable transitions.",
+      "tags": [
+        "quality",
+        "scaling",
+        "lod",
+        "adaptive",
+        "performance",
+        "fallback"
+      ],
+      "reference": "references/visual-performance.md#design-quality-tiers"
+    },
+    {
+      "id": "keyframe-animation",
+      "name": "Keyframe animation",
+      "domain": "animation",
+      "summary": "Author deliberate pose and timing changes for expressive control.",
+      "tags": [
+        "animation",
+        "authored",
+        "2d",
+        "3d"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "skeletal-animation",
+      "name": "Skeletal animation",
+      "domain": "animation",
+      "summary": "Reuse articulated structure for appropriate character or object motion.",
+      "tags": [
+        "animation",
+        "rigging",
+        "skeleton",
+        "3d"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "blend-spaces",
+      "name": "Animation blending and state graphs",
+      "domain": "animation",
+      "summary": "Select and blend motion while preserving action transitions and control.",
+      "tags": [
+        "animation",
+        "locomotion",
+        "blend",
+        "states"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "root-motion",
+      "name": "Root motion ownership",
+      "domain": "animation",
+      "summary": "Coordinate animation-driven translation with movement and collision authority.",
+      "tags": [
+        "animation",
+        "movement",
+        "collision",
+        "root-motion"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "retargeting",
+      "name": "Animation retargeting",
+      "domain": "animation",
+      "summary": "Transfer motion across compatible rigs with explicit proportion and contact checks.",
+      "tags": [
+        "animation",
+        "rigging",
+        "assets",
+        "retargeting"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "inverse-kinematics",
+      "name": "Inverse kinematics",
+      "domain": "animation",
+      "summary": "Solve articulated poses against meaningful targets and joint limits.",
+      "tags": [
+        "animation",
+        "ik",
+        "contacts",
+        "procedural"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "procedural-legs",
+      "name": "Procedural leg placement",
+      "domain": "animation",
+      "summary": "Maintain planted feet and controlled steps over changing terrain.",
+      "tags": [
+        "animation",
+        "ik",
+        "legs",
+        "terrain"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "spring-dynamics",
+      "name": "Second-order spring dynamics",
+      "domain": "animation",
+      "summary": "Follow changing targets with tuned frequency, damping and response.",
+      "tags": [
+        "animation",
+        "spring",
+        "secondary-motion",
+        "camera",
+        "ui"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "verlet-cloth",
+      "name": "Verlet and constrained cloth",
+      "domain": "animation",
+      "summary": "Simulate linked particles for suitable cloth-like secondary motion.",
+      "tags": [
+        "animation",
+        "cloth",
+        "verlet",
+        "physics"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "motion-matching",
+      "name": "Motion matching",
+      "domain": "animation",
+      "summary": "Choose motion from a suitable database based on desired trajectory and pose.",
+      "tags": [
+        "animation",
+        "motion-matching",
+        "locomotion",
+        "data"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "secondary-motion",
+      "name": "Secondary motion and layering",
+      "domain": "animation",
+      "summary": "Add bounded responsive detail without changing unintended gameplay state.",
+      "tags": [
+        "animation",
+        "secondary-motion",
+        "feedback",
+        "polish"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "animation-events",
+      "name": "Animation events and cancellation",
+      "domain": "animation",
+      "summary": "Coordinate cues with state transitions without duplicating authoritative effects.",
+      "tags": [
+        "animation",
+        "events",
+        "combat",
+        "audio"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "event-driven-audio",
+      "name": "Event-driven audio",
+      "domain": "audio",
+      "summary": "Trigger sound from semantic gameplay events with lifetime and replay policies.",
+      "tags": [
+        "audio",
+        "events",
+        "sfx",
+        "rollback"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "mixing-priorities",
+      "name": "Mixing and voice priorities",
+      "domain": "audio",
+      "summary": "Manage categories, simultaneous voices and masking to preserve important cues.",
+      "tags": [
+        "audio",
+        "mixing",
+        "readability",
+        "performance"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "spatial-audio",
+      "name": "Spatial audio and occlusion",
+      "domain": "audio",
+      "summary": "Communicate position and environment using tested playback assumptions.",
+      "tags": [
+        "audio",
+        "spatial",
+        "3d",
+        "vr"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "adaptive-music",
+      "name": "Adaptive music",
+      "domain": "audio",
+      "summary": "Change musical layers or segments at coherent transitions driven by game state.",
+      "tags": [
+        "audio",
+        "music",
+        "adaptive",
+        "pacing"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "rhythm-clock",
+      "name": "Audio-clock rhythm synchronization",
+      "domain": "audio",
+      "summary": "Judge and schedule rhythm against the audio timeline with device calibration.",
+      "tags": [
+        "audio",
+        "clock",
+        "rhythm",
+        "latency",
+        "timing"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "procedural-audio",
+      "name": "Procedural audio variation",
+      "domain": "audio",
+      "summary": "Parameterize or synthesize appropriate sounds from meaningful game state.",
+      "tags": [
+        "audio",
+        "procedural",
+        "sfx",
+        "variation"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "speech-production",
+      "name": "Speech and voice production",
+      "domain": "audio",
+      "summary": "Produce reviewed dialogue with stable identity, metadata and usable fallback.",
+      "tags": [
+        "audio",
+        "voice",
+        "dialogue",
+        "tts"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "speech-cache-fallback",
+      "name": "Speech caching and offline fallback",
+      "domain": "audio",
+      "summary": "Bound generation latency and cost while preserving dialogue when services fail.",
+      "tags": [
+        "audio",
+        "voice",
+        "offline",
+        "caching",
+        "runtime"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "loop-and-transition-audio",
+      "name": "Loops and audio transitions",
+      "domain": "audio",
+      "summary": "Prepare loop boundaries and fades that survive state changes and interruption.",
+      "tags": [
+        "audio",
+        "loops",
+        "music",
+        "transitions"
+      ],
+      "reference": "references/animation-and-audio.md"
+    },
+    {
+      "id": "art-direction-contract",
+      "name": "Art-direction contract",
+      "domain": "assets",
+      "summary": "Specify coherent visual and audio constraints before scaling content production.",
+      "tags": [
+        "assets",
+        "art-direction",
+        "style",
+        "consistency"
+      ],
+      "reference": "references/assets-and-production.md"
+    },
+    {
+      "id": "build-buy-bake-generate",
+      "name": "Build buy bake or generate",
+      "domain": "assets",
+      "summary": "Choose an acquisition method from fit, rights, production cost and maintainability.",
+      "tags": [
+        "assets",
+        "sourcing",
+        "production",
+        "decisions"
+      ],
+      "reference": "references/assets-and-production.md"
+    },
+    {
+      "id": "asset-provenance",
+      "name": "Asset provenance and rights",
+      "domain": "assets",
+      "summary": "Record source, exact license scope and obligations per code or media item.",
+      "tags": [
+        "assets",
+        "license",
+        "provenance",
+        "attribution"
+      ],
+      "reference": "references/assets-and-production.md"
+    },
+    {
+      "id": "source-to-runtime-pipeline",
+      "name": "Source-to-runtime asset pipeline",
+      "domain": "assets",
+      "summary": "Preserve editable sources and reproducible transforms into game-ready formats.",
+      "tags": [
+        "assets",
+        "pipeline",
+        "import",
+        "reproducibility"
+      ],
+      "reference": "references/assets-and-production.md"
+    },
+    {
+      "id": "sprites-from-3d",
+      "name": "Sprites from 3D",
+      "domain": "assets",
+      "summary": "Render reusable models and animation into controlled 2D views and sequences.",
+      "tags": [
+        "assets",
+        "blender",
+        "sprites",
+        "2d",
+        "3d"
+      ],
+      "reference": "references/assets-and-production.md"
+    },
+    {
+      "id": "sprite-slicing",
+      "name": "Sprite slicing and atlases",
+      "domain": "assets",
+      "summary": "Partition, pack and import image sequences while preserving pivots and boundaries.",
+      "tags": [
+        "assets",
+        "sprites",
+        "atlas",
+        "animation"
+      ],
+      "reference": "references/assets-and-production.md"
+    },
+    {
+      "id": "three-view-reconstruction",
+      "name": "Silhouette and three-view reconstruction",
+      "domain": "assets",
+      "summary": "Derive approximate forms from constrained views without inventing hidden certainty.",
+      "tags": [
+        "assets",
+        "voxel",
+        "reconstruction",
+        "3d"
+      ],
+      "reference": "references/assets-and-production.md"
+    },
+    {
+      "id": "baking-and-normal-maps",
+      "name": "Baking and normal-map production",
+      "domain": "assets",
+      "summary": "Transfer suitable detail into runtime maps using compatible conventions.",
+      "tags": [
+        "assets",
+        "baking",
+        "normals",
+        "materials"
+      ],
+      "reference": "references/assets-and-production.md"
+    },
+    {
+      "id": "modular-kits",
+      "name": "Modular kits and material variants",
+      "domain": "assets",
+      "summary": "Reuse consistent parts with meaningful variation and connection rules.",
+      "tags": [
+        "assets",
+        "modular",
+        "kitbash",
+        "materials"
+      ],
+      "reference": "references/assets-and-production.md"
+    },
+    {
+      "id": "asset-validation",
+      "name": "Asset import validation",
+      "domain": "assets",
+      "summary": "Check dimensions, orientation, scale, color, alpha, rig and audio metadata in-engine.",
+      "tags": [
+        "assets",
+        "validation",
+        "import",
+        "quality"
+      ],
+      "reference": "references/assets-and-production.md"
+    },
+    {
+      "id": "historical-source-grounding",
+      "name": "Historical and geographic source grounding",
+      "domain": "assets",
+      "summary": "Use traceable reference data and distinguish reconstruction from speculation.",
+      "tags": [
+        "assets",
+        "history",
+        "geography",
+        "reference"
+      ],
+      "reference": "references/assets-and-production.md"
+    },
+    {
+      "id": "action-input-map",
+      "name": "Action-based input mapping",
+      "domain": "interface",
+      "summary": "Resolve device events into player intentions and keep prompts consistent.",
+      "tags": [
+        "input",
+        "remapping",
+        "controller",
+        "touch",
+        "accessibility"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "alternate-activation",
+      "name": "Alternate activation methods",
+      "domain": "interface",
+      "summary": "Offer equivalent toggle, hold, repeated-input or sequential action paths.",
+      "tags": [
+        "input",
+        "accessibility",
+        "one-switch",
+        "motor"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "focus-navigation",
+      "name": "Focus navigation and modals",
+      "domain": "interface",
+      "summary": "Define focus entry, movement, cancellation and restoration for actual menus.",
+      "tags": [
+        "ui",
+        "focus",
+        "controller",
+        "keyboard",
+        "accessibility"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "semantic-ui",
+      "name": "Semantic accessible interface",
+      "domain": "interface",
+      "summary": "Expose actionable state and structure to supported assistive technology.",
+      "tags": [
+        "ui",
+        "text",
+        "screen-reader",
+        "accessibility"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "redundant-cues",
+      "name": "Redundant information channels",
+      "domain": "interface",
+      "summary": "Preserve essential meaning across supported visual, audio and haptic alternatives.",
+      "tags": [
+        "ui",
+        "audio",
+        "color",
+        "accessibility"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "captions-subtitles",
+      "name": "Captions and subtitles",
+      "domain": "interface",
+      "summary": "Provide understandable speaker, timing and relevant sound information.",
+      "tags": [
+        "audio",
+        "text",
+        "captions",
+        "accessibility"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "readability-hierarchy",
+      "name": "Information and readability hierarchy",
+      "domain": "interface",
+      "summary": "Make the next relevant decision visible without unnecessary clutter.",
+      "tags": [
+        "ui",
+        "hud",
+        "readability",
+        "strategy"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "text-scaling",
+      "name": "Text scaling and responsive layout",
+      "domain": "interface",
+      "summary": "Adapt containers, focus and reading flow when text and screen size change.",
+      "tags": [
+        "ui",
+        "text",
+        "mobile",
+        "accessibility"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "reduced-motion",
+      "name": "Reduced motion and effect alternatives",
+      "domain": "interface",
+      "summary": "Keep essential feedback usable with nonessential movement or flashes reduced.",
+      "tags": [
+        "ui",
+        "motion",
+        "vfx",
+        "accessibility"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "assistance-options",
+      "name": "Difficulty dimensions and assistance",
+      "domain": "interface",
+      "summary": "Separate the demands a player wants help with while explaining changed rules.",
+      "tags": [
+        "difficulty",
+        "accessibility",
+        "hints",
+        "practice"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "progressive-hints",
+      "name": "Progressive hints",
+      "domain": "interface",
+      "summary": "Offer staged support that preserves the next meaningful deduction.",
+      "tags": [
+        "puzzle",
+        "text",
+        "hints",
+        "accessibility"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "error-recovery-ui",
+      "name": "Interface error recovery",
+      "domain": "interface",
+      "summary": "Explain failures and support undo, retry or confirmation for costly actions.",
+      "tags": [
+        "ui",
+        "recovery",
+        "usability",
+        "saves"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "localization-pipeline",
+      "name": "Localization and pseudolocalization",
+      "domain": "interface",
+      "summary": "Preserve semantic IDs, language context, layout and script support.",
+      "tags": [
+        "ui",
+        "text",
+        "localization",
+        "rtl",
+        "fonts"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "accessible-onboarding",
+      "name": "Accessible onboarding",
+      "domain": "interface",
+      "summary": "Teach actual required interactions with current bindings and available alternatives.",
+      "tags": [
+        "tutorial",
+        "accessibility",
+        "learning",
+        "input"
+      ],
+      "reference": "references/accessibility-and-interface.md"
+    },
+    {
+      "id": "profile-driven-optimization",
+      "name": "Profile-driven optimization",
+      "domain": "quality",
+      "summary": "Identify the limiting resource and compare equivalent representative workloads.",
+      "tags": [
+        "profiling",
+        "performance",
+        "cpu",
+        "gpu"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "frame-budgeting",
+      "name": "Frame and response budgets",
+      "domain": "quality",
+      "summary": "Derive explicit timing limits from the target experience with shared headroom.",
+      "tags": [
+        "performance",
+        "latency",
+        "frame-time",
+        "budgets"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "work-budgeting",
+      "name": "Bounded work scheduling",
+      "domain": "quality",
+      "summary": "Spread deferrable work without hiding critical rule delays or unbounded queues.",
+      "tags": [
+        "performance",
+        "jobs",
+        "latency",
+        "scale"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "simulation-lod",
+      "name": "Simulation levels of detail",
+      "domain": "quality",
+      "summary": "Reduce irrelevant update work while preserving important outcomes at transitions.",
+      "tags": [
+        "performance",
+        "simulation",
+        "lod",
+        "scale"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "async-streaming",
+      "name": "Asynchronous loading and streaming",
+      "domain": "quality",
+      "summary": "Load required content without unbounded stalls, races or missing world state.",
+      "tags": [
+        "performance",
+        "loading",
+        "streaming",
+        "open-world"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "quality-tiers",
+      "name": "Quality tiers",
+      "domain": "quality",
+      "summary": "Adapt presentation costs while preserving essential information and behavior.",
+      "tags": [
+        "performance",
+        "mobile",
+        "low-end",
+        "graphics"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "invariant-testing",
+      "name": "Rule invariant testing",
+      "domain": "quality",
+      "summary": "Check meaningful constraints and boundary transitions independent of presentation.",
+      "tags": [
+        "testing",
+        "rules",
+        "board",
+        "simulation"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "property-fuzz-testing",
+      "name": "Property and fuzz testing",
+      "domain": "quality",
+      "summary": "Explore broad state/input spaces with meaningful invariants and reproducible failures.",
+      "tags": [
+        "testing",
+        "fuzz",
+        "invariants",
+        "security"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "seed-corpus-testing",
+      "name": "Seed corpus testing",
+      "domain": "quality",
+      "summary": "Retain and replay procedural failure cases under explicit environment versions.",
+      "tags": [
+        "testing",
+        "procedural",
+        "seeds",
+        "solvability"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "player-observation",
+      "name": "Player observation and comprehension checks",
+      "domain": "quality",
+      "summary": "Observe real decisions to distinguish completion from understanding and enjoyment.",
+      "tags": [
+        "testing",
+        "playtest",
+        "usability",
+        "balance"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "cold-start-validation",
+      "name": "Cold-start and exported-build validation",
+      "domain": "quality",
+      "summary": "Check real import, first-use, packaging and device assumptions.",
+      "tags": [
+        "testing",
+        "build",
+        "export",
+        "startup"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "lifecycle-stress",
+      "name": "Lifecycle interruption checks",
+      "domain": "quality",
+      "summary": "Exercise pause, focus, suspend, reconnect and storage failure where relevant.",
+      "tags": [
+        "testing",
+        "recovery",
+        "mobile",
+        "lifecycle"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "vertical-slice",
+      "name": "Representative vertical slice",
+      "domain": "production",
+      "summary": "Prove the core loop and hardest coupled production risk before scaling content.",
+      "tags": [
+        "production",
+        "prototype",
+        "scope",
+        "planning"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "reproducible-builds",
+      "name": "Reproducible build pipeline",
+      "domain": "production",
+      "summary": "Produce identified artifacts from controlled sources, assets and dependencies.",
+      "tags": [
+        "production",
+        "build",
+        "ci",
+        "reproducibility"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "staged-rollout",
+      "name": "Staged rollout and feature flags",
+      "domain": "production",
+      "summary": "Limit exposure of consequential live changes while preserving compatibility.",
+      "tags": [
+        "production",
+        "release",
+        "live",
+        "flags"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "schema-protocol-compatibility",
+      "name": "Schema and protocol compatibility",
+      "domain": "production",
+      "summary": "Preserve old saves and clients across updates with a feasible recovery plan.",
+      "tags": [
+        "production",
+        "migration",
+        "network",
+        "release"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "purposeful-telemetry",
+      "name": "Purposeful telemetry",
+      "domain": "production",
+      "summary": "Collect evidence for specific player or operational questions with minimal required data.",
+      "tags": [
+        "production",
+        "telemetry",
+        "analytics",
+        "privacy"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "service-degradation",
+      "name": "Service degradation and recovery",
+      "domain": "production",
+      "summary": "Keep useful play available when nonessential providers or dependencies fail.",
+      "tags": [
+        "production",
+        "offline",
+        "runtime",
+        "recovery"
+      ],
+      "reference": "references/validation-and-release.md"
+    },
+    {
+      "id": "ugc-moderation",
+      "name": "UGC and social abuse handling",
+      "domain": "production",
+      "summary": "Define content boundaries, reporting and relevant rate or trust controls.",
+      "tags": [
+        "production",
+        "ugc",
+        "social",
+        "moderation"
+      ],
+      "reference": "references/validation-and-release.md"
+    }
+  ]
+}

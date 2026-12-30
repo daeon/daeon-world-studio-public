@@ -1,0 +1,8 @@
+interface:
+  display_name: "Sound Studio"
+  short_description: "Design soundscapes, acoustic cues, voice, mix, and playback"
+  default_prompt: "Use $game-audio to design or audit one diegetic cue and its muted/interrupted fallback, verifying repeatable output and midrange clarity in mono."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

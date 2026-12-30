@@ -1,0 +1,8 @@
+interface:
+  display_name: "Visual Studio"
+  short_description: "Architect rendering, shaders, streaming, taste, and shots"
+  default_prompt: "Use $rendering-architect to isolate one material, render-pass, or authored-shot defect against a fixed-motion control and verify fallback behavior."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

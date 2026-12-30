@@ -1,0 +1,72 @@
+{
+  "facts": [
+    "topKmh",
+    "gravity",
+    "readoutScale",
+    "streetMask",
+    "wetness",
+    "voiceLocale"
+  ],
+  "decisions": {
+    "jumpReach": {
+      "depends": [
+        "topKmh",
+        "gravity"
+      ],
+      "owner": "runtime",
+      "check": "Replay the fastest reachable and near-miss landings with identical input ticks."
+    },
+    "turnLead": {
+      "depends": [
+        "topKmh"
+      ],
+      "owner": "perception",
+      "check": "Measure roof visibility before the last viable tap on a bend."
+    },
+    "warning": {
+      "depends": [
+        "jumpReach",
+        "turnLead"
+      ],
+      "owner": "interface",
+      "check": "Confirm the warning precedes commitment in landscape and portrait."
+    },
+    "readout": {
+      "depends": [
+        "readoutScale",
+        "topKmh"
+      ],
+      "owner": "interface",
+      "check": "Verify units and digit width at peak speed."
+    },
+    "streetBoundary": {
+      "depends": [
+        "streetMask"
+      ],
+      "owner": "shader",
+      "check": "Compare the curb repair landmark under a quality switch."
+    },
+    "reflections": {
+      "depends": [
+        "streetBoundary",
+        "wetness"
+      ],
+      "owner": "shader",
+      "check": "Inspect roughness at matched position and light angle."
+    },
+    "spokenCue": {
+      "depends": [
+        "voiceLocale"
+      ],
+      "owner": "audio",
+      "check": "Check language support, native delivery and warning time."
+    },
+    "caption": {
+      "depends": [
+        "spokenCue"
+      ],
+      "owner": "interface",
+      "check": "Check timing, shaping and direction with sound off."
+    }
+  }
+}

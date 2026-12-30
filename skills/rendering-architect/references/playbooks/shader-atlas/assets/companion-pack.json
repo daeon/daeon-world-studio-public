@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "plugin": "daeon-game-studio",
+  "version": "6.5.0",
+  "shader_atlas_sources": {
+    "source-00.txt": {
+      "path": "skills/rendering-architect/references/playbooks/shader-atlas/assets/source-00.txt",
+      "bytes": 1200000,
+      "sha256": "a5179e6cb9572cc757cd605fce06264c3aabfe9f6b240522a8d99c3059fb9a18"
+    },
+    "source-01.txt": {
+      "path": "skills/rendering-architect/references/playbooks/shader-atlas/assets/source-01.txt",
+      "bytes": 1200000,
+      "sha256": "e9ba601c3b05aee880e0bb2e226896e1dff2ad3e4bd72d1247fe4673a37ae3fb"
+    },
+    "source-02.txt": {
+      "path": "skills/rendering-architect/references/playbooks/shader-atlas/assets/source-02.txt",
+      "bytes": 1200000,
+      "sha256": "cb2b51fc1fc6dea2c04b86f8f9cd88f1d6dc34c24629f07a61ca29ef7e5d59d4"
+    },
+    "source-03.txt": {
+      "path": "skills/rendering-architect/references/playbooks/shader-atlas/assets/source-03.txt",
+      "bytes": 1200000,
+      "sha256": "a788eb79311cba75b0bb579c2524239396ce975a8f308b81d31fcfb69c95d86e"
+    },
+    "source-04.txt": {
+      "path": "skills/rendering-architect/references/playbooks/shader-atlas/assets/source-04.txt",
+      "bytes": 1200000,
+      "sha256": "f6050c1cb3596bedb31f7fa5ab1f5886f43e006e589bee128f29d6db6714c446"
+    },
+    "source-05.txt": {
+      "path": "skills/rendering-architect/references/playbooks/shader-atlas/assets/source-05.txt",
+      "bytes": 1054720,
+      "sha256": "8f951fbee9d463c2f2c5a0b8e2351db2e1b3a49396ee4a374e29a1fcc3d8c741"
+    }
+  },
+  "world_taste_gallery": {
+    "golden-line-drone.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/golden-line-drone.jpg",
+      "bytes": 260424,
+      "sha256": "a00736862bddc36d866ef23622736c1806fc44a25bab8568f8da61da1c0eb4dc"
+    },
+    "golden-line-dusk.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/golden-line-dusk.jpg",
+      "bytes": 163117,
+      "sha256": "71b58cb25dd9c358ca184cd87fd32954a591363a72a750ea349a4d69dcf194d8"
+    },
+    "golden-line-window-seat.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/golden-line-window-seat.jpg",
+      "bytes": 269040,
+      "sha256": "e47c12802c580d43ec9f26ee5530eabb51749a492533397243a6830dd4e1b0c3"
+    },
+    "paper-snow-close.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/paper-snow-close.jpg",
+      "bytes": 152253,
+      "sha256": "d539e7db50e359178031e6265154e52e855909e822180f1f0b958bd1b0235b4e"
+    },
+    "paper-snow-town.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/paper-snow-town.jpg",
+      "bytes": 136008,
+      "sha256": "e59a42195ea9f7da1200b1ac486e4880736063ed1655f4f38829891815faccef"
+    },
+    "range/alpine-village-blue-hour.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/range/alpine-village-blue-hour.jpg",
+      "bytes": 309672,
+      "sha256": "3d022848bbd1ae776a28395a9a63cc9a744e7e286debd44d5d1a082a48afaab1"
+    },
+    "range/autumn-forest-path.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/range/autumn-forest-path.jpg",
+      "bytes": 378385,
+      "sha256": "d458dc21a5cdc55cc6acd142b86ab264cf2d8e14b7c44c957af0652ca116f551"
+    },
+    "range/canyon-road-golden-hour.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/range/canyon-road-golden-hour.jpg",
+      "bytes": 287963,
+      "sha256": "2a9bb62c44090bdc26485982c8681aba35616cb09aef91fbe9d0f9ce27df4196"
+    },
+    "range/neon-street-rain.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/range/neon-street-rain.jpg",
+      "bytes": 271380,
+      "sha256": "2f033fe47dd8cdb6385ce87d4d577c91e4e567143210904c9dbc5cc894fffc70"
+    },
+    "range/pine-lake-sunrise.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/range/pine-lake-sunrise.jpg",
+      "bytes": 217441,
+      "sha256": "c5318818e159272b909f41b627b0aff539c1d376e50256fd70d89b1e7aa31c6b"
+    },
+    "range/tropical-cove.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/range/tropical-cove.jpg",
+      "bytes": 318078,
+      "sha256": "c9ac8700664bf3f6d9138021095ce57837ad63c2f0f7f57399c7c7d65563e9ff"
+    },
+    "refs/golden-line-ref-carriage.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/refs/golden-line-ref-carriage.jpg",
+      "bytes": 216780,
+      "sha256": "45a0cb428b7c551cb07edf6cf67fc9055b2b351d16c46cc022df61f8cf969f3e"
+    },
+    "refs/golden-line-ref-drone-side.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/refs/golden-line-ref-drone-side.jpg",
+      "bytes": 216977,
+      "sha256": "9078b724c29595d96781ba749ed7c9ea5549534392ca318de73adb49ededb8b7"
+    },
+    "refs/golden-line-ref-dusk.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/refs/golden-line-ref-dusk.jpg",
+      "bytes": 157604,
+      "sha256": "72832dca1a1a91ee0b30e934b58cdf38792a7a455440644f32f219dd7036af60"
+    },
+    "refs/paper-snow-ref-low-sun.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/refs/paper-snow-ref-low-sun.jpg",
+      "bytes": 344690,
+      "sha256": "f6e389c749d5ac2fd2c6c76a4626216d08be13512c753d018b44fdae8d64b20c"
+    },
+    "refs/paper-snow-ref-porch-house.jpg": {
+      "path": "skills/rendering-architect/references/playbooks/world-taste/assets/gallery/refs/paper-snow-ref-porch-house.jpg",
+      "bytes": 219076,
+      "sha256": "193a05bec6d709a195c712279fe6e33aea20bce426e1f2f0972c9f69cd9dab80"
+    }
+  }
+}

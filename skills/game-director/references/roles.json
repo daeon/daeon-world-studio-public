@@ -1,0 +1,320 @@
+{
+  "3d-asset-director": {
+    "title": "3D Asset Studio",
+    "codename": "3D Asset Director",
+    "when": "Change geometry, UV layout, joints, collision proxies or export",
+    "skip": "Approved geometry needs only paint projection. Use bake in this skill.",
+    "guide": "3d-asset-director/PLAYBOOK.md",
+    "aliases": [
+      "Asset Studio"
+    ]
+  },
+  "world-taste": {
+    "title": "World Taste",
+    "codename": "World Taste",
+    "aliases": [
+      "Visual Design Critic"
+    ],
+    "when": "Set a reference target, calibrate framing, or prepare controlled visual comparisons",
+    "skip": "For a verdict on an integrated build choose Visual Critic.",
+    "guide": "rendering-architect/references/playbooks/world-taste/PLAYBOOK.md"
+  },
+  "shader-atlas": {
+    "title": "Shader Atlas",
+    "codename": "Shader Atlas",
+    "aliases": [
+      "Shader & Material Engineer"
+    ],
+    "when": "Develop a material, field, displacement function or shader port",
+    "skip": "Light placement or a host rendering setting suffices.",
+    "guide": "rendering-architect/references/playbooks/shader-atlas/PLAYBOOK.md"
+  },
+  "procedural-webgpu": {
+    "title": "Procedural Rendering",
+    "codename": "Procedural WebGPU",
+    "aliases": [
+      "GPU & Procedural Rendering Engineer"
+    ],
+    "when": "Scale a population or change buffers, scheduling or fallback",
+    "skip": "Only an individual form or material equation changes.",
+    "guide": "rendering-architect/references/playbooks/procedural-webgpu/PLAYBOOK.md"
+  },
+  "game-dev-techniques": {
+    "title": "Interaction & Simulation",
+    "codename": "Game Dev Techniques",
+    "aliases": [
+      "Gameplay Engineer",
+      "Procedural Route Director"
+    ],
+    "when": "Change controls, physics, rules, AI, host events or saves",
+    "skip": "An unchanged host signal already supplies the needed input.",
+    "guide": "game-dev-techniques/PLAYBOOK.md"
+  },
+  "simulation-architect": {
+    "title": "Simulation Architect",
+    "codename": "Simulation Architect",
+    "when": "Define how shared events, agents or environmental fields influence each other over time",
+    "skip": "One host rule or a purely visual response to existing data suffices.",
+    "guide": "game-dev-techniques/references/playbooks/simulation-architect/PLAYBOOK.md"
+  },
+  "performance-director": {
+    "title": "Performance Director",
+    "codename": "Performance Director",
+    "when": "Diagnose pacing, set memory and time budgets or adapt detail under load",
+    "skip": "An agreed GPU implementation needs no new profiling or quality policy.",
+    "guide": "visual-critic/references/playbooks/performance-director/PLAYBOOK.md"
+  },
+  "imminence": {
+    "title": "Imminence",
+    "codename": "Imminence",
+    "aliases": [
+      "Environmental Narrative Designer"
+    ],
+    "when": "An earlier choice, discovery or detail changes what a visitor understands",
+    "skip": "Only the price, payout or save format changes.",
+    "guide": "world-director/references/playbooks/imminence/PLAYBOOK.md"
+  },
+  "game-audio": {
+    "title": "Soundscapes & Audio",
+    "codename": "Game Audio",
+    "aliases": [
+      "Game Audio Designer",
+      "Acoustic Storytelling",
+      "Sound Studio"
+    ],
+    "when": "Create or edit sound, event cues, mix or playback. Shape a soundscape through expectation, silence, interruption and return.",
+    "skip": "An existing sound only needs positioning or drives a visual.",
+    "guide": "game-audio/PLAYBOOK.md"
+  },
+  "progression-lab": {
+    "title": "Progression Lab",
+    "codename": "Progression Lab",
+    "aliases": [
+      "Progression & Economy Designer"
+    ],
+    "when": "Set earning, spending, permanent benefits or mastery tradeoffs",
+    "skip": "A fixed reward simply needs reliable delivery.",
+    "guide": "game-dev-techniques/references/playbooks/progression-lab/PLAYBOOK.md"
+  },
+  "living-worlds": {
+    "title": "Living Worlds",
+    "codename": "Living Worlds",
+    "aliases": [
+      "Environment & Atmosphere Designer"
+    ],
+    "when": "Shape environmental light, visual weather and spatial placement of existing ambience",
+    "skip": "Use Cinematography Director for authored camera blocking or Perception Director for player camera response. Physical fields belong to Atmosphere or Simulation.",
+    "guide": "world-director/references/playbooks/living-worlds/PLAYBOOK.md"
+  },
+  "morphogenesis": {
+    "title": "Morphogenesis",
+    "codename": "Morphogenesis",
+    "aliases": [
+      "Procedural Form Designer"
+    ],
+    "when": "Design the structure, terrain or deformation of a specimen",
+    "skip": "An approved specimen only needs more instances.",
+    "guide": "3d-asset-director/references/playbooks/morphogenesis/PLAYBOOK.md"
+  },
+  "world-director": {
+    "title": "World Art Director",
+    "codename": "World Director",
+    "when": "Compose a whole scene or combine scene decisions",
+    "skip": "Only one local surface, light or model changes.",
+    "guide": "world-director/PLAYBOOK.md",
+    "aliases": [
+      "World Design"
+    ]
+  },
+  "blender-texture-bake": {
+    "title": "Texture Baking",
+    "codename": "Blender Texture Bake",
+    "aliases": [
+      "Texture Baking Specialist"
+    ],
+    "guide": "3d-asset-director/references/texture-baking/guide.md",
+    "when": "Project painted views onto approved Blender UVs",
+    "skip": "The issue is mesh repair, procedural channel export or lighting."
+  },
+  "game-director": {
+    "title": "World Architect",
+    "codename": "Game Director",
+    "aliases": [
+      "Game Designer",
+      "Emotional Direction"
+    ],
+    "when": "Direct an open brief or decide across systems. Coordinate anticipation, tension, release or wonder across disciplines.",
+    "skip": "One established craft can handle the request.",
+    "guide": "game-director/PLAYBOOK.md"
+  },
+  "perception-director": {
+    "title": "Perception Director",
+    "codename": "Perception Director",
+    "aliases": [
+      "Player Camera",
+      "Sensory Realism",
+      "Play Camera Director"
+    ],
+    "when": "Shape player framing, camera motion, adaptation, perceived impact and comfort. Coordinate body, sightlines and sensory recovery without changing the rules.",
+    "skip": "Leave game rules, input mapping and authored lighting to their owners.",
+    "guide": "ui-ux-director/references/playbooks/perception-director/PLAYBOOK.md"
+  },
+  "visual-critic": {
+    "title": "Visual Critic",
+    "codename": "Visual Critic",
+    "aliases": [
+      "Visual QA",
+      "Verification Studio"
+    ],
+    "when": "Independently inspect delivered frames, transitions and legibility, then retest defects",
+    "skip": "For reference gathering alone choose World Taste. Repairs belong to the maker.",
+    "guide": "visual-critic/PLAYBOOK.md"
+  },
+  "gaussian-splat-director": {
+    "title": "Gaussian Splat Director",
+    "codename": "Gaussian Splat Director",
+    "aliases": [
+      "Gaussian Splatting",
+      "3DGS",
+      "Splats"
+    ],
+    "when": "Decide whether a captured, procedural or streamed splat layer earns its place, choose coverage, compositing and fallback",
+    "skip": "A stable opaque edge or reliable contact can stay on geometry. For an agreed pass that only needs batching, choose Procedural Rendering.",
+    "guide": "3d-asset-director/references/playbooks/gaussian-splat-director/PLAYBOOK.md"
+  },
+  "motion-biomechanics-director": {
+    "title": "Motion & Biomechanics Director",
+    "codename": "Motion & Biomechanics Director",
+    "aliases": [
+      "Biomechanics",
+      "Motion Director"
+    ],
+    "when": "Make gait, articulation or load transfer credible, define which phase can perform work and which parts follow",
+    "skip": "For rigid suspension or fixed joints alone, choose 3D Asset Studio. For camera discomfort with a sound pose, choose Perception Director.",
+    "guide": "game-dev-techniques/references/playbooks/motion-biomechanics-director/PLAYBOOK.md"
+  },
+  "encounter-director": {
+    "title": "Encounter Director",
+    "codename": "Encounter Director",
+    "aliases": [
+      "Encounter Pacing"
+    ],
+    "when": "Choose the pressure curve, composition, eligibility or relief between demands",
+    "skip": "A reliable schedule only needs a single AI or input repair.",
+    "guide": "game-dev-techniques/references/playbooks/encounter-director/PLAYBOOK.md"
+  },
+  "replay-verification-director": {
+    "title": "Replay & Verification Director",
+    "codename": "Replay & Verification Director",
+    "aliases": [
+      "Replay Director",
+      "Replay Verification Director"
+    ],
+    "when": "Design playback, takeover or a repeatable regression and locate where histories diverge",
+    "skip": "A static visual verdict or a saved input mapping alone suffices.",
+    "guide": "visual-critic/references/playbooks/replay-verification-director/PLAYBOOK.md"
+  },
+  "environmental-causality": {
+    "title": "Environmental Causality",
+    "codename": "Environmental Causality",
+    "aliases": [
+      "Environmental Causality Director"
+    ],
+    "when": "Decide what one incident should change across the environment and what stays unaffected",
+    "skip": "The desired consequence is clear and only its local implementation is in question.",
+    "guide": "world-director/references/playbooks/environmental-causality/PLAYBOOK.md"
+  },
+  "rendering-architect": {
+    "title": "Rendering Architect",
+    "codename": "Rendering Architect",
+    "aliases": [
+      "Render Architect",
+      "Visual Studio"
+    ],
+    "when": "Select a pipeline or resolve a defect crossing render passes and temporal history",
+    "skip": "A single material, fixed light or known buffer needs a local fix.",
+    "guide": "rendering-architect/PLAYBOOK.md"
+  },
+  "geospatial-world-director": {
+    "title": "Geospatial World Director",
+    "codename": "Geospatial World Director",
+    "when": "Choose and verify geographic coordinates, terrain data, scale and provenance for real places.",
+    "skip": "A fictional district needs only a stronger silhouette. Use World Art Director.",
+    "guide": "world-director/references/playbooks/geospatial-world-director/PLAYBOOK.md"
+  },
+  "world-streaming-director": {
+    "title": "World Streaming Director",
+    "codename": "World Streaming Director",
+    "when": "Choose working sets, loading order, fallbacks and eviction for moving viewpoints or streamed worlds.",
+    "skip": "Everything fits and the steady frame is slow. Start with Performance Director.",
+    "guide": "rendering-architect/references/playbooks/world-streaming-director/PLAYBOOK.md"
+  },
+  "atmospheric-simulation-director": {
+    "title": "Atmospheric Simulation Director",
+    "codename": "Atmospheric Simulation Director",
+    "when": "Design spatial weather, winds, lift, turbulence, air visibility and live or deterministic atmospheric state.",
+    "skip": "Only the hue of distant mountains changes. Use Living Worlds or Shader Atlas.",
+    "guide": "world-director/references/playbooks/atmospheric-simulation-director/PLAYBOOK.md",
+    "aliases": [
+      "Atmosphere Director"
+    ]
+  },
+  "cinematography-director": {
+    "title": "Cinematography Director",
+    "codename": "Cinematography Director",
+    "when": "Design authored shot blocking, photo modes, directed shots, camera cuts, capture and reversible transitions into and out of play.",
+    "skip": "Continuous steering comfort belongs to Perception Director.",
+    "guide": "rendering-architect/references/playbooks/cinematography-director/PLAYBOOK.md",
+    "aliases": [
+      "Cinematic Camera Director"
+    ]
+  },
+  "embodiment-director": {
+    "title": "Embodiment Director",
+    "codename": "Embodiment Director",
+    "when": "Judge how controls, contact, body, sound and view combine into a physical experience",
+    "skip": "Use Motion & Biomechanics for a joint problem alone or Perception for a lens change.",
+    "guide": "game-dev-techniques/references/playbooks/embodiment-director/PLAYBOOK.md"
+  },
+  "material-memory-director": {
+    "title": "Material Memory Director",
+    "codename": "Material Memory Director",
+    "when": "Decide what a material retains after contact, how it recovers and who can read it",
+    "skip": "Use Environmental Causality for downstream event scope or Shader Atlas for a purely visual finish.",
+    "guide": "game-dev-techniques/references/playbooks/material-memory-director/PLAYBOOK.md"
+  },
+  "everyday-life-director": {
+    "title": "Everyday Life Director",
+    "codename": "Everyday Life Director",
+    "when": "Shape ordinary routines, social awareness, interruption and resumption in an inhabited place",
+    "skip": "Use Living Worlds for broad ambience or Encounter Director for intentional pressure.",
+    "guide": "world-director/references/playbooks/everyday-life-director/PLAYBOOK.md"
+  },
+  "intrinsic-play-director": {
+    "title": "Intrinsic Play Director",
+    "codename": "Intrinsic Play Director",
+    "when": "Find voluntary experimentation, free exploration and mastery independent of rewards",
+    "skip": "Use Progression Lab for incentives alone or Encounter Director for scheduled danger.",
+    "guide": "game-dev-techniques/references/playbooks/intrinsic-play-director/PLAYBOOK.md",
+    "aliases": [
+      "Flow Director"
+    ]
+  },
+  "ui-ux-director": {
+    "title": "UI/UX & Onboarding Director",
+    "codename": "UI UX Director",
+    "aliases": [
+      "UI/UX",
+      "UI UX",
+      "Game UI Designer",
+      "Tutorial Director",
+      "Experience Interface Director",
+      "Immersive Interface Design",
+      "Experience Design",
+      "Player Experience Studio"
+    ],
+    "when": "Design or fix a world-native interface, HUD, menus, navigation, controls discoverability, tutorial, help or accessibility journey. Make the interface, typography and teaching feel native to a place.",
+    "skip": "An existing interface works and only world rendering or actual physics changes. Use Perception Director for player-camera motion or Interaction & Simulation for input/runtime behavior alone.",
+    "guide": "ui-ux-director/PLAYBOOK.md"
+  }
+}

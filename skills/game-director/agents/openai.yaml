@@ -1,0 +1,8 @@
+interface:
+  display_name: "World Architect"
+  short_description: "Direct whole-world scope, tradeoffs, and accountable leads"
+  default_prompt: "Use $game-director to scope one player-facing improvement, protect an existing control, and route each unresolved decision to its accountable specialist."
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true

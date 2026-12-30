@@ -1,0 +1,22 @@
+{
+  "space":"blender-world-metres",
+  "bones":[
+    {"id":"Anchor","head":[-0.2,0,0],"tail":[0,0,0]},
+    {"id":"Arm","parent":"Anchor","head":[0,0,0],"tail":[0.42,0,0]},
+    {"id":"Forearm","parent":"Arm","head":[0.42,0,0],"tail":[0.74,-0.08,0]},
+    {"id":"Tip","parent":"Forearm","head":[0.74,-0.08,0],"tail":[1,-0.14,0]}
+  ],
+  "weights":{"Wing":{"allow":["Arm","Forearm","Tip"]}},
+  "influences":3,
+  "triangle_limit":1000,
+  "weld_m":0.000001,
+  "clip":{"name":"Flap","fps":24,"last":25,"loop":true,"tolerance_m":0.0001,"max_velocity_error_mps":0.03,"min_motion_m":0.05,
+    "keys":[
+      {"frame":1,"rotations":{"Arm":[0,0,0],"Forearm":[0,0,0],"Tip":[0,0,0]}},
+      {"frame":7,"rotations":{"Arm":[20,0,0],"Forearm":[-9,0,0],"Tip":[-10,0,0]}},
+      {"frame":13,"rotations":{"Arm":[0,0,0],"Forearm":[0,0,0],"Tip":[0,0,0]}},
+      {"frame":19,"rotations":{"Arm":[-20,0,0],"Forearm":[9,0,0],"Tip":[10,0,0]}},
+      {"frame":25,"rotations":{"Arm":[0,0,0],"Forearm":[0,0,0],"Tip":[0,0,0]}}
+    ],
+    "contacts":[{"bone":"Anchor","from":1,"to":25,"max_m":0.0001}]}
+}
