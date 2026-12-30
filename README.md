@@ -17,6 +17,27 @@ An eight-studio creative engineering toolkit for turning a world, game or simula
 | Player Experience Studio | Create controls, mobile UX, diegetic interfaces, accessibility and adaptive tutorials. |
 | Verification Studio | Compare real observations, test regressions and separate claims from evidence. |
 
+## Install and try
+
+The public edition is free under the Daeon brand. Download the full repository using GitHub’s **Code → Download ZIP**, or clone it:
+
+```sh
+git clone https://github.com/daeon/daeon-world-studio-public.git
+cd daeon-world-studio-public
+```
+
+Keep the complete package together. Open this directory in your coding assistant and ask it to use [World Architect](skills/game-director/SKILL.md), or the relevant specialist's `SKILL.md`, with the project's own files as context. For hosts that support local plugins, the package includes a [Codex plugin manifest](.codex-plugin/plugin.json) and a [Claude marketplace descriptor](.claude-plugin/marketplace.json). These are package metadata, not evidence of an official directory listing or a verified installation on either host.
+
+To verify the optional tools before using them, run the catalogue check from the **intact repository or installed plugin root** (Python 3.10+):
+
+```sh
+python3 -B skills/game-director/scripts/catalog.py --runtime-only
+```
+
+Expected result: `2 runtime compatibility views verified`. This utility expects the eight sibling studio skills together; a single copied skill or a shared directory containing unrelated skills is not the supported layout for this check.
+
+For problems or questions, use [GitHub Issues](https://github.com/daeon/daeon-world-studio-public/issues). Include the Studio version, host and a minimal reproduction; omit credentials, personal data and private project contents.
+
 ## Try these
 
 1. “Help me build a place where the weather makes a meaningful difference.”
@@ -33,7 +54,7 @@ For a whole project, start with [World Architect](skills/game-director/SKILL.md)
 
 ## Local tools
 
-Python 3.10+ and Node.js 22+ are needed only for optional local utility scripts (no plugin MCP connection required). From the installed package:
+Python 3.10+ and Node.js 22+ are needed only for optional local utility scripts (no plugin MCP connection required). From the intact repository or installed plugin root:
 
 ```sh
 python3 -B skills/game-director/scripts/catalog.py --runtime-only
