@@ -62,6 +62,7 @@ Compare sheltered and exposed supports installed before and after a flood. A sha
 - [Hydrology & Aquatic Environments Director](../../hydrology-aquatic-environments-director.md) — Water depth, connected basins, grounding or shoreline exposure disagree across systems.
 - [Environmental Progression](../../environmental-progression.md) — A lasting achievement should be inferable from how a place changes or functions.
 - [Environmental Memory](../../environmental-memory.md) — Returning after eviction restores an object already carried away.
+- [Cascading Systems Director](../../cascading-systems-director.md) — A local change should travel along dependencies, stop at a boundary and recover in stages.
 <!-- end: capabilities -->
 
 ## [Descent comparison](../../../../game-director/references/descent.md)

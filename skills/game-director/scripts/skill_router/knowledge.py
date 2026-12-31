@@ -3,7 +3,68 @@ import re
 
 # Patterns describe an interaction. The catalog still owns every selector.
 # Identify one phenomenon, transfer a principle and try to disprove the combination.
+# A selected guide can suggest a small experiment. A proposal never implies execution.
+CONSEQUENCE_CASES = {
+    'structural-dynamics-director': ('structure',),
+    'cascading-systems-director': ('cascade', 'sequencing'),
+    'physical-object-lifecycle-director': ('lifecycle',),
+    'embodied-interaction-director': ('presence', 'biomechanics'),
+    'physiological-simulation': ('biomechanics',),
+    'cinematic-event-director': ('cinematic',),
+    'witness-perspective-director': ('witness',),
+    'editorial-intelligence-director': ('witness',),
+    'simulation-fidelity-director': ('priorities', 'fidelity'),
+}
+
+# Two capabilities can share a fixture, or one capability can own distinct questions.
+# Keep the question that would change the decision visible in the normal advisory result.
+TRIALS = {
+    'structure': 'Remove equal support in different places. If nothing changes a route, compare an authored sag.',
+    'cascade': 'Disconnect one relay and interrupt recovery. Does an independent neighbour stay unchanged?',
+    'biomechanics': 'Compare a climb and a glide ending in the same pose. Does recovery follow exertion across draw rates?',
+    'presence': 'Widen the disturbance and repeat a near miss. Did the actual contact boundary move?',
+    'lifecycle': 'Deliver a stale claim after reuse. Check each transfer even when the final owner still agrees.',
+    'sequencing': 'Reverse receiver order. Should the hit that removes cover see the breach, or only the next hit?',
+    'cinematic': 'Move the score peak away from the action. Remove the approach and decline a misleading replay.',
+    'witness': 'Block a sightline before comparing views. Which eligible frame explains something new without losing a manual pick?',
+    'priorities': 'Crowd the frame at fixed cost. Did a warning survive long enough to change the turn?',
+    'fidelity': 'Replay identical inputs across a quality change. Compare the first divergent tick and the last useful cue.',
+    'crossing': 'Fix the inputs, then let the rider react to the warning. Can an early repair reverse the better route?',
+}
+
+
+def consequence_cases(text, selected):
+    # Disambiguate neighbouring mechanisms after scope and resource selection.
+    cases = list(dict.fromkeys(case for key in selected for case in CONSEQUENCE_CASES.get(key, ())))
+    def prefer(first, second, signal):
+        if first in cases and second in cases and re.search(signal, text, re.I):
+            cases.remove(first)
+            cases.insert(cases.index(second), first)
+    prefer('sequencing', 'cascade', r'\b(?:hit|hits|breach|blast|damage|shield|volley)\b')
+    prefer('biomechanics', 'presence', r'\b(?:effort|fatigue|tired|exhaustion|glide|recovery)\b')
+    prefer('fidelity', 'priorities', r'\b(?:ticks?|physics|diverge\w*|simulation|timestep)\b')
+    if 'priorities' in cases and {'structure', 'cascade'}.intersection(cases):
+        cases.append('crossing')
+    return cases
+
+
 PATTERNS = [
+    ('salvage after a failure', 'world', r'(?:collapse|breakaway|detached|fallen)\w* .{0,52}(?:salvage\w*|reuse\w*|pick up|carry|pickup|reclaim\w*)',
+     'structural-dynamics-director physical-object-lifecycle-director', 'kaiju-chaos',
+     'Transfer ownership at detachment only if the part has a second use.',
+     'Interrupt the pickup and revisit. Can the part support the old span and the new one at once?'),
+    ('failure through a network', 'world', r'(?:support|canopy|pillar|bridge|roof)\w* .{0,52}(?:outage|power grid|blackout|cascade|downstream)\w*',
+     'structural-dynamics-director cascading-systems-director', 'kaiju-chaos',
+     'A broken support may interrupt a connected supply. Give a nearby independent consumer a different fate.',
+     'Repair the support before release. A later scheduled interruption should now have a reason to survive.'),
+    ('a recorded moment', 'visual', r'(?:replay|highlight)\w* .{0,52}(?:album|photograph\w*|witness\w*|viewpoints?)',
+     'cinematic-event-director witness-perspective-director editorial-intelligence-director', 'kaiju-chaos',
+     'Choose an event, check what each observer could see, then spend the next frame on missing information.',
+     'Hide the winning angle behind a barrier. Reject a false attribution even if the replacement looks less dramatic.'),
+    ('a warning in a burst', 'performance', r'(?:particles?|effects?|sparks|debris|confetti) .{0,48}(?:warning|critical cue|landing signal)\w*',
+     'simulation-fidelity-director particle-vfx-direction', 'kaiju-chaos',
+     'Protect the earliest useful cue through saturation and reduce decorative work first.',
+     'Hold the input fixed to check the event. Then let a runner react to the cue and compare the chosen route.'),
     ('light and travel', 'visual', r'light|shadow|graphics|visuals?|look and feel|beautiful|art direction|sunset|cinematic',
      'visual-identity illumination-systems cinematic-composition', 'rendering-study',
      'Make the dominant silhouette and the light reveal the same destination during movement.',

@@ -10,7 +10,7 @@ COPY = re.compile(r"""\b(?:
     renam(?:e|ing)|reword|proofread|copyedit|transcribe|alphabeti[sz]e|capitali[sz]e|typo|spelling|punctuation|
     (?:translate|shorten|rewrite|rephrase|reorder|sort|replace|update|correct|swap|change|edit|use|set|repeat|add|remove|give|print|list|return|provide|show|tell)\b
     [^.;!?]{0,85}\b(?:caption|labels?|wording|word|credits?|headings?|titles?|filenames?|file\s+name|names?|legend|single\s+line|thumbnails?|suffix|prefix|symbol|glyph|text\s+only|button\s+text|path\s+to|static\s+font|menu\s+item|subtitles?|line\s+of\s+text|approved\s+icon)\b|
-    (?:round(?=\s+(?:(?:the|these|all)\s+)?(?:\d|values?|numbers?|figures?|prices?|totals?|scores?|amounts?))|spell|pluralize|credit|transcribe)\b|
+    (?:round(?=\s+(?:(?:the|these|all)\s+)?(?:\d|values?|numbers?|figures?|prices?|totals?|scores?|amounts?))|spell|pluralize|credit(?!\s+for\b)|transcribe)\b|
     (?:what(?:'s|\s+is)|where(?:'s|\s+is)|give\s+me|list)\b.{0,55}\b(?:file\s+path|exact\s+name|filename|guide\s+path)\b
     )""", re.I|re.X)
 CONSEQUENCE = re.compile(r"""\b(?:

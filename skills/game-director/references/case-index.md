@@ -6,6 +6,8 @@ For a landmark that doubles as a control, a deadline, or a risky return, see [SU
 
 For a moment that must still make sense when skipped, see [Cinematic Experience Studio](cinematic-experience.md).
 
+For support loss, object reuse, missed warnings or impossible replays, use [Kaiju Chaos](kaiju-chaos.md). Compare who could act before and after the change.
+
 ## Three common decisions
 
 | Question | Read first | Protect |

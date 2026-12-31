@@ -117,3 +117,11 @@ information-architecture-director|where to find options navigation back focus de
 localization-director|translate localization Persian Farsi RTL right to left text shaping script bidirectional glyph numerals digits mixed direction readings
 living-cartography|map minimap marker navigation wrong side turn route map directions
 spatial-information-director|screen label floating tag world anchored readout behind wall drift occluded marker tracks target
+structural-dynamics-director|fracture and support graph / canopy sags before a tie releases / weight shifts to a neighbouring section / loss of a brace changes stability
+cascading-systems-director|outage propagates down connected lines / isolated neighbours should keep running / staggered recovery after two faults / alternate supply paths around a disconnected branch
+physical-object-lifecycle-director|one item changes hands / release and catch share identity / fragment becomes a usable prop / recycled slot accepts a stale grab
+embodied-interaction-director|heavy steps barely disturb surroundings / skidding versus accelerating grit / effort persists into rest / landing splash reaches beyond the contact point
+cinematic-event-director|recognize a near miss in unscored play / preserve lead in and aftermath / peak of the manoeuvre buried under later noise
+witness-perspective-director|photographer behind a bus / distant contact visible from a pavement camera / honest viewpoint when obstacle covers the subject / crowd obstructs a picture
+editorial-intelligence-director|curate a photo album with variety / keep a pinned favourite / choose a spread from near duplicate frames / visually diverse selection with quality floor
+simulation-fidelity-director|adaptive detail moves the landing tick / effects budget hides touchdown during a burst / protect fixed simulation across drawing rates / reduce secondary work before input

@@ -111,6 +111,7 @@ Seek a captured landing repeatedly and count actual committed landings. The pose
 - [Procedural Route Director](references/procedural-route-director.md) — Possible traversal paths depend on momentum, swept clearance, reserve, wind or moving obstacles.
 - [Predator–Prey Director](references/predator-prey-director.md) — A pursuit needs a fair detection, interception and escape rule.
 - [Tutorial Runtime](references/tutorial-runtime.md) — Progress must survive interruption without accepting stale or assisted results as transfer.
+- [Physical Object Lifecycle Director](references/physical-object-lifecycle-director.md) — A prop can detach, be caught, change hands, be reused or survive a streamed reload.
 <!-- end: capabilities -->
 
 ## [Descent comparison](../game-director/references/descent.md)

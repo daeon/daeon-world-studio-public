@@ -11,6 +11,8 @@ Find the first pass that loses a cue under an unchanged camera. If the exit is a
 
 When a cut feels wrong, inspect [what the shot establishes](references/procedural-film-director.md), then compare the seam without effects. A displaced edge may instead belong to a lens or an undersampled motif. For broad redesigns, translate the scene direction into coordinated light, materials, atmosphere and motion before isolating defects.
 
+For an automatic highlight, [choose the event](references/cinematic-event-director.md), [check the sightline](references/witness-perspective-director.md) and [defend each extra frame](references/editorial-intelligence-director.md). Keep continuous play when the approach was never captured.
+
 ## Choose a playbook
 
 | Specialist identity | When to use | Read (package-local) | When to skip |
@@ -48,6 +50,9 @@ When a cut feels wrong, inspect [what the shot establishes](references/procedura
 | [Motion Design Director](references/motion-design-director.md) | `cinematography` | A change of shot jumps in scale or leaves optical fringes after the lens settles. |
 | [Optical Simulation Director](references/optical-simulation-director.md) | `rendering` | A refractive region displaces a foreground edge, leaks across a boundary or loses its background. |
 | [Procedural Graphics Director](references/procedural-graphics-director.md) | `shader` | A reveal loses a letter opening, or a surface pattern swims and changes apparent weight at distance. |
+| [Cinematic Event Director](references/cinematic-event-director.md) | `cinematography` | An automatic replay loses the initiating action, follows incidental debris or misses a decisive moment. |
+| [Witness Perspective Director](references/witness-perspective-director.md) | `cinematography` | A street observer or photograph must show a real subject and its consequence from a plausible position. |
+| [Editorial Intelligence Director](references/editorial-intelligence-director.md) | `cinematography` | A set of high-scoring images repeats a viewpoint, drops context or overrides an explicit pick. |
 
 ## Boundaries
 

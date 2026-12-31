@@ -46,13 +46,15 @@ For problems or questions, use [GitHub Issues](https://github.com/daeon/daeon-wo
 4. “Create a small experiment to test whether the new sound cues actually help navigation.”
 5. “Audit this build and tell me what is genuinely verified.”
 
-For open analysis or a whole project, start with [World Architect](skills/game-director/SKILL.md). For a focused problem, invoke the appropriate craft studio directly. The [decision catalog](skills/game-director/references/role-catalog.json) locates 32 specialist playbooks and 96 focused capabilities. The [Player Experience guide](skills/ui-ux-director/references/player-experience.md) and [Simulation Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/lab.md) contain practical examples.
+For open analysis or a whole project, start with [World Architect](skills/game-director/SKILL.md). For a focused problem, invoke the appropriate craft studio directly. The [decision catalog](skills/game-director/references/role-catalog.json) locates 32 specialist playbooks and 104 focused capabilities. The [Player Experience guide](skills/ui-ux-director/references/player-experience.md) and [Simulation Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/lab.md) contain practical examples.
 
 New in 6.6.0: [Cinematic Experience Studio](skills/game-director/references/cinematic-experience.md) coordinates film direction, gaze, motion, physical performance, optics, spatial information, material history and procedural graphics. [Cinematic Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/cinematic-lab.md) is an offline synthetic fixture, not captured gameplay or a hardware benchmark.
 
 New in 6.7.0: the [Adaptive Analysis Director](skills/game-director/references/adaptive-analysis.md) introduced four modes for open briefs and selects the smallest useful specialist team across four analysis modes. It revisits assumptions, evidence, and routing as findings emerge; direct specialist requests still work. The [Adaptive Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/adaptive-lab.md) compares scripted alternatives offline, not live model competence.
 
 New in 7.0.0: [Full Studio Intelligence](skills/game-director/references/full-studio.md) is the default for open work, surveying all eight studios and choosing relevant combinations while preserving explicit requests and prior working behavior. Twelve working systems include [Creative Direction](skills/game-director/references/creative-direction.md), multisensory world design, project history, knowledge synthesis, capability utilization and independent review. The expanded [Studio Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/studio-lab.md) compares 18 synthetic alternatives across nine lab areas; it is not captured gameplay, physical-phone FPS or proof of model competence.
+
+New in 7.1.0: [Consequence-aware craft](skills/game-director/references/kaiju-chaos.md) adds eight specialist capabilities for structural dynamics, cascading systems, embodied interactions, object continuity, cinematic events, witness perspectives, editorial choices and simulation fidelity. [Consequence Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/consequence-lab.md) contains ten focused synthetic comparisons and one coupled festival crossing, with repeatability and planted-fault checks. These are not captured gameplay or device-performance evidence.
 
 ## How the work flows
 
@@ -66,6 +68,7 @@ Python 3.10+ and Node.js 22+ are needed only for optional local utility scripts 
 python3 -B skills/game-director/scripts/catalog.py --runtime-only
 python3 -B skills/game-director/scripts/full_studio.py "Upgrade a coastal flight" --utilization
 python3 -B skills/visual-critic/references/playbooks/replay-verification-director/scripts/studio_lab.py
+python3 -B skills/visual-critic/references/playbooks/replay-verification-director/scripts/consequence_lab.py
 python3 -B skills/game-director/scripts/studio_route.py gameplay-camera cinematic-camera --explain
 python3 -B skills/game-director/scripts/plan.py embodiment perception audio
 node skills/visual-critic/references/playbooks/replay-verification-director/scripts/player-lab.mjs

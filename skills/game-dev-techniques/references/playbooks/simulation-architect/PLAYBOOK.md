@@ -91,6 +91,7 @@ Sample the same instant directly, after a forward pass and after a reverse seek.
 - [Collective Intelligence Director](../../collective-intelligence-director.md) — A local witness changes flock, colony or crowd behaviour.
 - [Wildlife Behaviour & Social Ecology Director](../../wildlife-social-ecology-director.md) — A lasting bond or dependence changes an animal’s choice even with the same information.
 - [Physiological Simulation](../../physiological-simulation.md) — Repeated short climbs exhaust a creature even after a long sheltered rest.
+- [Structural Dynamics Director](../../structural-dynamics-director.md) — Similar impacts leave different support paths, warnings or delayed failures.
 <!-- end: capabilities -->
 
 ## [Descent comparison](../../../../game-director/references/descent.md)

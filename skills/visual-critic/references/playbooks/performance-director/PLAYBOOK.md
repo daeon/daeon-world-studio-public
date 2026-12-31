@@ -83,6 +83,7 @@ Compare the same turn with a refractive pass bypassed and with only its target r
 - [Adaptive Quality](../../adaptive-quality.md) — Decide when measured pressure warrants a cheaper presentation and when to restore it.
 - [Adaptive Performance Controller](../../adaptive-performance-controller.md) — Lower resolution makes the ridge blurrier while late frames persist.
 - [Adaptive Rendering Governor](../../adaptive-rendering-governor.md) — A timing trace needs a concrete hold, rollback or promotion rule after attribution.
+- [Simulation Fidelity Director](../../simulation-fidelity-director.md) — Quality changes or competing effects threaten event order, decision cues or recovery on slower devices.
 <!-- end: capabilities -->
 
 ## [Descent comparison](../../../../game-director/references/descent.md)

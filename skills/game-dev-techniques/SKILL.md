@@ -11,6 +11,8 @@ Compare intent, accepted input and first contact on the same route. If host even
 
 During a handoff the camera can hide a gap. Inspect [physical performance](references/physical-performance-director.md) against the moving support from the side. A changed event tick reopens the host decision.
 
+When a prop comes loose, ask [what held it](references/structural-dynamics-director.md) and [who can still use it](references/physical-object-lifecycle-director.md). A [felt disturbance](references/embodied-interaction-director.md) can reach farther than the contact that caused it.
+
 ## Choose a playbook
 
 | Specialist identity | When to use | Read (package-local) | When to skip |
@@ -45,6 +47,9 @@ During a handoff the camera can hide a gap. Inspect [physical performance](refer
 | [Physiological Simulation](references/physiological-simulation.md) | `simulation` | Repeated short climbs exhaust a creature even after a long sheltered rest. |
 | [Living Cultural References](references/living-cultural-references.md) | `encounter` | A local craft appears everywhere but changes no decision. |
 | [Physical Performance Director](references/physical-performance-director.md) | `motion` | A limb, tool or carried object slips at the instant weight or ownership changes. |
+| [Structural Dynamics Director](references/structural-dynamics-director.md) | `simulation` | Similar impacts leave different support paths, warnings or delayed failures. |
+| [Physical Object Lifecycle Director](references/physical-object-lifecycle-director.md) | `runtime` | A prop can detach, be caught, change hands, be reused or survive a streamed reload. |
+| [Embodied Interaction Director](references/embodied-interaction-director.md) | `embodiment` | Footfalls, landings or braking lack weight because contact, effort and the wider disturbance disagree. |
 
 ## Boundaries
 

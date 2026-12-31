@@ -1,1 +1,18 @@
-{"name":"daeon-game-studio","version":"7.0.0","description":"Design, build and verify living worlds, games, simulations and interactive experiences with eight coordinated craft studios.","author":{"name":"Daeon"},"displayName":"Daeon World Studio","license":"MIT","keywords":["game-development","worldbuilding","interactive-art","simulation","rendering","player-experience"]}
+{
+  "name": "daeon-game-studio",
+  "version": "7.1.0",
+  "description": "Design, build and verify living worlds, games, simulations and interactive experiences with eight coordinated craft studios.",
+  "author": {
+    "name": "Daeon"
+  },
+  "displayName": "Daeon World Studio",
+  "license": "MIT",
+  "keywords": [
+    "game-development",
+    "worldbuilding",
+    "interactive-art",
+    "simulation",
+    "rendering",
+    "player-experience"
+  ]
+}

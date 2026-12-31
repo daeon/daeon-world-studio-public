@@ -47,4 +47,5 @@ Keep contact load fixed and compare seat compression, shoulder response and a qu
 ## Focused guides
 
 - [Embodied Camera](../../embodied-camera.md) — Wingbeats feel disconnected from lift even though steering responds immediately.
+- [Embodied Interaction Director](../../embodied-interaction-director.md) — Footfalls, landings or braking lack weight because contact, effort and the wider disturbance disagree.
 <!-- end: capabilities -->

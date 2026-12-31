@@ -11,6 +11,8 @@ Approach a landmark twice from different heights. If the destination reads clear
 
 A shadow can announce a bridge that is still out of sight. Approach upstream, skip the viewpoint and return after dark. Use [sightlines and timing](references/alternate-approaches.md) when the second path changes the story. For a broad visual upgrade, use [Make a place the player can feel](PLAYBOOK.md#make-a-place-the-player-can-feel). Give each world its own sensory identity, drawing on the full graphics palette.
 
+When a market goes dark, [disconnect a branch](references/cascading-systems-director.md). A stall on its own supply should remain lit. If only the sound spreads, check distance and shelter first.
+
 ## Choose a playbook
 
 | Specialist identity | When to use | Read (package-local) | When to skip |
@@ -44,6 +46,7 @@ A shadow can announce a bridge that is still out of sight. Approach upstream, sk
 | [Companion Intelligence](references/companion-intelligence.md) | `environment` | A guide crowds the player after a detour or silently solves every fork. |
 | [Environmental Memory](references/environmental-memory.md) | `causality` | Returning after eviction restores an object already carried away. |
 | [Emotional Pacing Director](references/emotional-pacing-director.md) | `story` | Successive discoveries interrupt reflection or drown out warnings. |
+| [Cascading Systems Director](references/cascading-systems-director.md) | `causality` | A local change should travel along dependencies, stop at a boundary and recover in stages. |
 
 ## Boundaries
 

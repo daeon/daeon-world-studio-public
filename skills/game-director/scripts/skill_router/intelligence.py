@@ -5,7 +5,7 @@ from .bridge import CAT, CAPS, REG, ROOT, DIRECTOR, native, index, adaptive, pla
 from .direction import direction
 from .guard import guarded
 from .iteration import iterate
-from .knowledge import PALETTE, combinations
+from .knowledge import TRIALS, PALETTE, combinations, consequence_cases
 from .scope import clauses
 from .semantic import SPACE
 
@@ -289,6 +289,11 @@ def assemble(brief, *, record=None, project=None, ambition=None, max_team=None,
         rows[k].update(state='excluded', reason='Contrary observation')
     combined = [item for item in matched if set(item['keys']) <= ids]
     studies = unique(item['study'] for item in combined)
+    experiments = []
+    if not (blocked or locked or quick):
+        experiments = consequence_cases(requested, selected)
+        if experiments or ('research' in domains and has(r'kaiju\s+chaos', requested)):
+            studies = unique(studies + ['references/kaiju-chaos.md'])
     # Broad reading is opt-in. Explicit scope, retractions and hard stops always prevail.
     opened = load_once(resources, studies, limit, exhaustive and not (blocked or locked), full_detail)
     unavailable = set(opened['unavailable']) | set(opened['deferred'])
@@ -350,13 +355,20 @@ def assemble(brief, *, record=None, project=None, ambition=None, max_team=None,
         labs = unique(labs + ['experimental', 'judgment'])
     if blocked or locked:
         labs = []
+    lab_plan = dict(proposed=labs, executed=[], command='studio-lab')
+    if experiments:
+        lab_plan['consequences'] = dict(proposed=experiments, executed=[], command='consequence-lab',
+                                       questions={key: TRIALS[key] for key in experiments})
+        if state == 'compare' and len(selected) == 1 and selected[0] in (
+                'cascading-systems-director', 'embodied-interaction-director', 'simulation-fidelity-director'):
+            action = TRIALS[experiments[0]]
     assignments = (plan or {}).get('assignments', {})
     team = unique([index.family(k) for k in selected if index.family(k) in assignments] + list(assignments))
     return dict(director='Full Studio Intelligence', question=original, mode=mode, ambition=tier,
                 status=state, selection=selected, scope=scope, owners=unique(map(native.resolve, selected)),
                 team=team, decision=action, protect=base['protect'],
                 creativity=creative, combinations=combined, synthesis=synthesis, project=journal, review=review, writes={},
-                utilization=usage, labs=dict(proposed=labs, executed=[], command='studio-lab'),
+                utilization=usage, labs=lab_plan,
                 context=dict(bytes=cost(resources), guides=list(r['id'] for r in resources), max_bytes=limit),
                 timeline=base['timeline'], timeline_scope='Initial routing before studio synthesis',
                 conflicts=base['conflicts'], excluded=base['excluded'], evidence=base['observations'],

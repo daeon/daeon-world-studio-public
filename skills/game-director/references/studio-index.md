@@ -37,6 +37,7 @@ Read across studios once. Treat each trigger as a question about the work. For d
 - `hydrology-aquatic-environments-director` · Water depth, connected basins, grounding or shoreline exposure disagree across systems.
 - `environmental-progression` · A lasting achievement should be inferable from how a place changes or functions.
 - `environmental-memory` · Returning after eviction restores an object already carried away.
+- `cascading-systems-director` · A local change should travel along dependencies, stop at a boundary and recover in stages.
 
 **Geospatial World Director** · Choose and verify geographic coordinates, terrain data, scale and provenance for real places.
 
@@ -60,6 +61,7 @@ Read across studios once. Treat each trigger as a question about the work. For d
 - `procedural-route-director` · Possible traversal paths depend on momentum, swept clearance, reserve, wind or moving obstacles.
 - `predator-prey-director` · A pursuit needs a fair detection, interception and escape rule.
 - `tutorial-runtime` · Progress must survive interruption without accepting stale or assisted results as transfer.
+- `physical-object-lifecycle-director` · A prop can detach, be caught, change hands, be reused or survive a streamed reload.
 
 **Simulation Architect** · Define how shared events, agents or environmental fields influence each other over time
 
@@ -69,6 +71,7 @@ Read across studios once. Treat each trigger as a question about the work. For d
 - `collective-intelligence-director` · A local witness changes flock, colony or crowd behaviour.
 - `wildlife-social-ecology-director` · A lasting bond or dependence changes an animal’s choice even with the same information.
 - `physiological-simulation` · Repeated short climbs exhaust a creature even after a long sheltered rest.
+- `structural-dynamics-director` · Similar impacts leave different support paths, warnings or delayed failures.
 
 **Progression Lab** · Set earning, spending, permanent benefits or mastery tradeoffs
 
@@ -87,6 +90,7 @@ Read across studios once. Treat each trigger as a question about the work. For d
 **Embodiment Director** · Judge how controls, contact, body, sound and view combine into a physical experience
 
 - `embodied-camera` · Wingbeats feel disconnected from lift even though steering responds immediately.
+- `embodied-interaction-director` · Footfalls, landings or braking lack weight because contact, effort and the wider disturbance disagree.
 
 **Material Memory Director** · Decide what a material retains after contact, how it recovers and who can read it
 
@@ -149,6 +153,9 @@ Read across studios once. Treat each trigger as a question about the work. For d
 - `observer-dynamics` · An authored tracking shot or spectator pan loses its subject during a bank.
 - `procedural-film-director` · A sequence of clear actions leaves the cause of a change unclear, especially on skip or reordering.
 - `motion-design-director` · A change of shot jumps in scale or leaves optical fringes after the lens settles.
+- `cinematic-event-director` · An automatic replay loses the initiating action, follows incidental debris or misses a decisive moment.
+- `witness-perspective-director` · A street observer or photograph must show a real subject and its consequence from a plausible position.
+- `editorial-intelligence-director` · A set of high-scoring images repeats a viewpoint, drops context or overrides an explicit pick.
 
 ## Sound Studio (`game-audio`)
 
@@ -189,6 +196,7 @@ Read across studios once. Treat each trigger as a question about the work. For d
 - `adaptive-quality` · Decide when measured pressure warrants a cheaper presentation and when to restore it.
 - `adaptive-performance-controller` · Lower resolution makes the ridge blurrier while late frames persist.
 - `adaptive-rendering-governor` · A timing trace needs a concrete hold, rollback or promotion rule after attribution.
+- `simulation-fidelity-director` · Quality changes or competing effects threaten event order, decision cues or recovery on slower devices.
 
 **Visual Critic** · Independently inspect delivered frames, transitions and legibility, then retest defects
 

@@ -25,6 +25,10 @@ Inspect the actual game, request or reference. Keep explicit scope, exclusions, 
 | Utilization Intelligence | Distinguish surveyed, selected, opened, applied and verified. Include a short utilization report when requested or in exhaustive mode. Record actual reads, effects on decisions, trials and gaps. Mark unknown host costs unknown. |
 | Independent Verification | Separate the producer, reviewer and decision owner. Bind each claim to a build, level and [independent evidence](strict-evidence.md). A passing synthetic trial or a second opinion from the author cannot establish human preference or phone performance. |
 
+## When events cross studios
+
+Use the [Kaiju Chaos study](kaiju-chaos.md) when a physical change, a witness or an automatic highlight matters. Ask which fact changed first. Identical input can establish a divergence in the simulation. Allowing the next choice to depend on a delivered warning tests a different claim. If the study fits the brief, the advisor can suggest specific [Consequence Lab](../../visual-critic/references/playbooks/replay-verification-director/references/consequence-lab.md) cases under `labs.consequences`. A suggestion carries no result. Retain the cheaper treatment if it preserves the choice, and test the objection that would reverse it.
+
 ## Delivery
 
 For broad requests, lead with one vivid experience and the three to five changes that would matter most, or fewer when appropriate. Include the strongest competing direction, what survives on a slower device, the biggest risk and how to decide. Put minor polish last. For a repair, lead with the defect, smallest adequate change and one regression check. For a study, distinguish observation from inference and propose a transferable experiment. Use the [outcome planner](planning.md) to separate duties. Preserve the exact compiler and the read-only critic.

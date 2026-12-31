@@ -11,6 +11,8 @@ Start with [Player Experience Studio](references/player-experience.md) for a jou
 
 A disappearing landing cue can mean [gaze](references/attention-and-gaze-director.md) lost the opening or a [readout](references/spatial-information-director.md) missed its anchor. Hide the overlay and repeat the same turn to tell them apart.
 
+A warning can be accurate and still arrive too late. Compare the first readable frame with the last usable turn at lower detail. Preserve a chosen camera or pinned photo when an automatic highlight changes.
+
 ## Choose a playbook
 
 | Specialist identity | When to use | Read (package-local) | When to skip |

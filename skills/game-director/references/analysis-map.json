@@ -1184,5 +1184,194 @@
     "if_challenged": "Accurate hits with rejection point to gesture handling.",
     "blind_spot": "Include the opposite hand.",
     "probe": "player-lab"
+  },
+  "structural-dynamics-director": {
+    "cues": [
+      "support redistribution",
+      "progressive collapse",
+      "structural failure",
+      "structural damage",
+      "load bearing",
+      "load paths",
+      "delayed collapse",
+      "redistribute load"
+    ],
+    "rival": "material-history-director",
+    "comparison": "Remove equal numbers of supports in two patterns and compare the first warning and loss of support.",
+    "if_supported": "Different reachable loads justify modelling the connections.",
+    "if_challenged": "If the support trace agrees but the assembly looks unsupported, inspect the asset.",
+    "blind_spot": "One changed joint may leave a disconnected group resting in place.",
+    "probe": "consequence-lab"
+  },
+  "cascading-systems-director": {
+    "cues": [
+      "cascading outages",
+      "power outages",
+      "chain reaction",
+      "network propagation",
+      "cascading failures",
+      "power grid",
+      "cascade recovery",
+      "damage sequencing",
+      "damage order",
+      "cover snapshot"
+    ],
+    "rival": "disturbance-fields",
+    "comparison": "Break one link in a loop. Repeat with a second fault while the first recovers.",
+    "if_supported": "A changed path should change only reachable arrivals.",
+    "if_challenged": "When reactions follow distance instead of links, test a local field.",
+    "blind_spot": "A stale restore can silently undo a newer fault.",
+    "probe": "consequence-lab",
+    "relations": [
+      [
+        [
+          "cover",
+          "breach",
+          "wall",
+          "shield",
+          "pane"
+        ],
+        [
+          "same hit",
+          "second hit",
+          "blast",
+          "damage order",
+          "simultaneous hits",
+          "second impact"
+        ]
+      ]
+    ]
+  },
+  "physical-object-lifecycle-director": {
+    "cues": [
+      "object ownership",
+      "duplicate pickup",
+      "ownership transfer",
+      "stale handle",
+      "reused slot",
+      "thrown debris",
+      "recycled object"
+    ],
+    "rival": "physical-performance-director",
+    "comparison": "Race two grabs against release, reload the area and deliver a stale claim after reusing the slot.",
+    "if_supported": "One live owner and one accepted handoff should survive every ordering.",
+    "if_challenged": "Correct ownership with a visible gap calls for a grip comparison.",
+    "blind_spot": "A legal return can occur between two observations with the same final owner.",
+    "probe": "consequence-lab"
+  },
+  "embodied-interaction-director": {
+    "cues": [
+      "footfall response",
+      "weightless footsteps",
+      "footstep weight",
+      "landing impact",
+      "contact footprint",
+      "braking dust",
+      "physical presence"
+    ],
+    "rival": "physiological-simulation",
+    "comparison": "Match a hard landing to a skim and a near miss. Compare the contact patch with the reach of the response.",
+    "if_supported": "The wider cue may identify force without changing which pad fired.",
+    "if_challenged": "If recovery itself diverges, inspect effort and rest history.",
+    "blind_spot": "Quiet motion can be deliberate. Check with shake and sound off.",
+    "probe": "consequence-lab"
+  },
+  "cinematic-event-director": {
+    "cues": [
+      "highlight detection",
+      "automatic replay",
+      "replay highlights",
+      "highlight reel",
+      "instant replay",
+      "select highlights",
+      "replay director"
+    ],
+    "rival": "observer-dynamics",
+    "comparison": "Hold the recording fixed and add a noisy secondary impact. Compare the selected cause, peak and return.",
+    "if_supported": "The original decision should remain in the chosen interval unless the secondary event changes the outcome.",
+    "if_challenged": "When the interval is right and framing slips, inspect observer tracking.",
+    "blind_spot": "A partial history can erase the only cause. Declining a clip is valid.",
+    "probe": "consequence-lab"
+  },
+  "witness-perspective-director": {
+    "cues": [
+      "street level photography",
+      "witness camera",
+      "witness view",
+      "observer viewpoint",
+      "field photography",
+      "spectator sightline",
+      "blocked photograph"
+    ],
+    "rival": "observer-dynamics",
+    "comparison": "Compare a clear and obstructed angle at the same recorded instant. Keep the observer within plausible access.",
+    "if_supported": "An occluded cause warrants another angle or abstention.",
+    "if_challenged": "If a clear fixed view only fails during tracking, inspect tracking dynamics.",
+    "blind_spot": "Two visible points on opposite sides of an obstruction may never form a readable pair.",
+    "probe": "consequence-lab"
+  },
+  "editorial-intelligence-director": {
+    "cues": [
+      "photo curation",
+      "near duplicate photos",
+      "contact sheet",
+      "editorial selection",
+      "photo selection",
+      "select photographs",
+      "curate highlights"
+    ],
+    "rival": "procedural-film-director",
+    "comparison": "Compare highest scores against a varied set with identical eligibility, a pinned frame and a poor outlier.",
+    "if_supported": "A new view earns its slot when it explains something lost in a repeat.",
+    "if_challenged": "If ordering the same images changes the explanation, inspect sequence direction.",
+    "blind_spot": "A repeated angle may be essential for a before and after comparison.",
+    "probe": "consequence-lab"
+  },
+  "simulation-fidelity-director": {
+    "cues": [
+      "simulation fidelity",
+      "simulation lod",
+      "physics divergence",
+      "effect starvation",
+      "simulation quality",
+      "quality divergence",
+      "particle starvation",
+      "visual prioritization",
+      "visual prioritisation",
+      "particle budget"
+    ],
+    "rival": "adaptive-rendering-governor",
+    "comparison": "Replay identical inputs through a quality transition and a burst. Compare events, timings and the last useful warning.",
+    "if_supported": "Protect authoritative order and critical cues when presentation work is reduced.",
+    "if_challenged": "If events and action cues match and GPU cost dominates, compare render scaling thresholds.",
+    "blind_spot": "Equal final positions can conceal a dropped intermediate contact.",
+    "probe": "consequence-lab"
+  },
+  "observer-dynamics": {
+    "cues": [
+      "spectator tracking",
+      "spectator view",
+      "sideline tracking",
+      "spectator pan"
+    ],
+    "relations": [
+      [
+        [
+          "spectator",
+          "sideline"
+        ],
+        [
+          "overshoots",
+          "loses",
+          "overshoot"
+        ]
+      ]
+    ],
+    "rival": "gameplay-camera",
+    "comparison": "Compare stationary framing and a moving pan on the same turn with a fixed event window.",
+    "if_supported": "If the subject leaves only the following view, correct the tracking response.",
+    "if_challenged": "If steering suffers even without a spectator view, investigate the playable camera first.",
+    "blind_spot": "A missing subject sample can mimic camera lag.",
+    "probe": "cinematic-lab"
   }
 }

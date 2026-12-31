@@ -1,5 +1,7 @@
 # Studio Lab
 
+When a scene changes an action or what a witness can know, extend the comparison with [Consequence Lab](consequence-lab.md). The festival crossing isolates a missed warning under pressure.
+
 Start with the moment the player should remember. For a rooftop arrival, should a tall wind tower dominate the city, or should low roofs open a view across it? Test both at the same approach speed. A larger visible angle can help a reveal but cannot decide which skyline feels right.
 
 Run the standalone comparison from this playbook directory with Python 3.10 or later. No downloads, services or game files are needed.

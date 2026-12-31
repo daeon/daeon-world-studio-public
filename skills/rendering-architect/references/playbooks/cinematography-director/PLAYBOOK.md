@@ -58,6 +58,9 @@ Hold the incoming action at its first legible pose. Try cutting earlier, later a
 - [Observer Dynamics](../../observer-dynamics.md) — An authored tracking shot or spectator pan loses its subject during a bank.
 - [Procedural Film Director](../../procedural-film-director.md) — A sequence of clear actions leaves the cause of a change unclear, especially on skip or reordering.
 - [Motion Design Director](../../motion-design-director.md) — A change of shot jumps in scale or leaves optical fringes after the lens settles.
+- [Cinematic Event Director](../../cinematic-event-director.md) — An automatic replay loses the initiating action, follows incidental debris or misses a decisive moment.
+- [Witness Perspective Director](../../witness-perspective-director.md) — A street observer or photograph must show a real subject and its consequence from a plausible position.
+- [Editorial Intelligence Director](../../editorial-intelligence-director.md) — A set of high-scoring images repeats a viewpoint, drops context or overrides an explicit pick.
 <!-- end: capabilities -->
 
 ## [Descent comparison](../../../../game-director/references/descent.md)

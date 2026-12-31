@@ -11,6 +11,8 @@ Compare a silhouette, a contact pose and a close view under moving light. A wron
 
 For [material history](references/material-history-director.md), trace a replacement stone back to its supports. If it bears weight convincingly in silhouette, test the finish before adding more geometry.
 
+A detached panel that becomes a bridge needs a recognizable edge and usable contact shape after the break. Compare its silhouette in both roles. If it is only fleeting debris, spend the geometry on the exposed opening.
+
 ## Choose a playbook
 
 | Specialist identity | When to use | Read (package-local) | When to skip |

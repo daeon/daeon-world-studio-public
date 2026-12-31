@@ -11,6 +11,8 @@ Compare a silent run, one isolated cue and the full mix. If the event never fire
 
 An early creak may predict a landing. A second impact can falsely report a second landing. Compare [the cut and the event clock](references/sound-across-cuts.md) after a skip.
 
+A hidden fracture may still be audible. Compare the first creak, release and echo against one event history. If a second sound suggests a second impact, mute the reflection before changing the source.
+
 ## Choose a playbook
 
 | Specialist identity | When to use | Read (package-local) | When to skip |

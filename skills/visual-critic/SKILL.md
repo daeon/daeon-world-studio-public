@@ -11,6 +11,8 @@ Reproduce the action and try to break the test. Distinguish matched state, deliv
 
 For a suspected seam run the [Cinematic Lab](references/playbooks/replay-verification-director/references/cinematic-lab.md). Separate an intact event trace, visible evidence of the event and a viewer’s interpretation. Judge a visual upgrade in unlabeled ordinary gameplay before reading the intended sensation. Use [Studio Lab](references/playbooks/replay-verification-director/references/studio-lab.md) for paired creative experiments and independent comparisons.
 
+When a lower tier changes a decision, [compare event order and cue delivery](references/simulation-fidelity-director.md). Use [Consequence Lab](references/playbooks/replay-verification-director/references/consequence-lab.md) to distinguish identical inputs from a rider reacting to different evidence.
+
 ## Choose a playbook
 
 | Specialist identity | When to use | Read (package-local) | When to skip |
@@ -36,6 +38,7 @@ For a suspected seam run the [Cinematic Lab](references/playbooks/replay-verific
 | [Dialectical Analysis](references/dialectical-analysis.md) | `critique` | Two plausible accounts predict different outcomes under a controlled change. |
 | [Experiment Selection](references/experiment-selection.md) | `replay` | A comparison must distinguish competing mechanisms at an appropriate evidence level. |
 | [Routing Evaluation](references/routing-evaluation.md) | `replay` | We need to judge whether a different choice of expertise improved the outcome. |
+| [Simulation Fidelity Director](references/simulation-fidelity-director.md) | `performance` | Quality changes or competing effects threaten event order, decision cues or recovery on slower devices. |
 
 ## Boundaries
 

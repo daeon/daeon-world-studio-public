@@ -2140,6 +2140,118 @@
       "required_receipt": true,
       "path": "game-director/references/analysis-synthesis.md",
       "studio": "game-director"
+    },
+    "structural-dynamics-director": {
+      "title": "Structural Dynamics Director",
+      "owner": "simulation-architect",
+      "package_path": "references/structural-dynamics-director.md",
+      "required_receipt": true,
+      "aliases": [
+        "Structural dynamics",
+        "Load path simulation"
+      ],
+      "trigger": "Similar impacts leave different support paths, warnings or delayed failures.",
+      "exclude": "A mesh seam with unchanged support belongs to the asset. Leave an uninteractive background collapse authored.",
+      "path": "game-dev-techniques/references/structural-dynamics-director.md",
+      "studio": "game-dev-techniques"
+    },
+    "cascading-systems-director": {
+      "title": "Cascading Systems Director",
+      "owner": "environmental-causality",
+      "package_path": "references/cascading-systems-director.md",
+      "required_receipt": true,
+      "aliases": [
+        "Cascading systems",
+        "Dependency cascades"
+      ],
+      "trigger": "A local change should travel along dependencies, stop at a boundary and recover in stages.",
+      "exclude": "A single wake concerns a disturbance field. A lighting-only defect with correct power states belongs to rendering.",
+      "path": "world-director/references/cascading-systems-director.md",
+      "studio": "world-director"
+    },
+    "physical-object-lifecycle-director": {
+      "title": "Physical Object Lifecycle Director",
+      "owner": "game-dev-techniques",
+      "package_path": "references/physical-object-lifecycle-director.md",
+      "required_receipt": true,
+      "aliases": [
+        "Object lifecycle",
+        "Physical ownership transfer"
+      ],
+      "trigger": "A prop can detach, be caught, change hands, be reused or survive a streamed reload.",
+      "exclude": "When ownership is correct and only fingertips slide, inspect physical performance.",
+      "path": "game-dev-techniques/references/physical-object-lifecycle-director.md",
+      "studio": "game-dev-techniques"
+    },
+    "embodied-interaction-director": {
+      "title": "Embodied Interaction Director",
+      "owner": "embodiment-director",
+      "package_path": "references/embodied-interaction-director.md",
+      "required_receipt": true,
+      "aliases": [
+        "Embodied interaction",
+        "Contact and disturbance"
+      ],
+      "trigger": "Footfalls, landings or braking lack weight because contact, effort and the wider disturbance disagree.",
+      "exclude": "A missed hit belongs to runtime. A persistent surface mark alone belongs to material memory.",
+      "path": "game-dev-techniques/references/embodied-interaction-director.md",
+      "studio": "game-dev-techniques"
+    },
+    "cinematic-event-director": {
+      "title": "Cinematic Event Director",
+      "owner": "cinematography-director",
+      "package_path": "references/cinematic-event-director.md",
+      "required_receipt": true,
+      "aliases": [
+        "Cinematic event",
+        "Highlight selection"
+      ],
+      "trigger": "An automatic replay loses the initiating action, follows incidental debris or misses a decisive moment.",
+      "exclude": "An incorrect event trace needs host investigation. A continuous chase camera belongs to perception.",
+      "path": "rendering-architect/references/cinematic-event-director.md",
+      "studio": "rendering-architect"
+    },
+    "witness-perspective-director": {
+      "title": "Witness Perspective Director",
+      "owner": "cinematography-director",
+      "package_path": "references/witness-perspective-director.md",
+      "required_receipt": true,
+      "aliases": [
+        "Witness perspective",
+        "Observer viewpoint"
+      ],
+      "trigger": "A street observer or photograph must show a real subject and its consequence from a plausible position.",
+      "exclude": "An already legible set of images needs editorial selection. Live steering comfort belongs to perception.",
+      "path": "rendering-architect/references/witness-perspective-director.md",
+      "studio": "rendering-architect"
+    },
+    "editorial-intelligence-director": {
+      "title": "Editorial Intelligence Director",
+      "owner": "cinematography-director",
+      "package_path": "references/editorial-intelligence-director.md",
+      "required_receipt": true,
+      "aliases": [
+        "Editorial intelligence",
+        "Photo curation"
+      ],
+      "trigger": "A set of high-scoring images repeats a viewpoint, drops context or overrides an explicit pick.",
+      "exclude": "Use witness perspective for framing a single exposure. A fixed scripted shot sequence belongs to film direction.",
+      "path": "rendering-architect/references/editorial-intelligence-director.md",
+      "studio": "rendering-architect"
+    },
+    "simulation-fidelity-director": {
+      "title": "Simulation Fidelity Director",
+      "owner": "performance-director",
+      "package_path": "references/simulation-fidelity-director.md",
+      "required_receipt": true,
+      "aliases": [
+        "Simulation fidelity",
+        "Simulation level of detail"
+      ],
+      "trigger": "Quality changes or competing effects threaten event order, decision cues or recovery on slower devices.",
+      "exclude": "A stable timeline with excessive pixel cost alone calls for a rendering budget comparison.",
+      "path": "visual-critic/references/simulation-fidelity-director.md",
+      "studio": "visual-critic"
     }
   },
   "ambiguous_aliases": {
@@ -3317,13 +3429,77 @@
       "path": "game-director/references/analysis-synthesis.md",
       "package_path": "references/analysis-synthesis.md",
       "required_receipt": true
+    },
+    "structural-dynamics-director": {
+      "kind": "capability",
+      "owner": "simulation-architect",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/structural-dynamics-director.md",
+      "package_path": "references/structural-dynamics-director.md",
+      "required_receipt": true
+    },
+    "cascading-systems-director": {
+      "kind": "capability",
+      "owner": "environmental-causality",
+      "studio": "world-director",
+      "path": "world-director/references/cascading-systems-director.md",
+      "package_path": "references/cascading-systems-director.md",
+      "required_receipt": true
+    },
+    "physical-object-lifecycle-director": {
+      "kind": "capability",
+      "owner": "game-dev-techniques",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/physical-object-lifecycle-director.md",
+      "package_path": "references/physical-object-lifecycle-director.md",
+      "required_receipt": true
+    },
+    "embodied-interaction-director": {
+      "kind": "capability",
+      "owner": "embodiment-director",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/embodied-interaction-director.md",
+      "package_path": "references/embodied-interaction-director.md",
+      "required_receipt": true
+    },
+    "cinematic-event-director": {
+      "kind": "capability",
+      "owner": "cinematography-director",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/cinematic-event-director.md",
+      "package_path": "references/cinematic-event-director.md",
+      "required_receipt": true
+    },
+    "witness-perspective-director": {
+      "kind": "capability",
+      "owner": "cinematography-director",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/witness-perspective-director.md",
+      "package_path": "references/witness-perspective-director.md",
+      "required_receipt": true
+    },
+    "editorial-intelligence-director": {
+      "kind": "capability",
+      "owner": "cinematography-director",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/editorial-intelligence-director.md",
+      "package_path": "references/editorial-intelligence-director.md",
+      "required_receipt": true
+    },
+    "simulation-fidelity-director": {
+      "kind": "capability",
+      "owner": "performance-director",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/simulation-fidelity-director.md",
+      "package_path": "references/simulation-fidelity-director.md",
+      "required_receipt": true
     }
   },
   "release_expectations": {
     "public_studios": 8,
     "roles": 32,
     "decision_keys": 31,
-    "capabilities": 96,
+    "capabilities": 104,
     "dedicated_eval_suites": 32
   }
 }

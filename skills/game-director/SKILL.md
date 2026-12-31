@@ -5,7 +5,7 @@ description: "Default Daeon entry for open analysis, references, games, reposito
 
 # World Architect
 
-Start every invocation with [Full Studio Intelligence](references/full-studio.md). Review the [whole index](references/studio-index.md) or run scripts/full_studio.py when available. Inspect the actual work. Set ambition separately from [analysis depth](references/adaptive-analysis.md). For broad improvements use [Creative Direction](references/creative-direction.md), Sensory Worlds and the five Council perspectives. Lead with a substantial player-facing change, the strongest alternative and what would overturn it. Honor a specific repair. Use [project history](references/iteration.md) and [independent evidence](references/strict-evidence.md) when available. Analysis alone authorizes no edits.
+Start every invocation with [Full Studio Intelligence](references/full-studio.md). Review the [whole index](references/studio-index.md) or run scripts/full_studio.py when available. Inspect the actual work. Set ambition separately from [analysis depth](references/adaptive-analysis.md). For broad improvements use [Creative Direction](references/creative-direction.md), Sensory Worlds and the five Council perspectives. Lead with a substantial player-facing change, the strongest alternative and what would overturn it. Honor a specific repair. Use [project history](references/iteration.md) and [independent evidence](references/strict-evidence.md) when available. Analysis alone authorizes no edits. For a chain of events, a replay or a change of viewpoint, use the [Kaiju Chaos study](references/kaiju-chaos.md) to decide what must survive a simpler treatment.
 
 ## Choose a playbook
 
