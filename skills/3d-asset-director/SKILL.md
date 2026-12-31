@@ -5,7 +5,7 @@ description: "Trace construction and repair history. Choose and construct 3D geo
 
 # Asset Studio
 
-For an open review, apply Adaptive Analysis Director through game-director. On an impossible grip, compare the rest mesh with the deformed pad before requesting animation help. Keep a named asset task local when that distinction is settled.
+Begin with Full Studio Intelligence. Consult game-director at references/full-studio.md and references/studio-index.md once per request, or use its local full_studio.py survey. Keep a named specialist in charge. On an impossible grip, compare the rest mesh with the deformed pad before requesting animation help. Keep a named asset task local when that distinction is settled.
 
 Compare a silhouette, a contact pose and a close view under moving light. A wrong joint needs a different intervention from a highlight trapped in paint. An ornate prop can promise a handhold. Compare its visible edge with the swept body before choosing a simpler proxy or a clearer silhouette. A climbing pole can reveal scale better than more triangles. Remove it in a matched view before funding a denser ridge. When a tower shimmers, compare its silhouette unlit at two projected sizes. A stable outline with crawling highlights implicates material filtering. Split geometry along natural occluders only if the saved work repays extra draws and seams. Compare silhouettes at playing distance across styles. Preserve the grip, pivot and contact points before carrying decorative detail into a cheaper mesh.
 
@@ -29,6 +29,6 @@ For [material history](references/material-history-director.md), trace a replace
 
 ## Boundaries
 
-- Read the chosen playbook and only the capability guides that change the decision. A studio never grants combined write access.
+- Survey every studio and capability before choosing detailed guides. Combine complementary expertise, deduplicate shared work and respect named scope. A survey grants no authority.
 - The host (runtime) alone commits state and events. Keep policy with its owner and views observational. Preserve an unaffected control.
 - Separate author and independent reviewer. Report what the producer observed and its limits. A fixture cannot prove device, live or human behavior. Resolve other resources by studio and package path in game-director’s references/role-catalog.json.

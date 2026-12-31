@@ -1,7 +1,7 @@
 interface:
   display_name: "World Architect"
-  short_description: "Adaptive analysis, specialist selection and world direction"
-  default_prompt: "Use $game-director as Adaptive Analysis Director. Inspect the source, select the smallest useful set of specialists, test the strongest rival explanation and tell me what would change your conclusion."
+  short_description: "Full Studio Intelligence and creative direction"
+  default_prompt: "Use $game-director with Full Studio Intelligence. Survey all capabilities, inspect the work, compare ambitious alternatives and protect existing controls. Give one prioritized direction with an independent test."
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

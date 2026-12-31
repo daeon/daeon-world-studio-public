@@ -20,7 +20,7 @@
         "developerName": "Daeon",
         "displayName": "Daeon World Studio",
         "logo": "./assets/studio.png",
-        "longDescription": "Daeon World Studio is a practical creative-engineering toolkit for game developers, worldbuilders and interactive designers. Start with one player-facing outcome, select the smallest useful specialist team, and improve the project through concrete comparisons rather than generic checklists.\n\nEight studios cover world architecture, environments and storytelling, gameplay and simulation, 3D assets, rendering and materials, sound, player experience, and independent verification. The new Adaptive Analysis Director selects specialists for open briefs, uses four analysis modes, and reassesses its scope as evidence changes. Thirty-two specialist playbooks and 96 focused capability guides connect decisions to implementation experiments and review.\n\nUse it to diagnose a camera or controls problem, direct a cinematic transition, plan a photorealistic landscape, design meaningful environmental audio, build a tutorial, or compare a scene against an unaffected control. Optional local Python and Node utilities inspect routing, replay, simulation and presentation behavior. The public core contains the Shader Atlas index and local mathematical kernels; the separately reviewed media and offline upstream shader snapshot are not bundled.\n\nThe plugin provides instructions and optional project tools, not a standalone game engine or a guarantee of photorealism, physical-device frame rate or user outcomes. It uses the assistant's existing execution tools and permissions, if available.",
+        "longDescription": "Daeon World Studio is a practical creative-engineering toolkit for game developers, worldbuilders and interactive designers. Survey all eight studios, then combine the craft relevant to the player-facing outcome. For substantial changes, establish a creative direction and test visible improvements rather than generic checklists.\n\nEight studios cover world architecture, environments and storytelling, gameplay and simulation, 3D assets, rendering and materials, sound, player experience, and independent verification. Thirty-two specialist playbooks and 96 focused capability guides connect decisions to implementation experiments and review.\n\nUse it to diagnose a camera or controls problem, direct a cinematic transition, plan a photorealistic landscape, design meaningful environmental audio, build a tutorial, or compare a scene against an unaffected control. Optional local Python and Node utilities inspect routing, replay, simulation and presentation behavior. The public core contains the Shader Atlas index and local mathematical kernels; the separately reviewed media and offline upstream shader snapshot are not bundled.\n\nThe plugin provides instructions and optional project tools, not a standalone game engine or a guarantee of photorealism, physical-device frame rate or user outcomes. It uses the assistant's existing execution tools and permissions, if available.",
         "shortDescription": "Build worlds with judgment"
       },
       "review": {
@@ -37,13 +37,13 @@
         "commerce_description": "The plugin is free and includes no purchase, subscription or payment feature."
       },
       "publication": {
-        "release_notes": "Public core candidate based on 6.7.0: eight coordinated studios, Player Experience Studio, 96 focused capabilities, local Simulation Lab, Adaptive Analysis Director and Cinematic Experience Studio, changed-place traversal, route memory and evidence-aware verification. Preview package excludes separately reviewed upstream shader sources and reference imagery.",
+        "release_notes": "Public core candidate based on 7.0.0: eight coordinated studios, Player Experience Studio, 96 focused capabilities, Full Studio Intelligence with twelve working systems, Creative Direction and Sensory Worlds, nine new Studio Lab areas, project-aware revision and evidence-aware verification. Preview package excludes separately reviewed upstream shader sources and reference imagery.",
         "countries": []
       }
     }
   },
   "name": "daeon-game-studio",
-  "version": "6.7.0",
+  "version": "7.0.0",
   "keywords": [
     "game development",
     "worldbuilding",

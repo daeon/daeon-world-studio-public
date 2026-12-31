@@ -2,7 +2,7 @@
 
 **Build worlds with judgment.**
 
-An eight-studio creative engineering toolkit for turning a world, game or simulation idea into a playable experience that can be tested. Don't prompt for more detail everywhere. Identify the weakest decision, choose the appropriate craft, change one thing, and prove what improved.
+An eight-studio creative engineering toolkit for turning a world, game or simulation idea into a playable experience that can be tested. Survey the complete studio before narrowing expertise. For ambitious improvements, choose a distinct creative direction, combine complementary craft and show what visibly improved. Keep literal fixes focused and verify outcomes.
 
 ## One studio, eight disciplines
 
@@ -50,11 +50,13 @@ For open analysis or a whole project, start with [World Architect](skills/game-d
 
 New in 6.6.0: [Cinematic Experience Studio](skills/game-director/references/cinematic-experience.md) coordinates film direction, gaze, motion, physical performance, optics, spatial information, material history and procedural graphics. [Cinematic Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/cinematic-lab.md) is an offline synthetic fixture, not captured gameplay or a hardware benchmark.
 
-New in 6.7.0: the [Adaptive Analysis Director](skills/game-director/references/adaptive-analysis.md) is the default for open briefs and selects the smallest useful specialist team across four analysis modes. It revisits assumptions, evidence, and routing as findings emerge; direct specialist requests still work. The [Adaptive Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/adaptive-lab.md) compares scripted alternatives offline, not live model competence.
+New in 6.7.0: the [Adaptive Analysis Director](skills/game-director/references/adaptive-analysis.md) introduced four modes for open briefs and selects the smallest useful specialist team across four analysis modes. It revisits assumptions, evidence, and routing as findings emerge; direct specialist requests still work. The [Adaptive Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/adaptive-lab.md) compares scripted alternatives offline, not live model competence.
+
+New in 7.0.0: [Full Studio Intelligence](skills/game-director/references/full-studio.md) is the default for open work, surveying all eight studios and choosing relevant combinations while preserving explicit requests and prior working behavior. Twelve working systems include [Creative Direction](skills/game-director/references/creative-direction.md), multisensory world design, project history, knowledge synthesis, capability utilization and independent review. The expanded [Studio Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/studio-lab.md) compares 18 synthetic alternatives across nine lab areas; it is not captured gameplay, physical-phone FPS or proof of model competence.
 
 ## How the work flows
 
-**Intent → diagnosis → specialist → bounded change → independent check → next iteration.** One owner changes each authoritative decision. Compare matched controls; the agent must distinguish a simulated test from an actual phone, player or deployed result.
+**Intent → full survey → creative direction → relevant craft → independent check → next iteration.** One owner changes each authoritative decision. Compare matched controls; the agent must distinguish a simulated test from an actual phone, player or deployed result.
 
 ## Local tools
 
@@ -62,6 +64,8 @@ Python 3.10+ and Node.js 22+ are needed only for optional local utility scripts 
 
 ```sh
 python3 -B skills/game-director/scripts/catalog.py --runtime-only
+python3 -B skills/game-director/scripts/full_studio.py "Upgrade a coastal flight" --utilization
+python3 -B skills/visual-critic/references/playbooks/replay-verification-director/scripts/studio_lab.py
 python3 -B skills/game-director/scripts/studio_route.py gameplay-camera cinematic-camera --explain
 python3 -B skills/game-director/scripts/plan.py embodiment perception audio
 node skills/visual-critic/references/playbooks/replay-verification-director/scripts/player-lab.mjs

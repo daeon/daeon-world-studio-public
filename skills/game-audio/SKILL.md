@@ -5,7 +5,7 @@ description: "Diagnose sound continuity across edits and skipped actions. Design
 
 # Sound Studio
 
-Open analysis uses Adaptive Analysis Director through game-director. Compare an isolated cue with the event and the complete mix. A missing event redirects the investigation to runtime. A demonstrated mix fault stays with sound.
+Begin with Full Studio Intelligence. Consult game-director at references/full-studio.md and references/studio-index.md once per request, or use its local full_studio.py survey. Keep a named specialist in charge. Compare an isolated cue with the event and the complete mix. A missing event redirects the investigation to runtime. A demonstrated mix fault stays with sound.
 
 Compare a silent run, one isolated cue and the full mix. If the event never fired, inspect the host. If only its location changed, start with spatial placement. Could someone hear that the offer opened, or that it was accepted? Mute the score and check both meanings against the event log. Compare a headwind and a tailwind at equal ground speed. If both sound identical, check the velocity reference before layering samples. When a bell falls silent behind a culled wall, compare event identity and listener position before changing attenuation. Visual exclusion alone says nothing about audibility. Preserve the warning through a rendering downgrade and check for duplicate playback after recovery. On a return crossing, preserve phrase phase if the journey continues. Thin optional layers when cues compete. Test a muted pass and an abrupt reversal before promising orientation.
 
@@ -27,6 +27,6 @@ An early creak may predict a landing. A second impact can falsely report a secon
 
 ## Boundaries
 
-- Read the chosen playbook and only the capability guides that change the decision. A studio never grants combined write access.
+- Survey every studio and capability before choosing detailed guides. Combine complementary expertise, deduplicate shared work and respect named scope. A survey grants no authority.
 - The host (runtime) alone commits state and events. Keep policy with its owner and views observational. Preserve an unaffected control.
 - Separate author and independent reviewer. Report what the producer observed and its limits. A fixture cannot prove device, live or human behavior. Resolve other resources by studio and package path in game-director’s references/role-catalog.json.

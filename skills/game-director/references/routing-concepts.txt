@@ -1,0 +1,119 @@
+# A small domain corpus. Each line teaches one concept through situations that share a decision.
+# Split on |. The first column is a canonical subject. Project names and benchmark labels are absent.
+world|landmark skyline sightlines silhouettes rooftops paths stairs plazas block layout alleys orient district foreground midground background compose town staging spacing vista overlook visual hierarchy lost route navigation wayfinding lead the eye
+environmental-discovery-traversal-director|find a shortcut by reading the terrain / spot a path back from above / approaching the fork from the other direction hides the destination / discover a secret passage exit route from a landmark
+ecological-succession-habitat-director|burned hillside grows back over the seasons / shade soil and water decide what plants grow in a habitat
+art|art style realistic look palette mood reference board art direction concept art composition authentic aesthetic taste visual target identity motifs realism proportions framing references
+cinematic-composition|still postcard reference composition focal point / lead the eye to the wrong subject on approach
+visual-identity|repeated visual motifs consistent symbols recurring ornament authentic regional appearance
+artistic-world-transformation|painted illustrated stylized appearance keeps its character in motion / painterly world in three dimensions
+story|symbol meaning reinterpret mural discovery later past prior remembered earlier significance storytelling narrative foreshadow consequence cultural story reveal twist clue discovery payoff remember significance understanding an earlier clue choice later emotional meaning regret anticipation tension release wonder plot ending
+journey-director|arrival comes before narration catches up / landmarks and story beats out of order when going backwards / day rewinds when retracing a route
+emotional-pacing-director|dramatic reveal needs space for reflection / discoveries crowd each other / pacing the quiet beat after an emotional moment
+progression|payout coin points price cost earns money currency income spend upgrade perk unlock experience XP balance inflation idle rewards benefit incentives economy grind mastery tiers skill tree passive offline earnings permanent abilities prestige guild profits
+risk-reward-economy|risk reward for dangerous shortcut / gamble a bonus or bank winnings / wager loot gamble stakes safe detour vs risky alternative worth taking
+runtime|throttle keyboard inverted mapping key pointer mouse pointer cursor lock capture recapture edge stops desktop Escape pause resume relative movement delta yaw / touch inputs press gesture spread pinch swipe drag tap finger release ignored unresponsive cancelled double twice registers controls steering remap / physics rules step simulation tick timescale multiplier speed brake acceleration collision floor clearance ground clip crash hit landing jump allowed charge deduction debit event duplicate saves reload restore exactly once commit
+tutorial-runtime|lesson progress resets on reload / hints stuck after pause / persist tutorial completion skip assisted attempt checkpoint interruption accepted action
+procedural-route-director|glide reachable gap jumps momentum safe clearance feasible paths obstacles trajectories swept route generator
+predator-prey-director|quarry escapes detection hunt chase prey pursuit capture predator intercept stamina
+simulation|physics solver constraints integrator fixed step collisions suspension forces angular velocity torque friction physics engine rigid bodies load support tick wheel spring contact restitution buoyancy / coupled systems influence each other emergent agents feedback loops shared state interactions across time
+multisensory-integration|shared contact event lifetime across effects and damage / one physical cause synchronizes several channels
+temporal-orchestration|time dilation fast forward slow motion world clock day cycle speedup accelerated travel sun aging processes advance at different rates pause clock independent timers clocks
+animal-behaviour-director|animal senses instincts reactions prey notices witness fear memory hunger choices
+collective-intelligence-director|flock herd crowd swarm coordination group follows warning alarm propagates to neighbors local rules
+wildlife-social-ecology-director|bonded animals mates parents offspring relationships social attachment
+physiological-simulation|stamina fatigue physiology exhaustion oxygen reserve recover rest repeated exertion energy expenditure
+performance|profile performance smooth smoothness heat laggy freezes frame time frametime 60fps fps pacing jitter jank hitch choppy stutter slowdown sluggish lag spikes thermal throttle overheating phone hot battery drops frames spikes budget milliseconds p95 p99 bottleneck sustained real device benchmark CPU GPU load
+adaptive-quality|reduce resolution under load and restore quality when pressure falls / adaptive detail on slow devices
+adaptive-performance-controller|dynamic resolution gains no time because CPU bound / pixels cheaper but frames still late
+adaptive-rendering-governor|threshold hysteresis prevent quality oscillation after a spike cooldown timing rollback
+form|branching trees plants terrain generator shape grows branch erosion fractal silhouette growth specimen deformation procedural geometry rock formation shape generator structure
+asset|mesh polygon model modeling geometry topology wing rig skeleton bones mount collision proxy UV joints retopology sculpt export blender pivots three dimensional asset LOD build fabric tassels stitching fringe
+perceptual-geometry|preserve silhouette in the cheaper mesh / detail concentrated near contact / far outline simplification
+material-history-director|rebuild broken object repair construction sequence parts patch replacement damage
+bake|painted texture project photographs UV unwrap islands bake seams padding texels bleed projection approved mesh Blender painted views atlas
+audio|audio sound volume mix music ambience fade effects cues chime hear hearing louder quiet masks muffled drowns missing silent playback sample pitch bird calls chirps chirping wings wind noise footsteps doppler loops cut out interruption pause stop resume mute
+spatial-audio-engineering|positional audio stereo pan headphones listener direction behind left right emitter follows source voice pool dropout playback resume after focus lost
+acoustic-propagation|echo occlusion reverb muffled through walls delay sound arrives before source distance sound travels reflections acoustic barrier
+procedural-soundscape|airspeed drives changing wind tone / pitch follows speed / generate ambient loops procedural sound synthesis
+shader|surface material plastic roughness wetness gloss patina silk fabric weave iridescent shimmer normals shader GLSL shader code fragment noise texture mapping highlights color math displacement raymarch signed distance field
+analytical-effects|analytic animation scrubbing seek frame independent procedural effect phase
+material-history-weathering-director|rust weather stains wear scratches grime dust exposed to rain / chipped paint erosion sheltered surface
+procedural-graphics-director|procedural pattern lettering swims in distance / line weight ornament contours glyph strokes
+gpu|GPU buffer dispatch compute WGSL WebGPU batching draw calls instancing instance thousands population particles copies birds billboards indirect draws shader throughput schedule uploads
+environment|atmosphere ambience lighting grazing light dawn dusk sunset daylight sunlight torches lamps shadows golden hour fog tint sky color fill lighting mood haze visual weather lanterns illuminate / place existing ambience in space position existing sounds scene feels lifeless empty alive
+companion-intelligence|companion follows guide helps without solving gives space
+perception|player perspective speed feels slow motion sickness nausea dizzy dizziness apparent scale depth distance camera framing comfort perceived impact sense of speed horizon
+gameplay-camera|chase camera panning follow player heading turning rotate faces forward behind recentre recenter reset view direction trail lag leads look ahead turn smoothing damping horizon steering manual orbit follow courier blind corner hides ledge during play
+scale-perspective-director|giant feels tiny speed scale familiar size height reference perspective distance
+attention-and-gaze-director|eye gaze aim looks at wrong target turns away attention releases fixation
+perceptual-identity-and-continuity|track identity recognize silhouette after transformation keep track of companion
+critique|independent visual review judge audit delivered gameplay screenshot capture compare against actual concept art matched frames reference spot differences gaps evidence regressions artifacts defects assess frames legibility critique retest
+rendering-diagnostics|audit rendered passes artifact isolate conflicting evidence pass comparison
+splat|photogrammetry point cloud gaussian splats splatting captured scan holes orbit floaters disocclusion opacity sorting compositing captured detail fallback
+motion|animation animate pose joints stride limbs arms wrists grip hands feet legs feet slide running gait jumping landing step cadence flapping wings wingbeat articulation biomechanics feathers wing fold body weight transfer
+physical-performance-director|planted foot slips slides skating floating feet hand slides grip shift wing clips body / contact pose lands weightless
+encounter|pace difficulty harder progressively wave enemies danger demands schedule interval rest pressure challenge races compete rival race timed competition opponent catch up ambush spawn attack recovery safe gap unfair pressure cooldown intensity fairness
+tension-director|warning danger timing suspense tension relief lull breathing room safety
+temporal-gameplay|wait for timing phase available tactics countdown choose time of action
+living-cultural-references|festival celebration ritual local tradition cultural practice changes play strategy games
+replay|prove verify replay identical inputs deterministic divergence drift same seed history state hash reproducible regression test compare timestamps regression harness recorded traces first mismatch detect desync repeatable automated QA tests invariant counterexample
+autonomous-playtesting|bot scripted actions unattended regression sweep repeat automated runs simulate many attempts reproduce failures
+traversal-validation|validate routes impossible crossing reachable jump gaps traps buffered action test paths
+ux-research-lab|design fair user study test real people players first timers blinded preference comprehension test measure learning unaided transfer controlled experiment participants novices
+player-analytics-director|analytics sampling retention session telemetry data leakage survivors dropout bias metrics excluded abandon exit completion rate denominator
+rendering-qualification|qualify faster graphics candidate across references rendered comparisons test tiers
+causality|how far should reactions spread event ripple consequences effects nearby areas remain unaffected changes in place caused by player cascading impact disturbance
+environmental-consistency|different cues contradict history across place and time weather sound surface inconsistent
+disturbance-fields|wake remains behind boat trail water ripples propagate after passing waves damp
+environmental-interaction-director|leave local trace alters choices nearby reacts to movement footprint clues
+hydrology-aquatic-environments-director|river flood upstream downstream canals flow watermills currents depth connected pools water level shoreline tide submerged grounding boat water channels
+environmental-progression|district reflects completed contracts celebrate progress repaired neighborhood visually changes after achievement
+environmental-memory|return after leaving keeps changed place persists repair moved object forgotten after unload revisit consequences
+rendering|render graphics lighting pipeline HDR tone mapping bloom depth pass compositing postprocessing occlusion shadows reflections antialiasing ghost artifacts lens optics pixelation aliasing blur ray tracing
+volumetric-rendering|volumetric clouds scattering light shafts depth fog layer cloud shadows
+particle-vfx-direction|particles sparks smoke spray plume dust trail bursts emitters effects spawn lifetime fireworks
+image-pipeline-architecture|post processing order compositing linear gamma color space tone mapping HDR double gamma bloom passes
+render-diagnostics|second camera or final composite only hides effect / isolate render pass
+geometry-intelligence|projected error geometric detail simplification ridge breaks under zoom
+visibility-intelligence|offscreen disappears frustum culling occlusion reflections or shadows vanish
+temporal-stability-director|shimmer crawling sparkle ghosting trails smear temporal history TAA jitter flicker when turning unstable in motion
+illumination-systems|indirect bounce contact shadows moving sun detached shadow bias
+perceptual-sampling|disappearing thin cables fine details twinkle sampling subpixel
+optical-simulation-director|fisheye wide angle lens zoom FOV field of view wider widen bending distortion perspective radial barrel refraction glass screen edges stretch warp optics magnification projection
+geo|geography elevation terrain sources geographic coordinates cartography terrain elevations height maps DEM data georeference scale latitude longitude GIS geospatial map accuracy satellite elevation landmarks real locations origins geojson provenance
+planetary-rendering|earth curvature far origin precision jitter geographic floating origin coordinates drift altitude ECEF local tangent frames
+geological-reconstruction|ridge saddle pass erased low resolution elevation survey geological relief mountain accuracy DEM
+streaming|stream terrain missing tiles load late loading blank empty gaps pop in swapping unload evict cache resident residency memory working set prefetch crossing boundaries fast travel outskirts holes fallback chunks stalls streaming
+world-streaming|turn around high speed stale tile loads missing tiles eviction prefetch late geometry cancels
+environmental-transition-director|portal destination switch seamless area transfer two worlds handoff abort reverse transition duplicate entry
+atmosphere|wind gust thermals updraft downdraft lift physical weather turbulence air density airflow wind field altitude lee ridge currents air masses rain mist clouds haze snow
+atmosphere-director|signal approaching wind forecast warning read gust predict lift visible cues air clues before arriving
+participating-media|fog mismatch boundary extinction haze visibility horizon contrast mist
+atmospheric-simulation|height dependent gust wind fields affect clouds and snow dynamic moving weather fronts
+cinematography|cinematic shot film montage transition cutscene framing edit cut tracking shot reveal photo mode trailer storyboard authored director spectator camera skip sequence
+cinematic-camera|cutscene scripted camera shot cuts handing back controls return to play seamless handoff photo mode cinematic camera
+observer-dynamics|spectator tracking shot pan moving subject loses focus
+procedural-film-director|generative movie procedural film shots reordered skip causal link cause still clear after skipping sequence
+motion-design-director|transition scale jump afterimage motion graphics fringes between shots
+embodiment|feel impact weight landing grounded seat rumble vibration haptics tactile kick connected connection heavy heavier feedback weightless across senses suspension felt wheels contact hands feel the force through body sound and view coherent
+embodied-camera|body presence head bob cockpit view first person camera responds to acceleration wingbeat banking lift
+memory|footprints tracks ruts tire tyre marks sand mud trails dents scars persistence fading recover ground surface retains deformation pass through wear material memory
+surface-memory|old tracks across border reappear wrong sand persist tire marks across tiles
+everyday|daily lives believable ordinary routines social neighbors vendors market shopkeepers stalls merchants pedestrians crowd NPC people workers errands activities citizens schedules return to work interact greet gatherings lived in residents
+human-activities-social-choreography-director|people take turns queue hand over tools shared tasks coordinate work pause conversation resume errands interruption
+intrinsic|fun explore freely no quests voluntary curiosity reason to return linger playful discovery optional invitation invitations experiment choose again bored boring replayability enjoy mastery wandering without rewards goals missions scores points grind free roam sandbox
+flow-director|still engaging without incentives routes repeated for pleasure self directed challenge optional goals
+interface|interface UI UX HUD screens overlays dial instruments dashboard menu settings navigation option button small text icon labels controls help tutorial teach instructions prompt discoverability accessibility typography layout contrast learn readable touch affordance glass panels
+diegetic-interface-design|world native diegetic in world objects act as buttons natural in game signs instead of overlay unobtrusive subtle cues
+contextual-onboarding|tutorial first time discover learn teach show hint explain without interrupting intrusive onboarding beginners how to introduction
+adaptive-tutorial-director|repeat hints only when needed first timers next attempt unaided help goes away novice mastery depends on demonstrations
+player-psychology-director|player hesitation quit frustration anxiety motivation interpreting behavior
+mobile-ergonomics-director|thumb reach one hand portrait landscape touch target finger covers grip rotate accidental tap phones small screen safe area
+interaction-feedback-director|accepted no response tell if action registered feedback pending vs confirmed acknowledgment success indication
+design-system-director|shared components design tokens consistent theme typography liquid glass styling design system buttons
+accessibility-director|reduced motion alternative color blind accessible subtitles captions remap readable screen reader low vision deaf one handed
+information-architecture-director|where to find options navigation back focus deep menus cancellation return loses place
+localization-director|translate localization Persian Farsi RTL right to left text shaping script bidirectional glyph numerals digits mixed direction readings
+living-cartography|map minimap marker navigation wrong side turn route map directions
+spatial-information-director|screen label floating tag world anchored readout behind wall drift occluded marker tracks target

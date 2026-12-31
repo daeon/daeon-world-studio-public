@@ -5,11 +5,11 @@ description: "Check cinematic transitions, interrupted sequences and optical bou
 
 # Verification Studio
 
-Use Adaptive Analysis Director through game-director to scope open analyses. For independent review, try the [adaptive lab](references/playbooks/replay-verification-director/references/adaptive-lab.md) when a route changes. Ask what alternative would also explain the evidence. Keep direct verification separate from the author.
+Begin with Full Studio Intelligence. Consult game-director at references/full-studio.md and references/studio-index.md once per request, or use its local full_studio.py survey. Keep a named specialist in charge. For independent review, try the [adaptive lab](references/playbooks/replay-verification-director/references/adaptive-lab.md) when a route changes. Ask what alternative would also explain the evidence. Keep direct verification separate from the author.
 
 Reproduce the action and try to break the test. Distinguish matched state, delivered cues and a person’s judgment. Use [Simulation Lab](references/playbooks/replay-verification-director/references/lab.md) for controlled comparisons. For moving landmarks, risky choices or mobile traces, try the [ten paired experiments](references/playbooks/replay-verification-director/references/sundown-lab.md). Separate a detected defect from a player judgment. Compare [player journeys](references/playbooks/replay-verification-director/references/player-lab.md) when a faster finish may hide dependence on a hint. Replay an oblique pass and a reversal. A clean still cannot establish temporal stability or contact accuracy. Use the [descent lab](references/playbooks/replay-verification-director/references/descent-lab.md) for coupled terrain and movement. A clean end state may hide a lost frame. Try the [rendering experiments](references/playbooks/replay-verification-director/references/render-lab.md) and compare the earliest rejected cue against a second reference before accepting a speedup. Use the [return lab](references/playbooks/replay-verification-director/references/return-lab.md) for interrupted transitions and traces. Separate an ID match from a person recognizing the place.
 
-For a suspected seam run the [Cinematic Lab](references/playbooks/replay-verification-director/references/cinematic-lab.md). Separate an intact event trace, visible evidence of the event and a viewer’s interpretation.
+For a suspected seam run the [Cinematic Lab](references/playbooks/replay-verification-director/references/cinematic-lab.md). Separate an intact event trace, visible evidence of the event and a viewer’s interpretation. Judge a visual upgrade in unlabeled ordinary gameplay before reading the intended sensation. Use [Studio Lab](references/playbooks/replay-verification-director/references/studio-lab.md) for paired creative experiments and independent comparisons.
 
 ## Choose a playbook
 
@@ -39,6 +39,6 @@ For a suspected seam run the [Cinematic Lab](references/playbooks/replay-verific
 
 ## Boundaries
 
-- Read the chosen playbook and only the capability guides that change the decision. A studio never grants combined write access.
+- Survey every studio and capability before choosing detailed guides. Combine complementary expertise, deduplicate shared work and respect named scope. A survey grants no authority.
 - The host (runtime) alone commits state and events. Keep policy with its owner and views observational. Preserve an unaffected control.
 - Separate author and independent reviewer. Report what the producer observed and its limits. A fixture cannot prove device, live or human behavior. Resolve other resources by studio and package path in game-director’s references/role-catalog.json.

@@ -1,0 +1,26 @@
+{
+  "project": "flight-study",
+  "build": "synthetic-b",
+  "goal": "A low flight from bright stone into the channel feels cooler at normal speed.",
+  "authors": ["scene-author", "lighting-author"],
+  "protect": ["Preserve free flight and the usable opening under the arch."],
+  "feedback": ["The last treatment looked like a filter. Make the transition feel physical."],
+  "requires": ["human"],
+  "limit": 3,
+  "alternatives": [
+    "A cooler global colour grade.",
+    "Sunlit limestone followed by deep shade and moving light from the water.",
+    "A spray curtain at the exit, with clear air inside the approach."
+  ],
+  "attempts": [
+    {
+      "build": "synthetic-b",
+      "idea": "A cooler global colour grade.",
+      "reviewer": "example-observer",
+      "level": "human",
+      "result": "same",
+      "control": "preserved",
+      "evidence": "Invented example only. The viewer described a blue tint and no temperature change."
+    }
+  ]
+}

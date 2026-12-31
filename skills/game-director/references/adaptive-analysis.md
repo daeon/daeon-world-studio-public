@@ -1,6 +1,18 @@
 # Adaptive Analysis Director
 
-Use this as World Architect’s default for open analysis. The user can simply ask “What can we learn from this?” Do the analysis in the current conversation. The local tools are optional aids. No command, questionnaire or list of specialist names is needed. A request for a named specialist, method, mode or scope takes precedence. A request for analysis alone grants no authority to edit, publish, spend or start additional agents.
+Use this as the depth and evidence layer of [Full Studio Intelligence](full-studio.md). The user can simply ask “What can we learn from this?” Do the analysis in the current conversation. The local tools are optional aids. No command, questionnaire or list of specialist names is needed. A request for a named specialist, method, mode or scope takes precedence. A request for analysis alone grants no authority to edit, publish, spend or start additional agents.
+
+## Set the ambition for a world upgrade
+
+For a broad visual upgrade, begin with a scene people would remember. Ask World Art Director to explore competing treatments from the real play camera and consider the full graphics palette before picking a technique. Use Exploratory by default for an open redesign. Retain explicit mode and scope. Treat “too subtle” as feedback on the last change. A frame-rate target is a constraint unless performance itself is the question. Start with the experience and choose the smallest team that can realize it. Preserve focused repairs. A graphics settings menu can still belong to interface design.
+
+Explain the proposed difference in ordinary language. Describe what the player sees and feels while moving, which changes carry the experience, what must survive on cheaper devices and what an independent viewer should judge. Keep idea, delivered image, device measurement and human response separate.
+
+## Check the smallest team
+
+For ambiguous ownership, use `python3 -B scripts/recommend.py "your question" --json` from game-director when available. Treat it as a second opinion. Preserve explicit scope and the current analysis mode. Handle simple edits directly. Start with the one decision that would change the outcome. Name the evidence for the lead, what is held back, and the observation that would reopen each alternative. Count prerequisites separately. Do not delegate based on similarity alone.
+
+Try `--brief references/routing-example.json` to see a corrected observation retire a specialist. Add a craft only for a separate unresolved consequence supported by evidence. If evidence conflicts, reconcile sources first. If the complete plan exceeds budget, renegotiate scope. Keep the independent reviewer separate from every author and leave review pending until independently verified. The script never launches specialists or grants write authority.
 
 ## Read the work
 

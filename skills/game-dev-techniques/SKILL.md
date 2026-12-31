@@ -5,7 +5,7 @@ description: "Diagnose grip and load transfer in articulated performances. Desig
 
 # Interaction & Simulation
 
-Use Adaptive Analysis Director through game-director for a broad diagnosis. Find the earliest accepted input or support tick that diverges. If it never diverges, redirect the question toward the first missing visible or audible cue. Leave explicit runtime work here.
+Begin with Full Studio Intelligence. Consult game-director at references/full-studio.md and references/studio-index.md once per request, or use its local full_studio.py survey. Keep a named specialist in charge. Find the earliest accepted input or support tick that diverges. If it never diverges, redirect the question toward the first missing visible or audible cue. Leave explicit runtime work here.
 
 Compare intent, accepted input and first contact on the same route. If host events agree, follow the earliest late cue. Compare [speed and world time](references/speed-and-time.md) or [physical contact](references/physical-contact.md) only when that distinction changes the repair. When a deadline changes an offer, replay the last safe action on both sides of the boundary. Separate what was accepted from what the player could see. If a glancing hit feels like a head-on crash, separate normal approach speed from total speed before changing damage. Replay the crossing with a forced quality drop. A changed landing tick points to simulation coupling. Identical ticks with a missed visual cue point to presentation. Keep collision and input windows authoritative during both trials. A local practice earns an encounter when ignoring it also makes sense. Check that a missed invitation leaves the ordinary route playable.
 
@@ -48,6 +48,6 @@ During a handoff the camera can hide a gap. Inspect [physical performance](refer
 
 ## Boundaries
 
-- Read the chosen playbook and only the capability guides that change the decision. A studio never grants combined write access.
+- Survey every studio and capability before choosing detailed guides. Combine complementary expertise, deduplicate shared work and respect named scope. A survey grants no authority.
 - The host (runtime) alone commits state and events. Keep policy with its owner and views observational. Preserve an unaffected control.
 - Separate author and independent reviewer. Report what the producer observed and its limits. A fixture cannot prove device, live or human behavior. Resolve other resources by studio and package path in game-director’s references/role-catalog.json.

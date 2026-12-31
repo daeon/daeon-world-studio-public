@@ -1,0 +1,23 @@
+{
+  "question": "Why does the camera turn late after releasing the warp gesture?",
+  "protect": ["Keep pinch-to-warp timing and the unassisted turn unchanged."],
+  "observations": [
+    {
+      "id": "A",
+      "level": "fixture",
+      "source": "Synthetic run, release tick 146",
+      "text": "The input filter discarded the first steering sample after release. The view followed accepted yaw on the same tick.",
+      "supports": ["runtime"],
+      "against": ["gameplay-camera"]
+    },
+    {
+      "id": "B",
+      "level": "fixture",
+      "source": "Synthetic matched run, release tick 146, corrected build ID",
+      "text": "Run A used a stale build. In the matching build steering was accepted immediately. Only the damped view lagged.",
+      "supersedes": ["A"],
+      "supports": ["gameplay-camera"],
+      "against": ["runtime"]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ description: "Follow gaze targets and world-anchored readouts. Player Experience
 
 # Player Experience Studio
 
-Open analysis uses Adaptive Analysis Director through game-director. A missed action can reflect visibility, intent or input acceptance. Test one difference before proposing another hint. Keep an explicit interface review here.
+Begin with Full Studio Intelligence. Consult game-director at references/full-studio.md and references/studio-index.md once per request, or use its local full_studio.py survey. Keep a named specialist in charge. A missed action can reflect visibility, intent or input acceptance. Test one difference before proposing another hint. Keep an explicit interface review here.
 
 Start with [Player Experience Studio](references/player-experience.md) for a journey across choices. Trace intent, accepted action and visible response. For a lost turn compare [input and camera](references/camera-control.md). If the action worked, check recognition before adding guidance. Compare a curious first visit with an urgent retry. Preserve the same action and escape route when the scene, hint or gesture disappears. A two-finger brake can compete with zoom. Test each gesture mid-turn and offer a reachable alternative when intent collides. If the landing marker softens at reduced resolution, compare the same frame with a native-size overlay. If its edge stays sharp but its bearing shifts, test projection and safe-area alignment before increasing contrast. Keep the touch target fixed. Ask for a prediction from the map, then remove it. If a familiar figure is misidentified, test silhouette and motion separately from destination choice.
 
@@ -41,6 +41,6 @@ A disappearing landing cue can mean [gaze](references/attention-and-gaze-directo
 
 ## Boundaries
 
-- Read the chosen playbook and only the capability guides that change the decision. A studio never grants combined write access.
+- Survey every studio and capability before choosing detailed guides. Combine complementary expertise, deduplicate shared work and respect named scope. A survey grants no authority.
 - The host (runtime) alone commits state and events. Keep policy with its owner and views observational. Preserve an unaffected control.
 - Separate author and independent reviewer. Report what the producer observed and its limits. A fixture cannot prove device, live or human behavior. Resolve other resources by studio and package path in game-director’s references/role-catalog.json.

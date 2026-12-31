@@ -5,7 +5,7 @@ description: "Emotional Direction. Coordinate anticipation, tension, release or 
 
 # World Architect
 
-Default to [Adaptive Analysis Director](references/adaptive-analysis.md) for open analysis, comparisons and lessons from a reference. Inspect the actual source first. Give a narrow request to its owner. Treat a surprising observation as a reason to revisit that choice. Keep the final answer proportional to what the evidence can support. The analysis method grants no authority to implement changes.
+Start with [Full Studio Intelligence](references/full-studio.md) and use [Adaptive Analysis Director](references/adaptive-analysis.md) to choose depth for open analysis, comparisons and lessons from a reference. Inspect the actual source first. Give a narrow request to its owner. Treat a surprising observation as a reason to revisit that choice. Keep the final answer proportional to what the evidence can support. The analysis method grants no authority to implement changes.
 
 Start with a moment someone can experience. A visitor turns into a courtyard and hears water before seeing it. Is the pleasure in finding the source, in listening from the shade, or in diverting the stream? The same fountain can call for a sightline, a sound mix, or a simulation. Let the answer change the work.
 

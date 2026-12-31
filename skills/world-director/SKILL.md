@@ -5,11 +5,11 @@ description: "Stage reveals from alternate approaches. Shape the place itself: s
 
 # World Design
 
-For open analysis, use Adaptive Analysis Director through game-director. Compare the same landmark on a different approach before blaming the camera. Retain a direct world brief when the sightline itself fails.
+Begin with Full Studio Intelligence. Consult game-director at references/full-studio.md and references/studio-index.md once per request, or use its local full_studio.py survey. Keep a named specialist in charge. Compare the same landmark on a different approach before blaming the camera. Retain a direct world brief when the sightline itself fails.
 
 Approach a landmark twice from different heights. If the destination reads clearly but cannot be reached, test the route before adding another landmark. Would a return visitor know which change they caused? Compare a different hour and a neighboring place where nothing was earned. Look at an untextured skyline from the opposite valley. A missing saddle calls for landform work even when the hero view looks right. An alley can hide a whole district while a summit exposes every coarse boundary. Compare both views before choosing a partition. Retain the far landmark when reducing street detail, then reverse the approach to expose late loads. On revisiting a place, separate what a witness remembers from what a surface still shows. Let a guide wait without blocking a different choice.
 
-A shadow can announce a bridge that is still out of sight. Approach upstream, skip the viewpoint and return after dark. Use [sightlines and timing](references/alternate-approaches.md) when the second path changes the story.
+A shadow can announce a bridge that is still out of sight. Approach upstream, skip the viewpoint and return after dark. Use [sightlines and timing](references/alternate-approaches.md) when the second path changes the story. For a broad visual upgrade, use [Make a place the player can feel](PLAYBOOK.md#make-a-place-the-player-can-feel). Give each world its own sensory identity, drawing on the full graphics palette.
 
 ## Choose a playbook
 
@@ -47,6 +47,6 @@ A shadow can announce a bridge that is still out of sight. Approach upstream, sk
 
 ## Boundaries
 
-- Read the chosen playbook and only the capability guides that change the decision. A studio never grants combined write access.
+- Survey every studio and capability before choosing detailed guides. Combine complementary expertise, deduplicate shared work and respect named scope. A survey grants no authority.
 - The host (runtime) alone commits state and events. Keep policy with its owner and views observational. Preserve an unaffected control.
 - Separate author and independent reviewer. Report what the producer observed and its limits. A fixture cannot prove device, live or human behavior. Resolve other resources by studio and package path in game-director’s references/role-catalog.json.

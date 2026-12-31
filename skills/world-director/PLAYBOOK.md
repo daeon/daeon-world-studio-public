@@ -7,6 +7,56 @@ description: "World Art Director (formerly World Director). Lead a scene, archit
 
 Direct a place by deciding what someone should notice from where they actually stand. A shaft of sun on a gallery floor can show the way to a courtyard. In a cockpit the same glare could conceal an instrument. Keep the visual decision tied to the person looking.
 
+## Make a place the player can feel
+
+For a broad graphics brief, lead with a playable moment worth remembering. Tell the player what changes as they approach, pass through and look back. Name a sensation the screen cannot directly deliver. Can someone almost taste salt, feel the dry heat coming off stone, or imagine the weight of wet cloth? A dream world can feel weightless. Use the medium and style the project calls for.
+
+Inspect the current moving view and available renderer first. If you have only a description, label the proposed scene as a concept. Protect the game's distinctive action and anything the user wants preserved. When the last attempt felt too subtle, revisit the scale of the composition, the quality of light and the journey through the scene before adjusting intensity.
+
+### Direct the whole image
+
+Explore two genuinely different ways the place could be beautiful. One might make an estuary feel immense through sunlit expanses and a distant storm. Another brings the player under the roots at the waterline, where light comes through in fragments. Choose the direction with the strongest effect in regular play. Give a reason a player would stop, look back or return. A quiet, spare image can be the bold choice.
+
+Privately survey the full graphics palette for every major redesign. Include the engine's own features and existing art assets. Mark each family as essential, supporting, unnecessary or unavailable for this scene. Give each essential feature a perceptible job and a cheaper way to preserve it. Combine as many as earn their place. Give the player a coherent scene description and the few changes that make the biggest difference.
+
+| Graphics family | Question for the designer |
+|---|---|
+| Shape, terrain and architecture | Does the place have an unmistakable outline? What opens up around a bend? Use relief, negative space, layered geometry, authored hero assets and convincing scale. |
+| Composition and camera | What draws the eye at a glance? What passes close enough to feel speed? Design parallax, depth and reveals from the actual play camera. Preserve steering and horizon comfort. |
+| Light, contact and shadow | Where does light come from, bounce and end? Use directional light, sky fill, indirect colour, occlusion, contact shadows and local sources to make forms sit together. |
+| Surface and material response | What would fingers feel? Vary roughness, relief, grazing highlights, translucency, wear and wetness with exposure, use and shelter. Protect material differences at a distance. |
+| Sky, weather and air | How much space lies between here and there? Shape cloud shadows, scattering, mist, heat distortion, shafts of light, haze or snow around that depth. Leave some air clear. |
+| Water, glass and reflective surfaces | Where does the sky give way to the colour beneath? Coordinate reflection, refraction, absorption, caustics, foam and contact with the shore. |
+| Vegetation, wildlife and human activity | Which living forms belong here? Give them scale, purpose, imperfect timing and shelter. Use instancing, animation and procedural variation to extend a designed pattern. |
+| Motion, particles and traces | What reacts to a gust, footstep or wake? Let cloth, drifting dust, ripples, spray and persistent marks share a cause, with distinct delays and lifetimes. |
+| Colour, exposure and optics | Which colour belongs to this place? Shape value, saturation, highlight roll-off, adaptation, bloom and focus. Protect shadow colour, texture, controls and the next safe action. |
+| Distance, clarity and stability | Which features must survive a fast turn? Use streaming, stable levels of detail, filtered textures, antialiasing and reconstruction. Check shimmer, ghosting and sudden changes of detail. |
+
+Tie the systems together. A single gust might pull spray across a sunbeam, turn nearby leaves silver and roughen exposed water. A recessed pool stays still. Let audio or touch deepen that contrast when in scope. The image should still work muted. Distinguish appearance from real changes to collision, grip, weather or game time.
+
+### Worked concept · Shushtar
+
+Make the player feel a drop in temperature. In free flight, cross a shelf of pale limestone under white sun. The river splits below into dark green channels. Slip beneath a low arch. The water throws moving bands of light up the stone. Its bottom courses are nearly black with moisture, dry joints remain pale above the spray. A veil of droplets catches the sun at the far opening. Turn back from the light and the arch becomes a cool, dark refuge.
+
+The decisive change is the passage from glare to shelter. Give the arch real thickness, keep the opening clear and let reflected light follow the water. Compare a second version that stays high above the whole network of waterfalls. Prefer the high view if the low pass interrupts free flight or hides the district's most memorable feature. On a lighter renderer, bake the broad light change, project a moving water pattern inside the arch and concentrate spray at the outlet. Keep the passage open and readable at speed.
+
+### Give every world a different memory
+
+These are art proposals, subject to the actual terrain, assets and camera.
+
+- **Hormuz** should taste of salt. A pale mineral crust fractures over a deep red headland. A thin line of white foam reveals the scale of the rock before a bank exposes transparent green shallows over darker sea.
+- **Damavand** should make the player draw breath. A near wall of cold blue shade falls away. A tiny line of climbers crosses a field of sunlit snow far below. Wind strips snow from one ridge into otherwise clear air.
+- **BĀM** should radiate the warmth that mud brick holds after sunset. A courier crosses amber roofs into a blue courtyard. A rug lifts off a parapet in the evening breeze. Lamps appear in occupied rooms as the route passes overhead.
+- **Sandline** should make dry sand feel loose. The buggy breaks over a razor edge into a basin of alternating light and shade. The tyres throw heavy grains low while a fine windborne trail hangs in the light after the car has gone.
+
+### Decide whether the work earned its place
+
+1. Compare an ordinary route, a signature passage and a less flattering approach in actual play. Include a fast turn, the reverse view, a muted pass and a reduced-motion setting. Use matched inputs and the real camera, including the most demanding supported speed.
+2. Show the current and proposed views in shuffled order to someone independent of the author. Do not supply the target adjectives. Ask what the air and surfaces might feel like, what they remember, which view they prefer and where they would go next. Record dissent. If the only remembered change is a filter, revisit the larger scene.
+3. Remove a costly effect and compare again. If the sensation disappears, preserve it or find another way to create it. If the cheaper version is equally convincing, reinvest the saved budget where a player can see the difference.
+4. Test the busiest passage on a warmed target phone. For a 60 FPS goal, inspect frame times against 16.7 ms, missed frames, input response and thermal slowdown. Keep silhouette, light hierarchy, contact and stable motion on every tier. Reduce reflection resolution, particle density or distant detail before sacrificing those qualities. Report unmeasured performance and untested human impressions as open.
+5. Present one vivid playable vision, the most important changes, what remains untouched and the strongest competing idea. Keep shader tuning, isolated defects and marginal polish in supporting notes unless they determine the result.
+
 ## Can the visitor find the way back?
 
 A distant tower can guide the outbound trip and vanish on return. Reverse the walk in the least flattering light. If a local ridge already guides the return, preserve it and save the cost of a second beacon.

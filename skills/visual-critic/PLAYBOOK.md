@@ -7,6 +7,10 @@ description: "Visual Critic. Independently review a playable build, film, moving
 
 Review the integrated experience without editing it. Start with what the visitor should notice, decide or feel, and the conditions under which it must work. Do not assume realism is the goal. Identify what already works and must be preserved.
 
+## Independently review visual ambition
+
+For a creative upgrade, inspect unlabelled matched gameplay clips before reading the artist’s aim. Describe the dominant sensation, remembered landmark, material and motion. Which view would you revisit and why? Allow a tie or a preference for the original. Recheck at speed, on a less favourable route and at the lowest supported setting. Report if the change is visible only in a showcase shot. Separate your judgment from independent player reports and actual device measurements.
+
 ## What evidence would overturn the beautiful frame?
 
 Pair an unmarked approach with a return through the same fork under cheap lighting. Record which way you expect to go before seeing the route. A correct guess by the scene author says little about a new player.

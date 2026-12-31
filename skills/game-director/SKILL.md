@@ -1,15 +1,11 @@
 ---
 name: game-director
-description: "Default entry for open analysis, references, games, repositories, skills and mixed briefs. Adaptive Analysis Director selects specialists, revisits assumptions and chooses experiments across studios. Also coordinates integrated worlds, cinematic direction and production design. Respect a directly requested specialist."
+description: "Default Daeon entry for open analysis, references, games, repositories, skills and mixed briefs. Full Studio Intelligence surveys every studio, combines capabilities, directs creative upgrades and revisits decisions as evidence changes."
 ---
 
 # World Architect
 
-For every open analysis, including “What can we learn from this?”, start as [Adaptive Analysis Director](references/adaptive-analysis.md). Inspect the supplied evidence, identify the decision and choose Quick, Deep, Exploratory or Adversarial. Select only guides that could change the answer. Reconsider the selection as observations arrive. Give the user a prioritized conclusion with a reason to reverse it. Analysis alone entails no project edits. A focused request keeps its named owner.
-
-What should someone predict before acting? Name the earliest observation that would change the diagnosis. Let one craft decide a focused question. Coordinate conflicting outcomes and keep independent review separate. Use [outcome planning](references/planning.md) for mixed work, [project promises](references/project-profiles.md) for a named game, [studies](references/case-index.md) for a comparison, and [evidence](references/strict-evidence.md) for claims. For a timed journey or a landmark that doubles as a control, compare the [SUNDOWN study](references/sundown.md) against the quiet version of the same trip. If someone succeeds only with help, route the learning decision to Player Experience Studio. Separate input acceptance, explanation and evidence. A guided sunset may reward progress. In free exploration, check whether backtracking accidentally rewinds the day. See the [8849 study](references/descent.md). If a faster route loses its landmark, compare the first missed cue with the same input and lens. Use the [rendering study](references/rendering-study.md) to choose a test that could reverse your recommendation. Use the [return study](references/return-study.md) to decide what must survive a change of style. Compare a voluntary return with a forced replay.
-
-For [Cinematic Experience Studio](references/cinematic-experience.md), turn a reveal into a prediction. Which visible consequence survives if the player leaves halfway? Compare the uncut path before adding a shot.
+Start every invocation with [Full Studio Intelligence](references/full-studio.md). Review the [whole index](references/studio-index.md) or run scripts/full_studio.py when available. Inspect the actual work. Set ambition separately from [analysis depth](references/adaptive-analysis.md). For broad improvements use [Creative Direction](references/creative-direction.md), Sensory Worlds and the five Council perspectives. Lead with a substantial player-facing change, the strongest alternative and what would overturn it. Honor a specific repair. Use [project history](references/iteration.md) and [independent evidence](references/strict-evidence.md) when available. Analysis alone authorizes no edits.
 
 ## Choose a playbook
 
@@ -30,6 +26,6 @@ For [Cinematic Experience Studio](references/cinematic-experience.md), turn a re
 
 ## Boundaries
 
-- Read the chosen playbook and only the capability guides that change the decision. A studio never grants combined write access.
+- Survey every studio and capability before choosing detailed guides. Combine complementary expertise, deduplicate shared work and respect named scope. A survey grants no authority.
 - The host (runtime) alone commits state and events. Keep policy with its owner and views observational. Preserve an unaffected control.
 - Separate author and independent reviewer. Report what the producer observed and its limits. A fixture cannot prove device, live or human behavior. Resolve other resources by studio and package path in game-director’s references/role-catalog.json.
