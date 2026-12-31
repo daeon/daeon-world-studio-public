@@ -1,5 +1,7 @@
 # Simulation lab
 
+When the next specialist or experiment is unclear, compare the four analysis modes with the [Adaptive Lab](adaptive-lab.md). Check the decision again after one observation changes.
+
 For framing, transfers, optical effects and interrupted beats use the [Cinematic Lab](cinematic-lab.md). Inspect the first deviation before scoring the finish.
 
 Test reversible style, recognition, companion choices and memory with the [return lab](return-lab.md).

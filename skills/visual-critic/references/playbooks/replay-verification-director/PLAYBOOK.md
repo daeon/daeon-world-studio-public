@@ -71,6 +71,8 @@ Run the [Cinematic Lab](references/cinematic-lab.md) and compare a direct seek w
 - [UX Research Lab](references/ux-research-lab.md) — The team needs a fair test of understanding or preference.
 - [Player Analytics Director](references/player-analytics-director.md) — Eligibility, skips or missing outcomes could change the interpretation.
 - [Rendering Qualification](../../rendering-qualification.md) — A faster candidate passes one visual reference and fails another.
+- [Experiment Selection](../../experiment-selection.md) — A comparison must distinguish competing mechanisms at an appropriate evidence level.
+- [Routing Evaluation](../../routing-evaluation.md) — We need to judge whether a different choice of expertise improved the outcome.
 <!-- end: capabilities -->
 
 ## [Descent comparison](../../../../game-director/references/descent.md)

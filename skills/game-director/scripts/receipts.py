@@ -9,7 +9,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
-from route import BY_ID, CAPABILITY_DEFS, ROOT, require, resolve
+from route import BY_ID, CAPABILITY_DEFS, DIRECTOR, ROOT, require, resolve
 
 LEVELS = {'artifact', 'trace', 'device', 'emulator', 'fixture', 'unit', 'live', 'human'}
 RECEIPT_KEYS = {'observations', 'guides', 'capabilities', 'run_links', 'plan_id', 'candidate_sha256'}
@@ -221,7 +221,10 @@ def collect(receipts, evidence_root, plan, active, guides, capabilities=None, *,
                 f'unlinked guide and observation runs for {decision_key}: {guide_runs[owner]} vs {obs_run}',
             )
         for cap_id, cap_run in cap_runs.items():
-            if CAPABILITY_DEFS[cap_id]['owner'] == owner:
+            cap_owner = CAPABILITY_DEFS[cap_id]['owner']
+            if cap_owner == DIRECTOR and DIRECTOR in guide_runs:
+                require(guide_runs[DIRECTOR] in allowed, 'unlinked analysis guide and observation runs')
+            if cap_owner in (owner, DIRECTOR):
                 require(
                     cap_run in allowed,
                     f'unlinked capability and observation runs for {cap_id}: {cap_run} vs {obs_run}',

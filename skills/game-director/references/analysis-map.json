@@ -1,0 +1,1188 @@
+{
+  "world": {
+    "cues": [
+      "landmark",
+      "skyline",
+      "biome",
+      "district layout",
+      "lost in town",
+      "terrain layout",
+      "landmarks",
+      "level layout",
+      "route layout",
+      "navigation landmarks"
+    ],
+    "rival": "gameplay-camera",
+    "comparison": "Enter on the same path and vary only the landmark silhouette.",
+    "if_supported": "Better route recognition supports a stronger landmark.",
+    "if_challenged": "If the landmark is never in frame, inspect the approach view.",
+    "blind_spot": "A reverse approach may hide the landmark.",
+    "probe": "return-lab"
+  },
+  "art": {
+    "cues": [
+      "art direction",
+      "concept art",
+      "visual style",
+      "visual identity",
+      "color palette",
+      "colour palette",
+      "art style",
+      "gameplay versus concept",
+      "style guide",
+      "colour grading"
+    ],
+    "rival": "rendering",
+    "comparison": "Compare a pose-matched neutral capture with the intended value grouping.",
+    "if_supported": "A mismatch before grading warrants changing the composition.",
+    "if_challenged": "If only the final image disagrees, inspect the output transform.",
+    "blind_spot": "Check the smallest display at play distance.",
+    "probe": "render-lab"
+  },
+  "story": {
+    "cues": [
+      "story beat",
+      "narrative",
+      "emotional arc",
+      "plot twist",
+      "ending feels"
+    ],
+    "rival": "intrinsic",
+    "comparison": "Hold the reward constant and move the consequence before the story beat.",
+    "if_supported": "A changed interpretation implicates event order.",
+    "if_challenged": "Unchanged interpretation suggests testing the underlying choice.",
+    "blind_spot": "Include someone who skips dialogue.",
+    "probe": null
+  },
+  "progression": {
+    "cues": [
+      "grind",
+      "skill tree",
+      "levelling",
+      "reward",
+      "economy",
+      "upgrade cost",
+      "idle income",
+      "upgrades",
+      "rewards",
+      "leveling",
+      "currency",
+      "points",
+      "loot"
+    ],
+    "rival": "intrinsic",
+    "comparison": "Keep the route fixed and remove its payout for one matched cohort.",
+    "if_supported": "If the route is abandoned, inspect relative payoffs.",
+    "if_challenged": "If play persists, inspect the challenges sustaining it.",
+    "blind_spot": "Players who never unlocked the route are absent.",
+    "probe": null
+  },
+  "runtime": {
+    "cues": [
+      "rejected input",
+      "tap ignored",
+      "input lag",
+      "missed input",
+      "input rejected",
+      "lost input",
+      "ignored steering",
+      "ignored tap",
+      "gesture rejected",
+      "button does nothing",
+      "acceptance tick",
+      "lost yaw",
+      "event missing",
+      "dropped input",
+      "missed taps",
+      "input latency",
+      "late input",
+      "controls unresponsive"
+    ],
+    "rival": "interaction-feedback-director",
+    "comparison": "Replay one recorded gesture and compare its timestamp with the first accepted action tick.",
+    "if_supported": "A missing or late accepted action puts input handling first.",
+    "if_challenged": "Timely acceptance moves the check to the first presented response.",
+    "blind_spot": "Check a cancellation followed by an immediate retry.",
+    "probe": "player-lab",
+    "relations": [
+      [
+        [
+          "turn",
+          "turning",
+          "steering",
+          "tap",
+          "taps",
+          "input",
+          "controls",
+          "gesture",
+          "click",
+          "jump"
+        ],
+        [
+          "dropped",
+          "rejected",
+          "missed",
+          "ignored",
+          "discarded",
+          "never accepted",
+          "unresponsive",
+          "fails"
+        ]
+      ]
+    ]
+  },
+  "simulation": {
+    "cues": [
+      "physics",
+      "fixed step",
+      "contact loss",
+      "lost contact",
+      "collision",
+      "tunnelling",
+      "flies through",
+      "passes through",
+      "unstable spring",
+      "walk through walls",
+      "collision detection",
+      "collisions",
+      "clips through",
+      "falls through",
+      "fall through"
+    ],
+    "rival": "motion",
+    "comparison": "Replay identical forces and compare signed support distance before interpolation.",
+    "if_supported": "An invalid contact in the trace warrants a solver check.",
+    "if_challenged": "A sound contact with a visible gap warrants a pose comparison.",
+    "blind_spot": "Test a moving support and a longer frame.",
+    "probe": "descent",
+    "relations": [
+      [
+        [
+          "walls",
+          "wall",
+          "ground",
+          "terrain",
+          "floor",
+          "geometry",
+          "bridge",
+          "cliff",
+          "rock"
+        ],
+        [
+          "inside",
+          "passes through",
+          "through",
+          "sinks",
+          "tunnels",
+          "penetrates"
+        ]
+      ]
+    ]
+  },
+  "performance": {
+    "cues": [
+      "fps",
+      "frame time",
+      "frame rate",
+      "framerate",
+      "frame pacing",
+      "runs slowly",
+      "jank",
+      "stutter",
+      "overheating",
+      "hot phone",
+      "thermal",
+      "slow on mobile",
+      "hitches",
+      "hitching",
+      "drops frames",
+      "battery drain",
+      "choppy",
+      "stutters",
+      "stuttering",
+      "hitch",
+      "frame times",
+      "performance",
+      "dropped frames",
+      "slowdown"
+    ],
+    "rival": "rendering",
+    "comparison": "Replay the same input on the target device after warm-up. Change only internal resolution and record CPU, GPU and presentation intervals.",
+    "if_supported": "Flat timings argue for checking CPU or pacing before reducing visual quality.",
+    "if_challenged": "A proportional GPU decrease directs attention to pixel cost.",
+    "blind_spot": "A cold average hides sustained tail latency and dropped inputs.",
+    "probe": "render-lab",
+    "relations": [
+      [
+        [
+          "phone",
+          "mobile",
+          "tablet",
+          "device",
+          "android",
+          "iphone",
+          "frames"
+        ],
+        [
+          "hot",
+          "heat",
+          "slows",
+          "slow",
+          "jerky",
+          "hitches",
+          "freezes",
+          "drops",
+          "laggy",
+          "chugs"
+        ]
+      ]
+    ]
+  },
+  "form": {
+    "cues": [
+      "growth pattern",
+      "branch topology",
+      "tree generator",
+      "l system",
+      "branching structure"
+    ],
+    "rival": "asset",
+    "comparison": "Compare topology across seeds at fixed material and distance.",
+    "if_supported": "A recurring malformed branch points to the growth rule.",
+    "if_challenged": "An error confined to one exported mesh points to asset preparation.",
+    "blind_spot": "Try a sparse seed.",
+    "probe": null
+  },
+  "asset": {
+    "cues": [
+      "rest mesh",
+      "topology",
+      "silhouette",
+      "3d asset",
+      "bad normals",
+      "rig weights",
+      "low poly",
+      "model seams",
+      "mesh",
+      "meshes",
+      "vertices",
+      "textures",
+      "3d model",
+      "asset detail",
+      "3d models"
+    ],
+    "rival": "physical-performance-director",
+    "comparison": "Inspect the same vertices in rest pose and under load.",
+    "if_supported": "A rest defect warrants mesh work.",
+    "if_challenged": "A load-only defect warrants a deformation test.",
+    "blind_spot": "Check the reverse silhouette.",
+    "probe": null
+  },
+  "bake": {
+    "cues": [
+      "texture baking",
+      "baked normals",
+      "bake seams",
+      "uv seam",
+      "bake map"
+    ],
+    "rival": "shader",
+    "comparison": "Compare the raw bake with its sampled result on the same mesh.",
+    "if_supported": "A seam in the map warrants checking cage and UVs.",
+    "if_challenged": "A clean map moves the test to tangent basis and sampling.",
+    "blind_spot": "Check the smallest mip.",
+    "probe": null
+  },
+  "audio": {
+    "cues": [
+      "sound",
+      "audio",
+      "mix",
+      "footsteps",
+      "music",
+      "muffled",
+      "unheard",
+      "inaudible",
+      "too quiet",
+      "soundscape",
+      "bird call",
+      "sounds",
+      "voices",
+      "volume",
+      "silent",
+      "silence",
+      "loudness"
+    ],
+    "rival": "runtime",
+    "comparison": "Compare the accepted event against an isolated cue and the full mix, keeping its timestamp fixed.",
+    "if_supported": "A cue lost only in the mix warrants a masking check.",
+    "if_challenged": "An absent event moves the question to runtime.",
+    "blind_spot": "Test a single speaker and an alternative non-audio cue.",
+    "probe": null
+  },
+  "acoustic-propagation": {
+    "cues": [
+      "echo",
+      "reverb",
+      "reflected arrival",
+      "sound through walls",
+      "occluded sound",
+      "acoustic path",
+      "echoes",
+      "reverberation"
+    ],
+    "rival": "spatial-audio-engineering",
+    "comparison": "Move one barrier with the emitter and listener fixed.",
+    "if_supported": "A reflection unchanged by a major path change warrants path inspection.",
+    "if_challenged": "If path arrivals match, check spatial presentation.",
+    "blind_spot": "Compare an open doorway and a sealed one.",
+    "probe": null,
+    "relations": [
+      [
+        [
+          "heard",
+          "hear",
+          "bell",
+          "footsteps",
+          "voice",
+          "sound",
+          "sounds"
+        ],
+        [
+          "walls",
+          "rock",
+          "stone",
+          "solid",
+          "door",
+          "barrier",
+          "tunnel",
+          "through",
+          "distance"
+        ]
+      ]
+    ]
+  },
+  "shader": {
+    "cues": [
+      "shader",
+      "glsl",
+      "fragment",
+      "signed distance",
+      "raymarch",
+      "ray marching",
+      "procedural texture"
+    ],
+    "rival": "rendering",
+    "comparison": "Freeze time and compare the material output before and after compositing.",
+    "if_supported": "A defect already in material output warrants shader inspection.",
+    "if_challenged": "A clean material moves the check downstream.",
+    "blind_spot": "Test a grazing angle.",
+    "probe": "render-lab"
+  },
+  "gpu": {
+    "cues": [
+      "webgpu",
+      "wgsl",
+      "compute shader",
+      "gpu buffer",
+      "compute dispatch"
+    ],
+    "rival": "performance",
+    "comparison": "Run a small known workload and compare device readback with a scalar reference.",
+    "if_supported": "Divergence warrants checking buffer layout and dispatch bounds.",
+    "if_challenged": "Agreement justifies checking synchronization cost.",
+    "blind_spot": "Try a size that is not a workgroup multiple.",
+    "probe": null
+  },
+  "environment": {
+    "cues": [
+      "world feels dead",
+      "empty city",
+      "empty plaza",
+      "feels lifeless",
+      "ambient life",
+      "living world",
+      "wildlife",
+      "feel alive",
+      "feels dead",
+      "bring to life",
+      "lifeless",
+      "no activity"
+    ],
+    "rival": "gameplay-camera",
+    "comparison": "Keep actor schedules fixed and extend the sightline by one beat.",
+    "if_supported": "If visible time increases without any activity, inspect the schedule.",
+    "if_challenged": "If existing activity becomes legible, change framing first.",
+    "blind_spot": "Observe an off-peak visit.",
+    "probe": "return-lab",
+    "relations": [
+      [
+        [
+          "city",
+          "town",
+          "district",
+          "towns",
+          "cities",
+          "streets",
+          "village",
+          "plaza",
+          "market"
+        ],
+        [
+          "still",
+          "dead",
+          "empty",
+          "quiet",
+          "alive",
+          "vacant",
+          "static"
+        ]
+      ]
+    ]
+  },
+  "perception": {
+    "cues": [
+      "depth cues",
+      "apparent scale",
+      "depth perception",
+      "motion sickness",
+      "feels tiny",
+      "feels small",
+      "dizziness",
+      "sense of speed"
+    ],
+    "rival": "optical-simulation-director",
+    "comparison": "Lock the trajectory and lens, then restore a familiar scale cue.",
+    "if_supported": "A restored scale judgment supports cue work.",
+    "if_challenged": "If scale still changes with projection, inspect the lens.",
+    "blind_spot": "Check a small display and reduced motion.",
+    "probe": "cinematic-lab"
+  },
+  "gameplay-camera": {
+    "cues": [
+      "camera",
+      "chase view",
+      "turns late",
+      "view lags",
+      "horizon drifts",
+      "steering view",
+      "camera shake",
+      "wider view",
+      "late turn",
+      "camera lag",
+      "follow view",
+      "camera trails",
+      "chase camera",
+      "view follows",
+      "horizon",
+      "camera movement",
+      "cameras",
+      "follow camera"
+    ],
+    "rival": "runtime",
+    "comparison": "Replay the same accepted yaw and compare the normal follow view with a rigid reference.",
+    "if_supported": "Matching yaw with a delayed follow view supports a camera change.",
+    "if_challenged": "If yaw is already delayed, investigate acceptance before damping.",
+    "blind_spot": "Compare a reversal with a sustained turn.",
+    "probe": "cinematic-lab",
+    "relations": [
+      [
+        [
+          "view",
+          "framing",
+          "horizon",
+          "camera",
+          "follow",
+          "viewport"
+        ],
+        [
+          "trails",
+          "lag",
+          "late",
+          "lags",
+          "delayed",
+          "bounces",
+          "reverses",
+          "moves",
+          "stuck",
+          "clips"
+        ]
+      ]
+    ]
+  },
+  "attention-and-gaze-director": {
+    "cues": [
+      "gaze",
+      "looks away",
+      "holds attention",
+      "eyes follow",
+      "gaze release",
+      "missed reveal",
+      "stares at"
+    ],
+    "rival": "gameplay-camera",
+    "comparison": "Preserve path and pose. Release the attention target one beat earlier.",
+    "if_supported": "A newly visible exit supports earlier release.",
+    "if_challenged": "If it stays hidden, inspect framing and occlusion.",
+    "blind_spot": "Test voluntary reversal before the reveal.",
+    "probe": "cinematic-lab"
+  },
+  "critique": {
+    "cues": [
+      "visual audit",
+      "visual critique",
+      "visual review",
+      "compare screenshots",
+      "visual regression"
+    ],
+    "rival": "art",
+    "comparison": "Blind the version labels on paired captures at the same pose and time.",
+    "if_supported": "A repeatable lost cue warrants locating the first divergent pass.",
+    "if_challenged": "If labels drive the preference, clarify the visual goal.",
+    "blind_spot": "Compare motion and a still.",
+    "probe": "render-lab"
+  },
+  "splat": {
+    "cues": [
+      "gaussian splat",
+      "splatting",
+      "point cloud",
+      "splat holes"
+    ],
+    "rival": "asset",
+    "comparison": "Compare a captured view to a small displacement while keeping exposure fixed.",
+    "if_supported": "New holes warrant capture coverage checks.",
+    "if_challenged": "A stable defect also in the source calls for asset review.",
+    "blind_spot": "Try an uncovered direction.",
+    "probe": null
+  },
+  "motion": {
+    "cues": [
+      "animation",
+      "floaty",
+      "foot sliding",
+      "sliding feet",
+      "limb",
+      "flapping",
+      "wingbeat",
+      "stiff movement",
+      "unnatural gait",
+      "weightless",
+      "weightless landing",
+      "floating",
+      "gliding feet",
+      "slips on",
+      "flaps",
+      "walking cycle",
+      "stiff wings",
+      "foot slide"
+    ],
+    "rival": "simulation",
+    "comparison": "Plot the planted point relative to the moving support over one stride.",
+    "if_supported": "Drift during a valid support interval implicates the pose.",
+    "if_challenged": "Early contact loss moves the check to simulation.",
+    "blind_spot": "Include an interrupted stride.",
+    "probe": "descent",
+    "relations": [
+      [
+        [
+          "limb",
+          "body",
+          "leg",
+          "bird",
+          "wings",
+          "pose",
+          "wing",
+          "character"
+        ],
+        [
+          "stiff",
+          "robotic",
+          "unnatural",
+          "drift",
+          "twists",
+          "disconnected",
+          "heavy"
+        ]
+      ]
+    ]
+  },
+  "physical-performance-director": {
+    "cues": [
+      "grip slips",
+      "hand slides",
+      "foot slides",
+      "sliding foot",
+      "floating feet",
+      "wing clips",
+      "clipping wing",
+      "wing penetrates",
+      "floaty landing",
+      "landing feels floaty"
+    ],
+    "rival": "simulation",
+    "comparison": "Compare the deformed contact point and simulation support in deck coordinates.",
+    "if_supported": "A drifting pad with valid support warrants a pose change.",
+    "if_challenged": "An invalid support calls for a contact replay first.",
+    "blind_spot": "Inspect the release as well as the grip.",
+    "probe": "cinematic-lab"
+  },
+  "encounter": {
+    "cues": [
+      "difficulty spike",
+      "combat",
+      "ambush",
+      "enemy attack",
+      "unfair death",
+      "boss fight",
+      "rival race"
+    ],
+    "rival": "interface",
+    "comparison": "Replay the same encounter with one earlier telegraph and unchanged attack timing.",
+    "if_supported": "Improved response after an earlier warning favors encounter timing.",
+    "if_challenged": "A missed visible warning calls for a legibility check.",
+    "blind_spot": "Check first entry without prior route knowledge.",
+    "probe": "sundown"
+  },
+  "replay": {
+    "cues": [
+      "replay",
+      "verification",
+      "coverage",
+      "regression test",
+      "reproduce",
+      "test reliability",
+      "determinism",
+      "test harness",
+      "replays",
+      "tests fail",
+      "test suite",
+      "test coverage",
+      "nondeterministic",
+      "desync",
+      "diverges"
+    ],
+    "rival": "runtime",
+    "comparison": "Repeat the trace at a fixed seed, then inject one known fault at the same tick.",
+    "if_supported": "A missed fault or unstable clean result calls for harness repair.",
+    "if_challenged": "A stable divergence in accepted state warrants runtime inspection.",
+    "blind_spot": "A truncated take must fail closed.",
+    "probe": null
+  },
+  "causality": {
+    "cues": [
+      "water flow",
+      "weather effects",
+      "wake persists",
+      "cause and effect",
+      "flood",
+      "ripples",
+      "river flow",
+      "disturbance"
+    ],
+    "rival": "simulation",
+    "comparison": "Replay the route with the initiating event disabled and all other inputs fixed.",
+    "if_supported": "Persistence without its cause implicates stale environmental state.",
+    "if_challenged": "A divergent cause warrants checking simulation order.",
+    "blind_spot": "Return after leaving the area.",
+    "probe": "return-lab"
+  },
+  "rendering": {
+    "cues": [
+      "render",
+      "rendering",
+      "shadow",
+      "light leak",
+      "lighting",
+      "pixelated",
+      "blur",
+      "blurry",
+      "flicker",
+      "aliasing",
+      "bloom",
+      "resolution",
+      "hdr",
+      "jagged",
+      "distant shimmer",
+      "shadows",
+      "flickering",
+      "washed out",
+      "shimmer",
+      "shimmering",
+      "lights",
+      "reflections",
+      "fuzzy",
+      "too dark",
+      "banding"
+    ],
+    "rival": "shader",
+    "comparison": "Keep exposure and pose fixed. Compare the raw pass, reconstruction and final image.",
+    "if_supported": "The first pass that loses the cue determines the next rendering check.",
+    "if_challenged": "If the source is already wrong, inspect the material or asset.",
+    "blind_spot": "Check moving edges and a resize.",
+    "probe": "render-lab",
+    "relations": [
+      [
+        [
+          "image",
+          "frames",
+          "shadows",
+          "light",
+          "scene",
+          "picture",
+          "edges",
+          "surfaces"
+        ],
+        [
+          "wrong",
+          "pop",
+          "pops",
+          "shift",
+          "dark",
+          "bright",
+          "sparkle",
+          "dull",
+          "flat",
+          "vanish",
+          "vanishes"
+        ]
+      ]
+    ]
+  },
+  "temporal-stability-director": {
+    "cues": [
+      "ghosting",
+      "temporal shimmer",
+      "shimmers in motion",
+      "motion trails",
+      "history buffer",
+      "taa",
+      "smearing",
+      "between frames",
+      "temporal aliasing"
+    ],
+    "rival": "motion",
+    "comparison": "Reset reconstruction history on the same moving sequence.",
+    "if_supported": "Disappearing trails justify a reprojection check.",
+    "if_challenged": "Persistent double edges suggest comparing poses.",
+    "blind_spot": "Inspect the first frame after a cut.",
+    "probe": "render-lab",
+    "relations": [
+      [
+        [
+          "sparkle",
+          "shimmer",
+          "crawl",
+          "smears",
+          "flicker",
+          "flickering",
+          "shimmering"
+        ],
+        [
+          "moving",
+          "motion",
+          "move",
+          "turn",
+          "pan",
+          "panning"
+        ]
+      ]
+    ]
+  },
+  "optical-simulation-director": {
+    "cues": [
+      "fisheye",
+      "fish eye",
+      "lens distortion",
+      "field of view",
+      "fov",
+      "pinch to warp",
+      "zoom distortion",
+      "warp lens",
+      "fisheye warp",
+      "optical distortion",
+      "lens",
+      "dynamic zoom"
+    ],
+    "rival": "gameplay-camera",
+    "comparison": "Lock the accepted path, vary projection alone and track the edge landmark and central target.",
+    "if_supported": "Deformation following the lens supports a projection adjustment.",
+    "if_challenged": "A shifting target at fixed projection calls for a pose check.",
+    "blind_spot": "Check release from maximum distortion.",
+    "probe": "cinematic-lab"
+  },
+  "geo": {
+    "cues": [
+      "geospatial",
+      "elevation model",
+      "dem data",
+      "real terrain",
+      "map coordinates",
+      "latitude",
+      "terrain accuracy",
+      "geology"
+    ],
+    "rival": "streaming",
+    "comparison": "Compare one fixed landmark against the same surveyed coordinates at two tile scales.",
+    "if_supported": "A constant offset favors a datum or scale error.",
+    "if_challenged": "A jump only at the boundary points to streaming.",
+    "blind_spot": "Cross a tile seam in reverse.",
+    "probe": "descent"
+  },
+  "streaming": {
+    "cues": [
+      "streaming",
+      "popping",
+      "pop in",
+      "tile loading",
+      "residency",
+      "reloads",
+      "terrain disappears",
+      "missing tiles"
+    ],
+    "rival": "performance",
+    "comparison": "Repeat the boundary crossing with the same tiles pinned in memory.",
+    "if_supported": "A disappearing hitch or gap implicates residency.",
+    "if_challenged": "A persistent hitch calls for a timing capture.",
+    "blind_spot": "Reverse immediately across the boundary.",
+    "probe": "descent"
+  },
+  "atmosphere": {
+    "cues": [
+      "fog",
+      "haze",
+      "clouds",
+      "visibility in mist",
+      "aerial perspective",
+      "sky scattering",
+      "mist",
+      "weather",
+      "rain",
+      "rainfall",
+      "snow",
+      "cloud"
+    ],
+    "rival": "rendering",
+    "comparison": "Freeze weather and exposure. Compare distance bands with scattering disabled.",
+    "if_supported": "Restored distance ordering supports atmospheric tuning.",
+    "if_challenged": "If the contour stays lost, inspect composition and output.",
+    "blind_spot": "Try a low sun behind the landmark.",
+    "probe": "render-lab"
+  },
+  "cinematography": {
+    "cues": [
+      "cutscene",
+      "shot transition",
+      "film",
+      "montage",
+      "authored shot",
+      "storyboard",
+      "cinematic sequence",
+      "cinematic camera",
+      "cinema",
+      "cinematic",
+      "cutscenes",
+      "cinematography",
+      "film making"
+    ],
+    "rival": "gameplay-camera",
+    "comparison": "Compare the full shot with a skip at the same playable state.",
+    "if_supported": "A missing consequence after skipping warrants a persistent clue.",
+    "if_challenged": "If both paths lose the clue, inspect the playable view.",
+    "blind_spot": "Skip as control returns.",
+    "probe": "cinematic-lab"
+  },
+  "procedural-film-director": {
+    "cues": [
+      "procedural film",
+      "generative cinema",
+      "procedural cinema",
+      "generated film",
+      "generated shots",
+      "seeded film",
+      "procedural filmmaking",
+      "procedurally generated movie",
+      "generative filmmaking"
+    ],
+    "rival": "procedural-graphics-director",
+    "comparison": "Hold the seed and timeline fixed. Remove only the directed reveal.",
+    "if_supported": "If the viewer loses the causal beat, preserve its timing across variants.",
+    "if_challenged": "If the cue never reads, inspect how the generated image encodes it.",
+    "blind_spot": "Try a different seed and an interruption.",
+    "probe": "cinematic-lab",
+    "relations": [
+      [
+        [
+          "film",
+          "movie",
+          "cinema",
+          "montage",
+          "shot",
+          "shots",
+          "cutscene"
+        ],
+        [
+          "generated",
+          "generative",
+          "seed",
+          "seeded",
+          "procedural",
+          "rules",
+          "algorithmic"
+        ]
+      ]
+    ]
+  },
+  "embodiment": {
+    "cues": [
+      "cockpit",
+      "body presence",
+      "head bob",
+      "first person",
+      "embodied",
+      "hand presence"
+    ],
+    "rival": "perception",
+    "comparison": "Replay the same motion with body-relative offsets removed.",
+    "if_supported": "A restored horizon warrants checking the body transform.",
+    "if_challenged": "Continued discomfort warrants a perceptual review with participants.",
+    "blind_spot": "Include a stationary head turn.",
+    "probe": null
+  },
+  "memory": {
+    "cues": [
+      "footprints",
+      "tracks vanish",
+      "surface wear",
+      "wear persists",
+      "tire tracks",
+      "material memory"
+    ],
+    "rival": "causality",
+    "comparison": "Mark a fixed point, unload the area and revisit under matched lighting.",
+    "if_supported": "A vanished mark warrants checking persistence.",
+    "if_challenged": "A mark that never formed moves the test to event propagation.",
+    "blind_spot": "Revisit after a weather change.",
+    "probe": "return-lab"
+  },
+  "everyday": {
+    "cues": [
+      "daily routine",
+      "market stalls",
+      "npc schedule",
+      "street life",
+      "crowd routine",
+      "villagers"
+    ],
+    "rival": "environment",
+    "comparison": "Follow one resident before and after a schedule boundary.",
+    "if_supported": "An interrupted task implicates the local schedule.",
+    "if_challenged": "A whole empty district calls for an occupancy check.",
+    "blind_spot": "Return outside the busy hour.",
+    "probe": "return-lab"
+  },
+  "intrinsic": {
+    "cues": [
+      "boring",
+      "not fun",
+      "more fun",
+      "motivation",
+      "repetitive",
+      "reason to return",
+      "comes back",
+      "keep playing",
+      "engagement",
+      "replay value",
+      "dull gameplay",
+      "bored",
+      "tedious",
+      "stops playing",
+      "more engaging",
+      "not engaging"
+    ],
+    "rival": "progression",
+    "comparison": "Hold rewards constant and offer a second route with a different decision.",
+    "if_supported": "Voluntary return to the variant supports richer choices.",
+    "if_challenged": "No preference warrants checking effort and reward.",
+    "blind_spot": "Distinguish voluntary returns from compulsory retries.",
+    "probe": "return-lab"
+  },
+  "interface": {
+    "cues": [
+      "hud",
+      "menu",
+      "button",
+      "interface",
+      "wayfinding",
+      "icons",
+      "ui",
+      "labels",
+      "readability",
+      "navigation",
+      "overlay",
+      "tooltip",
+      "small text",
+      "cropped text",
+      "unreadable",
+      "illegible"
+    ],
+    "rival": "rendering",
+    "comparison": "Compare the composed interface with its native-size source at the same viewport.",
+    "if_supported": "A cue absent before composition calls for a hierarchy or layout check.",
+    "if_challenged": "A clean source degraded only in output warrants pass inspection.",
+    "blind_spot": "Repeat at a narrow width with enlarged text.",
+    "probe": "player-lab",
+    "relations": [
+      [
+        [
+          "edge",
+          "screen",
+          "label",
+          "score",
+          "hud",
+          "menu",
+          "text",
+          "lettering"
+        ],
+        [
+          "clips",
+          "cuts off",
+          "cut off",
+          "clipped",
+          "missing",
+          "covered",
+          "too small",
+          "illegible",
+          "obscures",
+          "overlaps"
+        ]
+      ]
+    ]
+  },
+  "adaptive-tutorial-director": {
+    "cues": [
+      "tutorial",
+      "onboarding",
+      "new players",
+      "first time players",
+      "players keep missing",
+      "missed hint",
+      "learn the controls",
+      "teaching controls",
+      "hints repeat",
+      "teach the player",
+      "teach players",
+      "teach the pilot",
+      "first run",
+      "instructions",
+      "teaching",
+      "learn to play"
+    ],
+    "rival": "tutorial-runtime",
+    "comparison": "Compare a first attempt with an unprompted second opportunity using the same accepted action.",
+    "if_supported": "Success only with prompting warrants checking transfer.",
+    "if_challenged": "A valid action classified as failure calls for a runtime check.",
+    "blind_spot": "Include anyone who exits before the second opportunity.",
+    "probe": "player-lab",
+    "relations": [
+      [
+        [
+          "newcomers",
+          "first timers",
+          "beginners",
+          "novices",
+          "players"
+        ],
+        [
+          "confused",
+          "lost",
+          "stuck",
+          "confusing",
+          "understand",
+          "understood",
+          "how to",
+          "learn",
+          "discover",
+          "figure out"
+        ]
+      ]
+    ]
+  },
+  "interaction-feedback-director": {
+    "cues": [
+      "no feedback",
+      "no response cue",
+      "feels unresponsive",
+      "tap feels slow",
+      "action feels late",
+      "nothing happens after",
+      "feedback delay",
+      "cannot tell why",
+      "can t tell why",
+      "missing acknowledgement"
+    ],
+    "rival": "runtime",
+    "comparison": "Compare the first accepted action with its first visible or audible acknowledgment.",
+    "if_supported": "A timely action with a late cue favors feedback work.",
+    "if_challenged": "A missing accepted action redirects to input.",
+    "blind_spot": "Check what a canceled action communicates.",
+    "probe": "player-lab",
+    "relations": [
+      [
+        [
+          "press",
+          "tap",
+          "tapped",
+          "clicked",
+          "accepted",
+          "turn",
+          "input",
+          "action"
+        ],
+        [
+          "silent",
+          "no cue",
+          "no response",
+          "acknowledgment",
+          "confirmation",
+          "no indication",
+          "feedback"
+        ]
+      ]
+    ]
+  },
+  "accessibility-director": {
+    "cues": [
+      "reduced motion",
+      "color blind",
+      "colour blind",
+      "low vision",
+      "screen reader",
+      "captions",
+      "accessibility",
+      "one handed"
+    ],
+    "rival": "interface",
+    "comparison": "Remove the primary cue channel with timing and decision window fixed.",
+    "if_supported": "A lost action calls for an equivalent cue in another channel.",
+    "if_challenged": "If both conditions fail, examine the base information hierarchy.",
+    "blind_spot": "Validate with affected players.",
+    "probe": "player-lab"
+  },
+  "mobile-ergonomics-director": {
+    "cues": [
+      "thumb reach",
+      "touch targets",
+      "fat finger",
+      "accidental taps",
+      "landscape grip",
+      "thumb covers"
+    ],
+    "rival": "runtime",
+    "comparison": "Compare target hits with touch-down positions in both grips.",
+    "if_supported": "Misses clustered near a reach limit support a layout change.",
+    "if_challenged": "Accurate hits with rejection point to gesture handling.",
+    "blind_spot": "Include the opposite hand.",
+    "probe": "player-lab"
+  }
+}

@@ -1,5 +1,7 @@
 # Ask one question at a time
 
+When the keys are unknown, begin with [Adaptive Analysis Director](adaptive-analysis.md). A selected craft becomes a plan only after you know the decision. Analysis-only selectors remain in triage until a concrete decision is named.
+
 Start with a prediction the player can make and an observation that could change your mind. If a buggy feels weightless, check the support tick against the wheels before designing a stronger impact cue. A wrong support tick sends the work back to the host. With the trace held fixed, Embodiment can judge the cue across the seat, sound and camera. An independent observer must still check whether a driver can tell the difference.
 
 The opt-in schema 2 planner runs alongside the stable [decision router](../scripts/route.py). Run these commands from the game-director package.

@@ -1,5 +1,7 @@
 # Choosing a contribution
 
+An open question starts with [Adaptive Analysis Director](adaptive-analysis.md). Use the named selector compiler below once a decision is clear. A quoted question can go straight to scripts/adaptive.py. Quick, Deep, Exploratory and Adversarial describe investigation strategy. The existing explore, design, audit, build and test modes still describe the type of work.
+
 World Architect is the starting point when the right scope is unclear. If the cause is known, start where it can be changed. A room can contain a hundred objects and need a single lighting adjustment.
 
 ## Four ways into an experience

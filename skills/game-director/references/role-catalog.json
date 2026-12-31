@@ -387,7 +387,9 @@
         "aliases": [
           "Game Designer",
           "Emotional Direction",
-          "Cinematic Experience Studio"
+          "Cinematic Experience Studio",
+          "Adaptive Analysis Director",
+          "Adaptive Analysis"
         ],
         "when": "Direct an open brief or decide across systems. Coordinate anticipation, tension, release or wonder across disciplines.",
         "skip": "One established craft can handle the request.",
@@ -533,7 +535,8 @@
           "Replay Director",
           "Replay Verification Director",
           "Cinematic Lab",
-          "Cinematic Simulation Lab"
+          "Cinematic Simulation Lab",
+          "Adaptive Analysis Lab"
         ],
         "when": "Design playback, takeover or a repeatable regression and locate where histories diverge",
         "skip": "A static visual verdict or a saved input mapping alone suffices.",
@@ -2005,6 +2008,138 @@
       "required_receipt": true,
       "path": "rendering-architect/references/procedural-graphics-director.md",
       "studio": "rendering-architect"
+    },
+    "semantic-discovery": {
+      "title": "Semantic Discovery",
+      "owner": "game-director",
+      "aliases": [
+        "Concept discovery"
+      ],
+      "package_path": "references/semantic-discovery.md",
+      "trigger": "An unfamiliar source describes a mechanism in different vocabulary from our catalog.",
+      "exclude": "Use a known owner directly for a settled craft decision.",
+      "required_receipt": true,
+      "path": "game-director/references/semantic-discovery.md",
+      "studio": "game-director"
+    },
+    "expertise-ranking": {
+      "title": "Expertise Ranking",
+      "owner": "game-director",
+      "aliases": [
+        "Specialist ranking"
+      ],
+      "package_path": "references/expertise-ranking.md",
+      "trigger": "Several disciplines fit the symptoms but only one can decide the next useful comparison.",
+      "exclude": "When new evidence changes an active lead, consider Dynamic Routing.",
+      "required_receipt": true,
+      "path": "game-director/references/expertise-ranking.md",
+      "studio": "game-director"
+    },
+    "dynamic-routing": {
+      "title": "Dynamic Routing",
+      "owner": "game-director",
+      "aliases": [
+        "Reconsider expertise"
+      ],
+      "package_path": "references/dynamic-routing.md",
+      "trigger": "New evidence withdraws an assumption, opens a different decision or retires a specialist.",
+      "exclude": "An unchanged input and repeated speculation are insufficient reason to switch.",
+      "required_receipt": true,
+      "path": "game-director/references/dynamic-routing.md",
+      "studio": "game-director"
+    },
+    "blind-spot-detection": {
+      "title": "Blind-spot Detection",
+      "owner": "visual-critic",
+      "aliases": [
+        "Blind spots"
+      ],
+      "package_path": "references/blind-spot-detection.md",
+      "trigger": "A convincing result may exclude an approach, population, channel or failure path.",
+      "exclude": "A specific inaccessible control can go straight to Accessibility.",
+      "required_receipt": true,
+      "path": "visual-critic/references/blind-spot-detection.md",
+      "studio": "visual-critic"
+    },
+    "dialectical-analysis": {
+      "title": "Dialectical Analysis",
+      "owner": "visual-critic",
+      "aliases": [
+        "Rival hypotheses",
+        "The Dialectic"
+      ],
+      "package_path": "references/dialectical-analysis.md",
+      "trigger": "Two plausible accounts predict different outcomes under a controlled change.",
+      "exclude": "A disagreement with no decision consequence can remain unresolved.",
+      "required_receipt": true,
+      "path": "visual-critic/references/dialectical-analysis.md",
+      "studio": "visual-critic"
+    },
+    "adaptive-depth": {
+      "title": "Adaptive Depth",
+      "owner": "game-director",
+      "aliases": [
+        "Stopping criteria"
+      ],
+      "package_path": "references/adaptive-depth.md",
+      "trigger": "The next investigation may cost more than the decision it would change.",
+      "exclude": "For a hard resource ceiling use Context Management.",
+      "required_receipt": true,
+      "path": "game-director/references/adaptive-depth.md",
+      "studio": "game-director"
+    },
+    "context-management": {
+      "title": "Context Management",
+      "owner": "game-director",
+      "aliases": [
+        "Guide budgeting"
+      ],
+      "package_path": "references/context-management.md",
+      "trigger": "An analysis risks loading irrelevant material or dropping an essential dependency.",
+      "exclude": "Do not truncate required evidence to claim a review is complete.",
+      "required_receipt": true,
+      "path": "game-director/references/context-management.md",
+      "studio": "game-director"
+    },
+    "experiment-selection": {
+      "title": "Experiment Selection",
+      "owner": "replay-verification-director",
+      "aliases": [
+        "Discriminating experiments"
+      ],
+      "package_path": "references/experiment-selection.md",
+      "trigger": "A comparison must distinguish competing mechanisms at an appropriate evidence level.",
+      "exclude": "When only one established fixture is requested, run that fixture directly.",
+      "required_receipt": true,
+      "path": "visual-critic/references/experiment-selection.md",
+      "studio": "visual-critic"
+    },
+    "routing-evaluation": {
+      "title": "Routing Evaluation",
+      "owner": "replay-verification-director",
+      "aliases": [
+        "Route evaluation"
+      ],
+      "package_path": "references/routing-evaluation.md",
+      "trigger": "We need to judge whether a different choice of expertise improved the outcome.",
+      "exclude": "A routing schedule alone supplies no observed benefit.",
+      "required_receipt": true,
+      "path": "visual-critic/references/routing-evaluation.md",
+      "studio": "visual-critic"
+    },
+    "analysis-synthesis": {
+      "title": "Synthesis",
+      "owner": "game-director",
+      "aliases": [
+        "Analysis synthesis",
+        "Decision synthesis"
+      ],
+      "package_path": "references/analysis-synthesis.md",
+      "trigger": "Several findings need a prioritized decision, evidence boundaries and a condition for reversal.",
+      "exclude": "A single established fact can be stated directly.",
+      "required_receipt": true,
+      "path": "game-director/references/analysis-synthesis.md",
+      "studio": "game-director"
     }
   },
   "ambiguous_aliases": {
@@ -3102,13 +3237,93 @@
       "path": "rendering-architect/references/procedural-graphics-director.md",
       "package_path": "references/procedural-graphics-director.md",
       "required_receipt": true
+    },
+    "semantic-discovery": {
+      "kind": "capability",
+      "owner": "game-director",
+      "studio": "game-director",
+      "path": "game-director/references/semantic-discovery.md",
+      "package_path": "references/semantic-discovery.md",
+      "required_receipt": true
+    },
+    "expertise-ranking": {
+      "kind": "capability",
+      "owner": "game-director",
+      "studio": "game-director",
+      "path": "game-director/references/expertise-ranking.md",
+      "package_path": "references/expertise-ranking.md",
+      "required_receipt": true
+    },
+    "dynamic-routing": {
+      "kind": "capability",
+      "owner": "game-director",
+      "studio": "game-director",
+      "path": "game-director/references/dynamic-routing.md",
+      "package_path": "references/dynamic-routing.md",
+      "required_receipt": true
+    },
+    "blind-spot-detection": {
+      "kind": "capability",
+      "owner": "visual-critic",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/blind-spot-detection.md",
+      "package_path": "references/blind-spot-detection.md",
+      "required_receipt": true
+    },
+    "dialectical-analysis": {
+      "kind": "capability",
+      "owner": "visual-critic",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/dialectical-analysis.md",
+      "package_path": "references/dialectical-analysis.md",
+      "required_receipt": true
+    },
+    "adaptive-depth": {
+      "kind": "capability",
+      "owner": "game-director",
+      "studio": "game-director",
+      "path": "game-director/references/adaptive-depth.md",
+      "package_path": "references/adaptive-depth.md",
+      "required_receipt": true
+    },
+    "context-management": {
+      "kind": "capability",
+      "owner": "game-director",
+      "studio": "game-director",
+      "path": "game-director/references/context-management.md",
+      "package_path": "references/context-management.md",
+      "required_receipt": true
+    },
+    "experiment-selection": {
+      "kind": "capability",
+      "owner": "replay-verification-director",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/experiment-selection.md",
+      "package_path": "references/experiment-selection.md",
+      "required_receipt": true
+    },
+    "routing-evaluation": {
+      "kind": "capability",
+      "owner": "replay-verification-director",
+      "studio": "visual-critic",
+      "path": "visual-critic/references/routing-evaluation.md",
+      "package_path": "references/routing-evaluation.md",
+      "required_receipt": true
+    },
+    "analysis-synthesis": {
+      "kind": "capability",
+      "owner": "game-director",
+      "studio": "game-director",
+      "path": "game-director/references/analysis-synthesis.md",
+      "package_path": "references/analysis-synthesis.md",
+      "required_receipt": true
     }
   },
   "release_expectations": {
     "public_studios": 8,
     "roles": 32,
     "decision_keys": 31,
-    "capabilities": 86,
+    "capabilities": 96,
     "dedicated_eval_suites": 32
   }
 }

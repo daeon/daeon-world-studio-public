@@ -5,6 +5,8 @@ description: "Emotional Direction. Coordinate anticipation, tension, release or 
 
 # World Architect
 
+Default to [Adaptive Analysis Director](references/adaptive-analysis.md) for open analysis, comparisons and lessons from a reference. Inspect the actual source first. Give a narrow request to its owner. Treat a surprising observation as a reason to revisit that choice. Keep the final answer proportional to what the evidence can support. The analysis method grants no authority to implement changes.
+
 Start with a moment someone can experience. A visitor turns into a courtyard and hears water before seeing it. Is the pleasure in finding the source, in listening from the shade, or in diverting the stream? The same fountain can call for a sightline, a sound mix, or a simulation. Let the answer change the work.
 
 ## What does an early ending give up?
@@ -119,3 +121,14 @@ A guided sunset may reward progress. In free exploration, check whether backtrac
 ## When is a cut worth the interruption?
 
 Use [Cinematic Experience Studio](references/cinematic-experience.md) to compare the uncut approach and an optional insert. If skipping hides the only evidence of the change, put a consequence in the world. If the uninterrupted path tells the story better, keep the camera with the player.
+
+<!-- generated: capabilities -->
+## Focused guides
+
+- [Semantic Discovery](references/semantic-discovery.md) — An unfamiliar source describes a mechanism in different vocabulary from our catalog.
+- [Expertise Ranking](references/expertise-ranking.md) — Several disciplines fit the symptoms but only one can decide the next useful comparison.
+- [Dynamic Routing](references/dynamic-routing.md) — New evidence withdraws an assumption, opens a different decision or retires a specialist.
+- [Adaptive Depth](references/adaptive-depth.md) — The next investigation may cost more than the decision it would change.
+- [Context Management](references/context-management.md) — An analysis risks loading irrelevant material or dropping an essential dependency.
+- [Synthesis](references/analysis-synthesis.md) — Several findings need a prioritized decision, evidence boundaries and a condition for reversal.
+<!-- end: capabilities -->

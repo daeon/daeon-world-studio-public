@@ -5,6 +5,8 @@ description: "Follow gaze targets and world-anchored readouts. Player Experience
 
 # Player Experience Studio
 
+Open analysis uses Adaptive Analysis Director through game-director. A missed action can reflect visibility, intent or input acceptance. Test one difference before proposing another hint. Keep an explicit interface review here.
+
 Start with [Player Experience Studio](references/player-experience.md) for a journey across choices. Trace intent, accepted action and visible response. For a lost turn compare [input and camera](references/camera-control.md). If the action worked, check recognition before adding guidance. Compare a curious first visit with an urgent retry. Preserve the same action and escape route when the scene, hint or gesture disappears. A two-finger brake can compete with zoom. Test each gesture mid-turn and offer a reachable alternative when intent collides. If the landing marker softens at reduced resolution, compare the same frame with a native-size overlay. If its edge stays sharp but its bearing shifts, test projection and safe-area alignment before increasing contrast. Keep the touch target fixed. Ask for a prediction from the map, then remove it. If a familiar figure is misidentified, test silhouette and motion separately from destination choice.
 
 A disappearing landing cue can mean [gaze](references/attention-and-gaze-director.md) lost the opening or a [readout](references/spatial-information-director.md) missed its anchor. Hide the overlay and repeat the same turn to tell them apart.

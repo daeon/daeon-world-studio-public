@@ -142,7 +142,9 @@
     "aliases": [
       "Game Designer",
       "Emotional Direction",
-      "Cinematic Experience Studio"
+      "Cinematic Experience Studio",
+      "Adaptive Analysis Director",
+      "Adaptive Analysis"
     ],
     "when": "Direct an open brief or decide across systems. Coordinate anticipation, tension, release or wonder across disciplines.",
     "skip": "One established craft can handle the request.",
@@ -211,7 +213,8 @@
       "Replay Director",
       "Replay Verification Director",
       "Cinematic Lab",
-      "Cinematic Simulation Lab"
+      "Cinematic Simulation Lab",
+      "Adaptive Analysis Lab"
     ],
     "when": "Design playback, takeover or a repeatable regression and locate where histories diverge",
     "skip": "A static visual verdict or a saved input mapping alone suffices.",

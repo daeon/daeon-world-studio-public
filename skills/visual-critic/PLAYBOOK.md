@@ -82,4 +82,6 @@ Ask someone to identify the cause of a change with sound muted, then inspect the
 ## Focused guides
 
 - [Rendering Diagnostics](references/rendering-diagnostics.md) — Several rendering passes could explain the same visible failure.
+- [Blind-spot Detection](references/blind-spot-detection.md) — A convincing result may exclude an approach, population, channel or failure path.
+- [Dialectical Analysis](references/dialectical-analysis.md) — Two plausible accounts predict different outcomes under a controlled change.
 <!-- end: capabilities -->

@@ -46,9 +46,11 @@ For problems or questions, use [GitHub Issues](https://github.com/daeon/daeon-wo
 4. “Create a small experiment to test whether the new sound cues actually help navigation.”
 5. “Audit this build and tell me what is genuinely verified.”
 
-For a whole project, start with [World Architect](skills/game-director/SKILL.md). For a focused problem, invoke the appropriate craft studio directly. The [decision catalog](skills/game-director/references/role-catalog.json) locates 32 specialist playbooks and 86 focused capabilities. The [Player Experience guide](skills/ui-ux-director/references/player-experience.md) and [Simulation Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/lab.md) contain practical examples.
+For open analysis or a whole project, start with [World Architect](skills/game-director/SKILL.md). For a focused problem, invoke the appropriate craft studio directly. The [decision catalog](skills/game-director/references/role-catalog.json) locates 32 specialist playbooks and 96 focused capabilities. The [Player Experience guide](skills/ui-ux-director/references/player-experience.md) and [Simulation Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/lab.md) contain practical examples.
 
 New in 6.6.0: [Cinematic Experience Studio](skills/game-director/references/cinematic-experience.md) coordinates film direction, gaze, motion, physical performance, optics, spatial information, material history and procedural graphics. [Cinematic Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/cinematic-lab.md) is an offline synthetic fixture, not captured gameplay or a hardware benchmark.
+
+New in 6.7.0: the [Adaptive Analysis Director](skills/game-director/references/adaptive-analysis.md) is the default for open briefs and selects the smallest useful specialist team across four analysis modes. It revisits assumptions, evidence, and routing as findings emerge; direct specialist requests still work. The [Adaptive Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/adaptive-lab.md) compares scripted alternatives offline, not live model competence.
 
 ## How the work flows
 

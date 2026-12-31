@@ -72,6 +72,10 @@ def outcome(row, mode, dependencies):
                 and words(check['claim']) and check['claim'] not in names
                 and words(check['requires']) and check['requires'] in LEVELS, 'invalid or duplicate claim')
         names.add(check['claim'])
+    if not active and route.get('capability_ids'):
+        # Accountable for the analysis, still triage. No delivery permissions.
+        owner, rule, reason = DIRECTOR, 'analysis', 'Name a craft decision before assigning delivery.'
+    director_method = any(resolve(k) == DIRECTOR for k in route.get('capability_ids', []))
     return dict(id=row['id'], question=row['question'], status=status, depends=list(dependencies),
                 waiting_for=waiting, unresolved=list(problems.values()), outcome_owner=owner,
                 rule=rule, reason=reason, decisions=list(active), assignments=active,
@@ -79,7 +83,7 @@ def outcome(row, mode, dependencies):
                 reopen_if=row.get('reopen_if'), escalate_to=target,
                 checks=[dict(check, status='unverified') for check in checks],
                 required_resources=[r for r in route['required_resources']
-                                    if r['id'] != DIRECTOR or not active or not owner])
+                                    if r['id'] != DIRECTOR or not active or not owner or director_method])
 
 
 def plan(keys=None, *, brief=None, mode='design', project=None, before=None, after=None):
@@ -134,7 +138,8 @@ def plan(keys=None, *, brief=None, mode='design', project=None, before=None, aft
     assigned = {k: v for o in outcomes for k, v in o['assignments'].items()}
     ready = {k for o in outcomes if o['status'] == 'planned' for k in o['decisions']}
     studios = {CATALOG['roles'][role]['studio'] for role in assigned.values()}
-    coordinator = DIRECTOR if len(studios) > 1 or any(o['status'] == 'triage' for o in outcomes) else None
+    method = any(resolve(k) == DIRECTOR for o in outcomes for k in o['capabilities'])
+    coordinator = DIRECTOR if method or len(studios) > 1 or any(o['status'] == 'triage' for o in outcomes) else None
     resources = {r['id']: r for o in outcomes for r in o['required_resources']}
     if coordinator:
         resources[coordinator] = resource_locator(coordinator)
@@ -148,7 +153,7 @@ def plan(keys=None, *, brief=None, mode='design', project=None, before=None, aft
     result = dict(schema=2, mode=mode, legacy_lead=legacy_lead, coordinator=coordinator,
                   outcomes=outcomes, assignments=assigned, ready_decisions=sorted(ready),
                   required_resources=list(resources.values()), writes={},
-                  review=dict(stage='independent', status='pending', excluded_authors=sorted(set(assigned.values())),
+                  review=dict(stage='independent', status='pending', excluded_authors=sorted(set(assigned.values()) | ({DIRECTOR} if coordinator else set())),
                               checker='check.py --release'))
     require((before is None) == (after is None) and (before is None or project is not None),
             'snapshot comparison needs a project and both snapshots')

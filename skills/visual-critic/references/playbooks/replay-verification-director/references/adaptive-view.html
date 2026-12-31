@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adaptive Analysis · Daeon World Studio 6.7</title>
+<style>
+*{box-sizing:border-box}body{--ink:#14322f;--muted:#536660;--line:#c9d2c9;--lime:#d5f392;--bright:#87d9bb;margin:0;color:var(--ink);background:#f4f5ed;font:16px/1.44 system-ui,sans-serif}
+button,select{font:inherit;color:inherit;cursor:pointer;border:0;background:none}button:focus-visible,select:focus-visible{outline:3px solid #e0993d;outline-offset:3px}p,h1,h2,h3{margin:0}h1,h2{font-family:Georgia,serif;font-weight:normal;letter-spacing:-.035em}
+header{background:#10332f;color:white}header>div,main,footer{max-width:1240px;padding:0 38px;margin:auto}
+header>div{height:68px;display:flex;align-items:center;gap:14px}header b{font-size:16px;letter-spacing:.01em}header span{color:#cadbd1;margin-left:auto}
+small,header span,footer,.num,.eyebrow{font:600 11px/1.4 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.095em}
+h1{font-size:clamp(37px,4vw,59px);line-height:1.1}.intro{display:flex;align-items:center;justify-content:space-between;gap:25px;margin:32px 0}.intro p{color:var(--muted);margin-top:7px}
+.stats{display:flex;gap:24px;flex:none}.stats div{border-left:1px solid var(--line);padding:0 15px}.stats b{font-size:32px;line-height:1.25;font-weight:550;letter-spacing:-.05em;display:block}
+.layout{display:grid;grid-template-columns:190px minmax(0,1fr);gap:30px}aside{border-right:1px solid var(--line);padding-right:21px}
+.eyebrow,small{color:var(--muted)}nav{margin-top:12px}nav button{display:flex;align-items:center;gap:14px;border-radius:6px;width:100%;text-align:left;font-size:14px;padding:6px 10px}nav button[aria-pressed=true]{color:white;background:var(--ink)}.num{color:#74817b}nav button[aria-pressed=true] .num{color:var(--lime)}
+select{display:none}.modes,.toolbar,.heading,.switch{display:flex;align-items:center;gap:5px}.toolbar,.heading{justify-content:space-between}.toolbar{margin-bottom:18px}.modes button,.switch button{border-radius:20px;font-weight:550;padding:7px 14px;font-size:14px}
+.modes{border:1px solid var(--line);border-radius:23px;padding:3px}.modes button[aria-pressed=true]{background:var(--ink);color:white}
+.moves button{font-size:20px;padding:0 8px}button:hover{background:#e2e9dd}
+.stage{background:#123d39;color:white;padding:24px 28px 20px;border-radius:15px;box-shadow:0 3px 5px #14322f10}
+.stage small{color:#bfdad1}.switch{background:#092f2b;border-radius:20px;padding:3px;gap:0}
+.switch button{font-size:13px;padding:6px 12px;color:#c9dcd6}.switch button:hover{background:#285550}.switch [aria-pressed=true],.switch [aria-pressed=true]:hover{background:var(--lime);color:var(--ink)}
+h2{margin:12px 0 6px;font-size:clamp(28px,2.6vw,37px);line-height:1.16;text-wrap:balance}
+.evidence{color:#d7e8e1;min-height:3.5em;font-size:15px;max-width:78ch}.flow{display:grid;grid-template-columns:minmax(0,1fr) 92px minmax(0,1fr);align-items:center;gap:15px;border-top:1px solid #ffffff32;padding-top:16px;margin-top:6px}
+.flow>div{min-width:0}.flow b{font-weight:530;display:block;font-size:clamp(18px,1.8vw,24px);line-height:1.2;letter-spacing:-.025em;margin-top:4px;overflow-wrap:anywhere}.flow svg{width:100%;color:var(--lime)}#next{color:var(--lime)}
+.readout{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:12px;color:#c7ddd8;margin-top:16px}
+article{padding:20px 0 10px}h3{letter-spacing:-.035em;font-weight:580;font-size:21px;line-height:1.28;margin:6px 0 14px}
+.predictions{display:grid;grid-template-columns:1fr 1fr;gap:24px}.predictions div{padding:12px 0;border-top:1px solid var(--line)}.predictions p,.depth p{font-size:15px;margin-top:5px}
+.depth{background:#e5ebde;border-radius:9px;padding:14px 18px;margin-top:5px}.depth strong{font-weight:600}.depth p+p{margin-top:8px}
+footer{padding-top:15px;padding-bottom:26px;margin-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:11px;letter-spacing:.015em;text-transform:none;font-weight:400}
+@media(max-width:950px){nav,aside .eyebrow{display:none}select{display:block;border:1px solid var(--line);border-radius:8px;width:100%;padding:9px;background:white;font-weight:550}.layout{display:block}aside{padding:0;border:none;margin-bottom:15px}.stats{gap:0}}
+@media(max-width:690px){header>div,main,footer{padding-left:16px;padding-right:16px}header>div{height:54px;gap:9px}header b{font-size:14px}header span{font-size:10px;text-align:right}header b{flex-shrink:0}.stats,.moves{display:none}.intro{margin:21px 0 16px}.intro p{font-size:14px}.modes{width:100%;gap:0}.modes button{padding:8px 0;font-size:clamp(11px,3.2vw,14px);flex:auto}.stage{padding:16px}.flow{gap:8px;grid-template-columns:1fr 28px 1fr}.flow b{font-size:17px}.stage small{font-size:10px}.switch button{font-size:12px;padding:5px 9px}.evidence{font-size:14px;min-height:4.5em}.predictions{grid-template-columns:1fr;gap:2px}.readout{font-size:11px}.toolbar{margin-bottom:14px}h3{font-size:19px}.heading>small{letter-spacing:.02em}.depth{padding:12px}.heading{flex-wrap:wrap}}
+</style>
+<header><div><svg viewBox="0 0 34 34" width="30" height="30" aria-hidden="true" fill="none" stroke="#d5f392" stroke-width="2.2"><path d="M4 3h11a14 14 0 0 1 0 28H4z M4 10h11a7 7 0 0 1 0 14H4 M4 17h11"/></svg><b>Daeon World Studio</b><span>Simulation Lab · 6.7</span></div></header>
+<main>
+<div class="intro"><div><h1>Adaptive analysis</h1><p>Change one observation. See who should investigate next and why.</p></div>
+<div class="stats"><div><b>16</b><small>Cases</small></div><div><b>4</b><small>Modes</small></div><div><b id="passed"></b><small>Pairs passed</small></div></div></div>
+<div class="layout">
+<aside><div class="eyebrow">Choose a case</div><nav aria-label="Cases"></nav><select aria-label="Choose a case" id="cases"></select></aside>
+<section>
+<div class="toolbar"><div class="modes" role="group" aria-label="Mode"></div><div class="moves"><button aria-label="Previous case" id="prev">←</button><button aria-label="Next case" id="forward">→</button></div></div>
+<div class="stage">
+<div class="heading"><small id="label"></small><div class="switch" role="group" aria-label="Evidence"><button id="old">Brief only</button><button id="new">Add evidence</button></div></div>
+<div aria-live="polite">
+<h2 id="question"></h2><p class="evidence" id="signal"></p>
+<div class="flow"><div><small>First choice</small><b id="first"></b></div>
+<svg viewBox="0 0 90 30" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8" cy="15" r="5"/><path d="M14 15h70m-11-10 11 10-11 10"/></svg>
+<div><small id="direction"></small><b id="next"></b></div></div>
+<div class="readout"><span id="owner"></span><span id="cost"></span></div></div>
+</div>
+<article><small id="method"></small><h3 id="test"></h3>
+<div class="predictions"><div><small>Evidence in favour</small><p id="for"></p></div><div><small>Reason to reconsider</small><p id="against"></p></div></div>
+<div class="depth"><small id="strategy"></small><p id="check"></p><p><strong>Stop rule</strong> · <span id="stop"></span></p></div>
+</article>
+</section>
+</div>
+</main>
+<footer>16 synthetic cases × 4 strategies · 64 paired comparisons with clean repeats. Guide size is a reading estimate. These are proposed tests. No game, device or player results are implied.</footer>
+<script id="dataset" type="application/json">__DATA__</script>
+<script>
+'use strict'
+const id=x=>document.getElementById(x), set=(k,v)=>{id(k).textContent=v}
+const {comparisons:rows,titles,modes,failures,pairs}=JSON.parse(id('dataset').textContent)
+const cases=[...new Set(rows.map(r=>r.case))]
+const pad=i=>String(i+1).padStart(2,'0'), cap=x=>x[0].toUpperCase()+x.slice(1)
+const pressed=(b,state)=>b.setAttribute('aria-pressed',String(state))
+let pos=0, mode='deep', changed=true
+function render(){
+  const r=rows.find(x=>x.case===cases[pos]&&x.mode===mode)
+  const keys=changed?r.after:r.before, e=changed?r.experiment:r.initial
+  set('label',pad(pos)+' / '+r.case)
+  set('question',r.question)
+  set('signal',changed?r.observation:'Only the original question is available. Look for a comparison that could rule out the first explanation.')
+  set('first',titles[r.before[0]])
+  set('direction',changed?'New lead':'Provisional lead')
+  set('next',titles[keys[0]])
+  set('owner',keys.length>1?'Also consider '+titles[keys[1]]:'One focus selected')
+  set('cost',((changed?r.context_bytes:r.initial_bytes)/1024).toFixed(1)+' KiB of guides')
+  set('method',cap(mode)+' · proposed check')
+  set('test',e.vary);set('for',e.supports);set('against',e.challenges)
+  set('strategy',({quick:'Check the exception',deep:'Follow the cause',exploratory:'Test the transfer',adversarial:'Try to disprove it'})[mode])
+  set('check',e.follow_up||e.transfer||e.countercase||e.omitted_case)
+  set('stop',r.stop)
+  id('cases').value=String(pos)
+  document.querySelectorAll('nav button').forEach((b,i)=>pressed(b,i===pos))
+  document.querySelectorAll('.modes button').forEach((b,i)=>pressed(b,modes[i]===mode))
+  pressed(id('new'),changed);pressed(id('old'),!changed)
+}
+cases.forEach((name,i)=>{
+ const b=document.createElement('button'),n=document.createElement('span')
+ n.className='num';n.textContent=pad(i);b.append(n,name)
+ b.onclick=()=>{pos=i;render()};document.querySelector('nav').append(b)
+ id('cases').add(new Option(pad(i)+' · '+name,i))
+})
+modes.forEach(m=>{const b=document.createElement('button');b.textContent=cap(m);b.onclick=()=>{mode=m;render()};document.querySelector('.modes').append(b)})
+set('passed',(pairs-failures.length)+'/'+pairs)
+id('prev').onclick=()=>{pos=(pos+cases.length-1)%cases.length;render()}
+id('forward').onclick=()=>{pos=(pos+1)%cases.length;render()}
+id('cases').onchange=e=>{pos=Number(e.target.value);render()}
+id('new').onclick=()=>{changed=true;render()}
+id('old').onclick=()=>{changed=false;render()}
+render()
+</script>
+</html>

@@ -5,6 +5,8 @@ description: "Direct procedural film, transitions, local optics and animated gra
 
 # Visual Studio
 
+Open analysis starts with Adaptive Analysis Director through game-director. Check the earliest pass that disagrees with the clean image. A fault that follows the asset across every pass can change the owner. Keep a direct shader request focused.
+
 Find the first pass that loses a cue under an unchanged camera. If the exit is already missing during player steering, inspect framing in Experience Design. Keep authored shots here. Compare the approach with the establishing shot. If an attractive light steals the last readable turn, find which layer can yield. Freeze exposure and move the sun. If the path still pulses with a fixed sun, isolate shadow updates and history rejection. For a disappearing detail compare the fresh frame with the moving view. Use [Geometry Intelligence](references/geometry-intelligence.md) for missing shape, [Perceptual Sampling](references/perceptual-sampling.md) for lost coverage and [Temporal Stability](references/temporal-stability-director.md) for stale colour. Orbit the landmark during a half-finished transformation. Check whether a mark belongs to the surface or the lens before choosing its coordinates.
 
 When a cut feels wrong, inspect [what the shot establishes](references/procedural-film-director.md), then compare the seam without effects. A displaced edge may instead belong to a lens or an undersampled motif.

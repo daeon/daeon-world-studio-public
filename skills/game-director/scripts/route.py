@@ -200,11 +200,16 @@ def compile_route(keys, mode='design', budget=3, workflows=None, *, compat=None,
             assignments=[],
             guides={DIRECTOR: ROLES[DIRECTOR].get('guide', DIRECTOR + '/SKILL.md')},
         )
+        # Analysis methods require a read, never an extra simulation writer.
+        if cap_ids:
+            result['capability_guides'] = sorted(CAPABILITY_DEFS[c]['path'] for c in cap_ids)
         if explain:
+            if cap_ids:
+                result['capability_ids'] = cap_ids
             result.update(
                 lead_rule='director_triage',
                 lead_reason='Director-only request stays in triage until concrete decisions are chosen.',
-                required_resources=[resource_locator(DIRECTOR)],
+                required_resources=[resource_locator(k) for k in [DIRECTOR, *cap_ids]],
                 rule_trace=['director_triage'],
             )
         return result
@@ -251,6 +256,8 @@ def compile_route(keys, mode='design', budget=3, workflows=None, *, compat=None,
     guide_ids = [lead, *owners.values()]
     if 'bake' in active:
         guide_ids.insert(1, REG['asset'][0])
+    if any(CAPABILITY_DEFS[k]['owner'] == DIRECTOR for k in cap_ids):
+        guide_ids.append(DIRECTOR)
     guides = {i: ROLES[i].get('guide', i + '/SKILL.md') for i in guide_ids}
     extras = sorted({CAPABILITY_DEFS[cid]['path'] for cid in cap_ids})
     result = dict(

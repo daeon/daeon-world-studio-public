@@ -1,7 +1,7 @@
 interface:
   display_name: "World Architect"
-  short_description: "Direct whole-world scope, tradeoffs, and accountable leads"
-  default_prompt: "Use $game-director to scope one player-facing improvement, protect an existing control, and route each unresolved decision to its accountable specialist."
+  short_description: "Adaptive analysis, specialist selection and world direction"
+  default_prompt: "Use $game-director as Adaptive Analysis Director. Inspect the source, select the smallest useful set of specialists, test the strongest rival explanation and tell me what would change your conclusion."
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

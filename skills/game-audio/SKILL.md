@@ -5,6 +5,8 @@ description: "Diagnose sound continuity across edits and skipped actions. Design
 
 # Sound Studio
 
+Open analysis uses Adaptive Analysis Director through game-director. Compare an isolated cue with the event and the complete mix. A missing event redirects the investigation to runtime. A demonstrated mix fault stays with sound.
+
 Compare a silent run, one isolated cue and the full mix. If the event never fired, inspect the host. If only its location changed, start with spatial placement. Could someone hear that the offer opened, or that it was accepted? Mute the score and check both meanings against the event log. Compare a headwind and a tailwind at equal ground speed. If both sound identical, check the velocity reference before layering samples. When a bell falls silent behind a culled wall, compare event identity and listener position before changing attenuation. Visual exclusion alone says nothing about audibility. Preserve the warning through a rendering downgrade and check for duplicate playback after recovery. On a return crossing, preserve phrase phase if the journey continues. Thin optional layers when cues compete. Test a muted pass and an abrupt reversal before promising orientation.
 
 An early creak may predict a landing. A second impact can falsely report a second landing. Compare [the cut and the event clock](references/sound-across-cuts.md) after a skip.

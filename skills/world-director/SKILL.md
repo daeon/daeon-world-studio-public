@@ -5,6 +5,8 @@ description: "Stage reveals from alternate approaches. Shape the place itself: s
 
 # World Design
 
+For open analysis, use Adaptive Analysis Director through game-director. Compare the same landmark on a different approach before blaming the camera. Retain a direct world brief when the sightline itself fails.
+
 Approach a landmark twice from different heights. If the destination reads clearly but cannot be reached, test the route before adding another landmark. Would a return visitor know which change they caused? Compare a different hour and a neighboring place where nothing was earned. Look at an untextured skyline from the opposite valley. A missing saddle calls for landform work even when the hero view looks right. An alley can hide a whole district while a summit exposes every coarse boundary. Compare both views before choosing a partition. Retain the far landmark when reducing street detail, then reverse the approach to expose late loads. On revisiting a place, separate what a witness remembers from what a surface still shows. Let a guide wait without blocking a different choice.
 
 A shadow can announce a bridge that is still out of sight. Approach upstream, skip the viewpoint and return after dark. Use [sightlines and timing](references/alternate-approaches.md) when the second path changes the story.

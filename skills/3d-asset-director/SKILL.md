@@ -5,6 +5,8 @@ description: "Trace construction and repair history. Choose and construct 3D geo
 
 # Asset Studio
 
+For an open review, apply Adaptive Analysis Director through game-director. On an impossible grip, compare the rest mesh with the deformed pad before requesting animation help. Keep a named asset task local when that distinction is settled.
+
 Compare a silhouette, a contact pose and a close view under moving light. A wrong joint needs a different intervention from a highlight trapped in paint. An ornate prop can promise a handhold. Compare its visible edge with the swept body before choosing a simpler proxy or a clearer silhouette. A climbing pole can reveal scale better than more triangles. Remove it in a matched view before funding a denser ridge. When a tower shimmers, compare its silhouette unlit at two projected sizes. A stable outline with crawling highlights implicates material filtering. Split geometry along natural occluders only if the saved work repays extra draws and seams. Compare silhouettes at playing distance across styles. Preserve the grip, pivot and contact points before carrying decorative detail into a cheaper mesh.
 
 For [material history](references/material-history-director.md), trace a replacement stone back to its supports. If it bears weight convincingly in silhouette, test the finish before adding more geometry.

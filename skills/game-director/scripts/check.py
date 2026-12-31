@@ -181,7 +181,7 @@ def validate(p, strict=False, receipts=None, evidence_root=None, *, release=Fals
             delivery_order=[],
             workflows={},
             review={'outcome': 'unrated', 'evidence_status': 'unrated'},
-            coverage=coverage(p, active, r['guides'], strict=strict),
+            coverage=coverage(p, active, r['guides'], strict=strict, required_capabilities=required_capabilities),
             structural_valid=True,
             evidence_complete=False,
             independent_acceptance='pending',

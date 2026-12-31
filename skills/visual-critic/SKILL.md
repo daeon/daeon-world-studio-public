@@ -5,6 +5,8 @@ description: "Check cinematic transitions, interrupted sequences and optical bou
 
 # Verification Studio
 
+Use Adaptive Analysis Director through game-director to scope open analyses. For independent review, try the [adaptive lab](references/playbooks/replay-verification-director/references/adaptive-lab.md) when a route changes. Ask what alternative would also explain the evidence. Keep direct verification separate from the author.
+
 Reproduce the action and try to break the test. Distinguish matched state, delivered cues and a person’s judgment. Use [Simulation Lab](references/playbooks/replay-verification-director/references/lab.md) for controlled comparisons. For moving landmarks, risky choices or mobile traces, try the [ten paired experiments](references/playbooks/replay-verification-director/references/sundown-lab.md). Separate a detected defect from a player judgment. Compare [player journeys](references/playbooks/replay-verification-director/references/player-lab.md) when a faster finish may hide dependence on a hint. Replay an oblique pass and a reversal. A clean still cannot establish temporal stability or contact accuracy. Use the [descent lab](references/playbooks/replay-verification-director/references/descent-lab.md) for coupled terrain and movement. A clean end state may hide a lost frame. Try the [rendering experiments](references/playbooks/replay-verification-director/references/render-lab.md) and compare the earliest rejected cue against a second reference before accepting a speedup. Use the [return lab](references/playbooks/replay-verification-director/references/return-lab.md) for interrupted transitions and traces. Separate an ID match from a person recognizing the place.
 
 For a suspected seam run the [Cinematic Lab](references/playbooks/replay-verification-director/references/cinematic-lab.md). Separate an intact event trace, visible evidence of the event and a viewer’s interpretation.
@@ -30,6 +32,10 @@ For a suspected seam run the [Cinematic Lab](references/playbooks/replay-verific
 | [Adaptive Rendering Governor](references/adaptive-rendering-governor.md) | `performance` | A timing trace needs a concrete hold, rollback or promotion rule after attribution. |
 | [Rendering Diagnostics](references/rendering-diagnostics.md) | `critique` | Several rendering passes could explain the same visible failure. |
 | [Rendering Qualification](references/rendering-qualification.md) | `replay` | A faster candidate passes one visual reference and fails another. |
+| [Blind-spot Detection](references/blind-spot-detection.md) | `critique` | A convincing result may exclude an approach, population, channel or failure path. |
+| [Dialectical Analysis](references/dialectical-analysis.md) | `critique` | Two plausible accounts predict different outcomes under a controlled change. |
+| [Experiment Selection](references/experiment-selection.md) | `replay` | A comparison must distinguish competing mechanisms at an appropriate evidence level. |
+| [Routing Evaluation](references/routing-evaluation.md) | `replay` | We need to judge whether a different choice of expertise improved the outcome. |
 
 ## Boundaries
 
