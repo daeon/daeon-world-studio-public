@@ -47,11 +47,17 @@ When an authored shot, photo mode, cut or capture pass threatens spatial legibil
 
 [Optional cases](references/cases.md) · Can someone regain their bearings before the first input after a cut?
 
+## What survives a cut to a different route?
+
+Hold the incoming action at its first legible pose. Try cutting earlier, later and never. If a second approach makes the transition meaningless, bind the invitation to a still relevant subject and keep the live route available.
+
 <!-- generated: capabilities -->
 ## Focused guides
 
 - [Cinematic Camera Director](../../camera-director.md) — Authored shot blocking, photo modes, camera cuts, capture or reversible transitions into and out of gameplay.
 - [Observer Dynamics](../../observer-dynamics.md) — An authored tracking shot or spectator pan loses its subject during a bank.
+- [Procedural Film Director](../../procedural-film-director.md) — A sequence of clear actions leaves the cause of a change unclear, especially on skip or reordering.
+- [Motion Design Director](../../motion-design-director.md) — A change of shot jumps in scale or leaves optical fringes after the lens settles.
 <!-- end: capabilities -->
 
 ## [Descent comparison](../../../../game-director/references/descent.md)

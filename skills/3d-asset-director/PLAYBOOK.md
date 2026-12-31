@@ -87,10 +87,15 @@ Try the kit under a single neutral light beside the hero object. If scale and fi
 
 [Optional cases](references/cases.md) · Which dimensions need geometry? Test the contact, silhouette and simplified proxy.
 
+## Can the repair be built?
+
+A patch can span a joint in a still yet split open when the gate swings. Rotate the parts through their travel. If both ends bear on the same moving piece, a painted repair may be enough. For a replacement, test the old and new edges separately.
+
 <!-- generated: capabilities -->
 ## Focused guides
 
 - [Perceptual Geometry](references/perceptual-geometry.md) — A distant outline or contact surface matters more than an equally expensive patch nearby.
+- [Material History Director](references/material-history-director.md) — A replacement inherits impossible damage, a patch lacks support or the assembly tells the wrong sequence of repairs.
 <!-- end: capabilities -->
 
 ## [Descent comparison](../game-director/references/descent.md)

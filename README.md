@@ -36,7 +36,7 @@ python3 -B skills/game-director/scripts/catalog.py --runtime-only
 
 Expected result: `2 runtime compatibility views verified`. This utility expects the eight sibling studio skills together; a single copied skill or a shared directory containing unrelated skills is not the supported layout for this check.
 
-For problems or questions, use [GitHub Issues](https://github.com/daeon/daeon-world-studio-public/issues). Include the Studio version, host and a minimal reproduction; omit credentials, personal data and private project contents.
+For problems or questions, use [GitHub Issues](https://github.com/daeon/daeon-world-studio-public/issues). Include the Studio edition, version, commit or download link, host and a minimal reproduction; omit credentials, personal data and private project contents.
 
 ## Try these
 
@@ -46,7 +46,9 @@ For problems or questions, use [GitHub Issues](https://github.com/daeon/daeon-wo
 4. “Create a small experiment to test whether the new sound cues actually help navigation.”
 5. “Audit this build and tell me what is genuinely verified.”
 
-For a whole project, start with [World Architect](skills/game-director/SKILL.md). For a focused problem, invoke the appropriate craft studio directly. The [decision catalog](skills/game-director/references/role-catalog.json) locates 32 specialist playbooks and 78 focused capabilities. The [Player Experience guide](skills/ui-ux-director/references/player-experience.md) and [Simulation Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/lab.md) contain practical examples.
+For a whole project, start with [World Architect](skills/game-director/SKILL.md). For a focused problem, invoke the appropriate craft studio directly. The [decision catalog](skills/game-director/references/role-catalog.json) locates 32 specialist playbooks and 86 focused capabilities. The [Player Experience guide](skills/ui-ux-director/references/player-experience.md) and [Simulation Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/lab.md) contain practical examples.
+
+New in 6.6.0: [Cinematic Experience Studio](skills/game-director/references/cinematic-experience.md) coordinates film direction, gaze, motion, physical performance, optics, spatial information, material history and procedural graphics. [Cinematic Lab](skills/visual-critic/references/playbooks/replay-verification-director/references/cinematic-lab.md) is an offline synthetic fixture, not captured gameplay or a hardware benchmark.
 
 ## How the work flows
 
@@ -67,3 +69,4 @@ node skills/rendering-architect/references/playbooks/shader-atlas/scripts/atlas.
 The public core includes the study index and local mathematical kernels; offline third-party shader snapshots and gallery imagery are excluded pending separate rights review. Written studies and source links remain available. These tools do not confer broader computer, deployment or purchasing permissions, do not guarantee a particular model's decisions, and do not establish physical-device performance.
 
 See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+

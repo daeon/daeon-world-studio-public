@@ -78,6 +78,10 @@ Compare a moving body across a quiet reach, a fast cell and its reflected or mir
 
 [Optional cases](references/cases.md) · Can a delayed effect be reconstructed after a reversal or a seek?
 
+## Can the picture run backward safely?
+
+Sample the same instant directly, after a forward pass and after a reverse seek. A pure pose can agree without reconstructing integrator history. For a stateful system restore a checkpoint and replay inputs before comparing. Keep the live clock untouched.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

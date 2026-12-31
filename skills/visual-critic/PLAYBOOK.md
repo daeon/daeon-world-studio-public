@@ -74,6 +74,10 @@ Review an approach, contact and recovery at normal playback speed. Look for read
 
 Replay an oblique pass and a reversal. A clean still cannot establish temporal stability or contact accuracy.
 
+## What survives an unreadable edit?
+
+Ask someone to identify the cause of a change with sound muted, then inspect the evidence frame by frame. An intact cue in a record can still go unseen. A correct answer after a second viewing does not establish first-pass comprehension.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

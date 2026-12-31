@@ -83,6 +83,10 @@ Place a stable landmark before a moving passage, then frame the travel direction
 
 [Optional cases](references/cases.md) · Which landmarks survive the return approach and the cheaper view?
 
+## What can the other path reveal?
+
+Try [alternate approaches](references/alternate-approaches.md) when an arch frames the destination beautifully from just one direction. Let the alternate route tell a different story if it still gives a timely choice.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

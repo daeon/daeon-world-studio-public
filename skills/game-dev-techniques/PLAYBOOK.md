@@ -101,6 +101,10 @@ Possible paths depend on momentum, clearance or moving obstacles. Consult the [d
 
 [Optional cases](references/cases.md) · Did a contact occur twice, or did two observers report it?
 
+## Who owns a skipped contact?
+
+Seek a captured landing repeatedly and count actual committed landings. The pose should reconstruct at any sample. A replay view must never feed the contact back into the live simulation. If the event itself is late, inspect the fixed step before the edit.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

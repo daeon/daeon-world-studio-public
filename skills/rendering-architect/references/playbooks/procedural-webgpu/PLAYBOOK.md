@@ -82,3 +82,7 @@ Move one light across a tile boundary, remove it and resize the view. Watch for 
 ## [Descent comparison](../../../../game-director/references/descent.md)
 
 Test the same signed coordinates on both sides of zero. Different rounding near a tile boundary can move a crest by a cell.
+
+## What can be prepared before the shot?
+
+A fixed relief can use a precomputed field while light moves each frame. Compare upload and sampling cost with live evaluation on first appearance and replay. A changing boundary can invalidate a cached field more often than it saves work.

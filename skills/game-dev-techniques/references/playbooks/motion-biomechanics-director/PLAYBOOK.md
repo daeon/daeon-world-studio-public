@@ -71,3 +71,13 @@ On moving support, choose a contact frame for each hand, foot, seat or paddle. D
 ## [Descent comparison](../../../../game-director/references/descent.md)
 
 Compare body motion with locked gaze. A loose wrist may need inertia while the horizon needs none.
+
+## Which joint can give way?
+
+During a supported handoff compare the loaded pad before and after the wrist turns. If the first contact stays fixed, adjust the second through available articulation. If the object moves at the switch, inspect parent transforms before finger timing.
+
+<!-- generated: capabilities -->
+## Focused guides
+
+- [Physical Performance Director](../../physical-performance-director.md) — A limb, tool or carried object slips at the instant weight or ownership changes.
+<!-- end: capabilities -->

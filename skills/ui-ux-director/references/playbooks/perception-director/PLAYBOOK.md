@@ -76,12 +76,17 @@ When continuous play framing hides the next opening, detaches from the body, or 
 
 [Optional cases](references/cases.md) · Did the view hide the exit, or did the target change size?
 
+## What ends a look ahead?
+
+Bank toward a tower and turn away just before it fills the frame. Compare a target hold with immediate release. If the opening is lost with both policies, inspect the uncropped view. A lock requested by the player has a different exit condition from ambient curiosity.
+
 <!-- generated: capabilities -->
 ## Focused guides
 
 - [Play Camera Director](../../gameplay-camera.md) — Continuous gameplay framing hides the next opening, causes horizon discomfort or detaches from the body.
 - [Scale & Perspective Director](../../scale-perspective-director.md) — Body size changes what terrain or danger can be read.
 - [Perceptual Identity and Continuity](../../perceptual-identity-and-continuity.md) — Players lose track of a familiar companion after its silhouette changes.
+- [Attention & Gaze Director](../../attention-and-gaze-director.md) — A player can steer on time but the view anticipates the wrong opening or keeps looking after a reversal.
 <!-- end: capabilities -->
 
 ## [Descent comparison](../../../../game-director/references/descent.md)

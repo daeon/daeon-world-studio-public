@@ -1,5 +1,7 @@
 # Simulation lab
 
+For framing, transfers, optical effects and interrupted beats use the [Cinematic Lab](cinematic-lab.md). Inspect the first deviation before scoring the finish.
+
 Test reversible style, recognition, companion choices and memory with the [return lab](return-lab.md).
 
 For lost detail, unstable lighting, visibility and quality tradeoffs, run the [rendering comparisons](render-lab.md).

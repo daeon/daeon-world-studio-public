@@ -141,7 +141,8 @@
     "codename": "Game Director",
     "aliases": [
       "Game Designer",
-      "Emotional Direction"
+      "Emotional Direction",
+      "Cinematic Experience Studio"
     ],
     "when": "Direct an open brief or decide across systems. Coordinate anticipation, tension, release or wonder across disciplines.",
     "skip": "One established craft can handle the request.",
@@ -208,7 +209,9 @@
     "codename": "Replay & Verification Director",
     "aliases": [
       "Replay Director",
-      "Replay Verification Director"
+      "Replay Verification Director",
+      "Cinematic Lab",
+      "Cinematic Simulation Lab"
     ],
     "when": "Design playback, takeover or a repeatable regression and locate where histories diverge",
     "skip": "A static visual verdict or a saved input mapping alone suffices.",

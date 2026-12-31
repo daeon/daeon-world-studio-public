@@ -91,6 +91,10 @@ Use the broad rush, local agitation at obstacles, hull contact and the brief dec
 
 [Optional cases](references/cases.md) · Was a distant warning delayed in transit or lost during playback?
 
+## Can a skipped action sound complete twice?
+
+Compare a slow edit and a direct jump across the same gate event. An anticipatory strain can yield to silence. A committed warning needs an audible route if the shot ends. Test [sound across cuts](references/sound-across-cuts.md) against event identity.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

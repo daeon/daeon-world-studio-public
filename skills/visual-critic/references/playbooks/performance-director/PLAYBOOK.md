@@ -73,6 +73,10 @@ Measure the demanding moment, not an empty scenic frame: approach, foam/spray bu
 
 [Optional cases](references/cases.md) · Which missed interval prevented an action, and what was competing for that frame?
 
+## What disappears with a cheaper cut?
+
+Compare the same turn with a refractive pass bypassed and with only its target reduced. Watch the first visible warning and the slowest frames after re-entry. If the stall precedes the pass, inspect compilation and uploads before cutting optical quality.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

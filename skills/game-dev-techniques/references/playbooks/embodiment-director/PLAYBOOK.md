@@ -39,6 +39,10 @@ Use Motion & Biomechanics for a joint problem alone or Perception for a lens cha
 
 Compare rigid and sprung views on a turn reversal. Keep inertia in the body if gaze lag costs steering precision.
 
+## How much of an impact belongs in the eye?
+
+Keep contact load fixed and compare seat compression, shoulder response and a quiet horizon. If the hand already communicates resistance, a head kick may only obscure release. Repeat with secondary motion disabled and ask when support returned.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

@@ -55,6 +55,10 @@ Use narrowing, approach speed and recovery space to design finite traversals. A 
 
 [Optional cases](references/cases.md) · Was the warning readable before the last feasible dodge?
 
+## Who still needs the warning?
+
+Begin a flourish after a successful dodge, then approach from another side with a second threat still active. If the flourish hides the next tell, defer or omit it. Do not silently lengthen the reaction window to rescue a camera choice.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

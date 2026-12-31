@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cinematic Lab · Daeon World Studio</title>
+<style>
+:root{color-scheme:light;--paper:#f7f6f1;--ink:#162e34;--muted:#586969;--teal:#08695e;--rust:#b33c24;--line:#d7ddd7;font:16px/1.45 system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper)}button,input,select{font:inherit;color:inherit;cursor:pointer}
+button,select{background:transparent;border:1px solid var(--line);padding:8px 13px;border-radius:8px;font-weight:570}
+button:hover,select:hover{background:#e5ebe6}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #cb713b;outline-offset:3px}
+header,.row,.group{display:flex;align-items:center;justify-content:space-between;gap:12px}header{border-bottom:1px solid var(--line);padding:17px max(4%,calc((100% - 1350px)/2));font-weight:620}
+mark{display:inline-grid;place-items:center;color:#eaf4ec;background:#122f36;height:32px;width:32px;border-radius:50%;font:italic 23px Georgia}
+small,.meta,footer{font-size:.82rem;color:var(--muted)}.meta,.kicker,output{font-family:ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
+.kicker{font-size:.73rem;letter-spacing:.12em;font-weight:600;color:var(--teal);text-transform:uppercase}
+main{width:min(92%,1350px);margin:28px auto;display:grid;grid-template-columns:235px minmax(0,1fr);gap:4vw}
+aside{border-right:1px solid var(--line);padding-right:20px}nav{display:grid;gap:3px;margin-top:14px}
+nav button{border:0;font-size:14px;text-align:left;font-weight:500;padding:7px 9px}
+nav span{display:inline-block;width:28px;font:12px monospace;opacity:.7}nav [aria-current=true]{color:white;background:#123d40}
+h1{font:normal clamp(32px,3.2vw,52px)/1.15 Georgia,serif;letter-spacing:-.035em;margin:10px 0}
+p{margin:5px 0;max-width:72ch}#subtitle{color:#405658;min-height:1.6em}
+.panes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+figure{margin:0;border-radius:12px;overflow:hidden;min-width:0;background:white;border:1px solid var(--line)}
+figcaption,.read{display:flex;align-items:center;justify-content:space-between;gap:6px;font-weight:600;font-size:14px;padding:12px 15px}
+.read{font:13px ui-monospace,monospace;min-height:44px}
+.good{color:var(--teal)}.bad{color:var(--rust)}.flag{border-radius:20px;display:inline-block;padding:3px 8px;background:#e5f2ee;color:var(--teal);font-size:11px;font-weight:600}.bad .flag{background:#fbe9df;color:var(--rust)}
+canvas{display:block;width:100%;height:auto}#graph{height:44px;background:#e8ebe5;border-radius:6px}
+#seek{width:100%;margin:0;accent-color:var(--teal);display:block;height:28px}
+.timeline{margin:18px 0}.timeline .row{margin:7px 0;font-size:14px}.group{gap:8px}#play{min-width:83px;background:var(--ink);color:white}
+#jump{border-color:#d4b2a2;color:#91341f}output{font-size:13px}
+.note{display:grid;grid-template-columns:1fr 1fr;gap:6%;border-top:1px solid var(--line);margin:21px 0 12px;padding:18px 0 5px;font-size:14px}
+footer{padding-top:15px;border-top:1px solid var(--line)}#menu{display:none}#template{margin:12vh auto;width:min(90%,660px)}code{overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:950px){main{display:block;margin:20px auto}aside{display:none}#menu{display:block;width:100%;padding:10px;margin-bottom:20px}}
+@media(max-width:600px){:root{font-size:15px}.panes{gap:6px}.read,figcaption{font-size:12px;padding:8px}.read{align-items:flex-start;flex-direction:column;min-height:60px}header .meta,.desktop{display:none}.timeline .row{flex-wrap:wrap}button{padding:8px 10px}.note{grid-template-columns:1fr;gap:12px}.flag{font-size:10px;padding:2px 5px}.meta{font-size:11px}#jump{font-size:13px}.timeline .group{gap:6px}#subtitle{min-height:3em}}
+</style>
+<header><div class="group"><mark>D</mark> Daeon <span class="meta">/ World Studio 6.6</span></div><div class="kicker">Cinematic Lab</div></header>
+<div id="template" hidden><h1>Create a comparison</h1><p>This offline template uses the results of a local sweep. In the replay verification scripts folder run <code>node cinematic-lab.mjs take</code> with a fresh output name and open <code>take.html</code>.</p></div>
+<main hidden>
+<aside><div class="kicker">16 experiments</div><nav aria-label="Experiments"></nav></aside>
+<section>
+<select id="menu" aria-label="Experiment"></select>
+<div class="row"><div class="kicker" id="counter"></div><div class="meta">3 s · 60 Hz · simulated</div></div>
+<h1 id="title"></h1><p id="subtitle"></p>
+<div class="panes">
+<figure><figcaption class="good">Control <span class="flag">Reference</span></figcaption><canvas id="a" width="840" height="458" aria-label="Control diagram"></canvas><div class="read" id="normal"></div></figure>
+<figure><figcaption id="state">Fault <span class="flag" id="flag"></span></figcaption><canvas id="b" width="840" height="458" aria-label="Fault diagram"></canvas><div class="read" id="fault"></div></figure>
+</div>
+<div class="timeline">
+<div class="row"><b>Deviation over time</b><output id="time"></output></div>
+<canvas id="graph" width="1400" height="88" aria-label="Deviation scaled to this test, red indicates a difference"></canvas>
+<input id="seek" type="range" min="0" max="180" value="0" aria-label="Review frame">
+<div class="row"><div class="group"><button id="play">Play</button><button id="back" aria-label="Previous frame">−1</button><button id="next" aria-label="Next frame">+1</button></div><button id="jump"></button></div>
+</div>
+<div class="note"><div><div class="kicker">Try in a real build</div><p id="question"></p></div><div><div class="kicker">What you’re seeing</div><p id="detail"></p></div></div>
+<footer id="limit"></footer></section>
+</main>
+<script>
+'use strict';
+const data=/*@fixture*/null;
+const $=id=>document.getElementById(id);
+if (!data) $('template').hidden=false; else start();
+function start(){
+document.querySelector('main').hidden=false;
+const {frames,probes,clockHz,summary}=data, last=frames.length-1;
+let i=0, index=0, playing=false, request=0;
+const num=n=>String(n).padStart(2,'0'), fmt=(x,n=2)=>x.toFixed(n);
+const accent='#ffae76', gold='#ffd38a', light='#f5f3da', mint='#82e1cd', dark='#122e38';
+const details=[
+ 'The aperture is drawn at its measured nearest margin. A clipped centre warns of a lost exit.',
+ 'The pale line is the accepted heading. The bright line is the view. Watch what happens when the turn reverses.',
+ 'Two collinear marks at different depths coincide under a pure change of lens. The diagram magnifies their separation.',
+ 'The stripes show a transient optical accent. A steady wide view should be quiet after the ramp.',
+ 'The moving light should follow the dashed track across the splice at 1.50 s. The diagram magnifies drift.',
+ 'This side view separates the pad from its support. A front view can hide the offset.',
+ 'The two hands change roles. The dots show the intended mount and observed lamp position during the transfer.',
+ 'The branch blocks the perch in the middle interval. The bracket is a contact hint, not a compass.',
+ 'Each bar represents a footprint spanning whole thread periods. Sampling one thread causes the apparent coverage to pulse.',
+ 'The centre panel is replaced at 1.30 s. Earlier rain marks remain on its neighbours. New exposure begins at 2 s.',
+ 'A foreground test edge should stay straight as the displaced sample crosses a blocker. The bend is enlarged.',
+ 'The picture can show effort and a changed gate. Whether a viewer connects them still needs an observer.',
+ 'Each circle marks an onset in the sampled interval. Step a single frame to inspect a repeated cue. No audio is played.',
+ 'A player interrupts the insert at 1.20 s. The play view should resume on that same tick.',
+ 'The tilted horizon shows secondary roll on the standard setting. The sweep also tests zero roll with reduced motion.',
+ 'A simulated quality drop must preserve the warning size. The displayed symbol is enlarged for comparison.'
+];
+probes.forEach((p,n)=>{
+ const b=document.createElement('button'), no=document.createElement('span');
+ no.textContent=num(n+1);b.append(no,p.notes[0]);b.onclick=()=>choose(n);document.querySelector('nav').append(b);
+ $('menu').add(new Option(num(n+1)+'   '+p.notes[0],n));
+});
+$('menu').onchange=e=>choose(+e.target.value);
+$('limit').textContent=summary.pairs.toLocaleString('en-US')+' paired checks across '+summary.configurations+' configurations. This take uses portrait, standard motion, high quality, warp, interruption and reversal. Diagrams show fixture measurements. '+summary.limits;
+function choose(n){
+ stop();index=n;const p=probes[n];$('menu').value=n;
+ Array.from(document.querySelectorAll('nav button')).forEach((b,j)=>b.setAttribute('aria-current',j===n));
+ $('counter').textContent='Experiment '+num(n+1)+' / 16';
+ $('title').textContent=p.notes[0];$('subtitle').textContent=p.notes[1];$('question').textContent=p.notes[2];$('detail').textContent=details[n];
+ $('jump').textContent='First fault · '+fmt(p.first/clockHz)+' s';jump();
+}
+function jump(){stop();draw(frames.findIndex(f=>f.tick===probes[index].first));}
+function stop(){playing=false;cancelAnimationFrame(request);$('play').textContent='Play';}
+$('jump').onclick=jump;$('seek').max=last;
+$('seek').oninput=e=>{stop();draw(+e.target.value)};
+$('back').onclick=()=>{stop();draw(i-1)};$('next').onclick=()=>{stop();draw(i+1)};
+$('play').onclick=()=>{
+ if(playing){stop();return}playing=true;$('play').textContent='Pause';
+ const offset=i===last?0:i, t0=performance.now();
+ function tick(now){if(!playing)return;draw(offset+Math.round((now-t0)*data.config.rate/1000));
+ if(i===last)stop();else request=requestAnimationFrame(tick)}
+ request=requestAnimationFrame(tick);
+};
+function draw(n){
+ i=Math.min(last,Math.max(0,n));$('seek').value=i;
+ const p=probes[index], src=frames[i], alt={...src,...p.delta[i]}, err=p.residual[i]>0;
+ $('state').className=err?'bad':'good';$('flag').textContent=err?'Diverged':'Matched';
+ $('time').textContent=fmt(src.tick/clockHz)+' s  /  Frame '+i;
+ for(const [canvas,out,f,failed] of [['a','normal',src,false],['b','fault',alt,err]]){
+  const label=scene($(canvas).getContext('2d'),f,src,p.id,failed);
+  const e=document.createElement('span'),val=document.createElement('strong');e.textContent=label[0];val.textContent=label[1];
+  val.className=failed?'bad':'good';$(out).replaceChildren(e,val);
+ }
+ const g=$('graph').getContext('2d'),peak=Math.max(...p.residual);
+ g.clearRect(0,0,1400,88);g.fillStyle='#d35f41';
+ p.residual.forEach((v,k)=>{const h=v?Math.max(8,68*v/peak):0;g.fillRect(k*1400/(last+1),78-h,1400/(last+1)+.5,h)});
+ g.fillStyle=dark;g.fillRect(i*1396/last,0,4,88);
+}
+function scene(g,f,ref,id,failed){
+ const ink=failed?accent:mint,t=f.tick,mid=210;
+ g.setTransform(2,0,0,2,0,0);
+ g.setLineDash([]);
+ const grad=g.createLinearGradient(0,0,0,229);grad.addColorStop(0,'#102934');grad.addColorStop(1,'#22464d');g.fillStyle=grad;g.fillRect(0,0,420,229);
+ function line(x,y,X,Y,c=light,w=2){g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(x,y);g.lineTo(X,Y);g.stroke()}
+ function rect(x,y,w,h,c){g.fillStyle=c;g.fillRect(x,y,w,h)}
+ function ring(x,y,r,c=light,w=2){g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.strokeStyle=c;g.lineWidth=w;g.stroke()}
+ function dot(x,y,r,c=light){g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fillStyle=c;g.fill()}
+ function label(x,y,v,c=light){g.fillStyle=c;g.font='600 16px system-ui';g.textAlign='center';g.fillText(v,x,y)}
+ function bracket(x,y,r,c){for(let u of [-1,1])for(let v of [-1,1]){line(x+u*r,y+v*r,x+u*r*.6,y+v*r,c,3);line(x+u*r,y+v*r,x+u*r,y+v*r*.6,c,3)}}
+ for(let x=10;x<420;x+=20)for(let y=9;y<229;y+=20)dot(x,y,.8,'#456065');
+ const yaw=f.yaw*180/Math.PI;
+ switch(id){
+ case 'gaze':{
+   const x=28+f.margin-32;
+   rect(0,0,28,229,'#091e2977');rect(392,0,28,229,'#091e2977');
+   for(let k of [28,392])line(k,15,k,214,gold,1);
+   g.beginPath();g.arc(x+32,104,32,Math.PI,2*Math.PI);g.strokeStyle=ink;g.lineWidth=9;g.stroke();
+   for(let k of [x,x+64])line(k,104,k,175,ink,9);line(0,177,420,177,light);line(x,181,x-47,229,light);line(x+64,181,x+111,229,light);
+   return ['Target margin',fmt(f.margin,1)+' px'];}
+ case 'reversal':{
+   for(let k=-6;k<=6;k++)line(mid+k*23,60,mid+k*23,k%2===0?77:68,light);
+   line(mid,192,mid+f.host.yaw*550,43,light,3);line(mid,192,mid+f.yaw*550,43,ink,6);dot(mid,192,7,gold);
+   return ['Gaze offset',fmt(yaw-f.host.yaw*180/Math.PI,1)+'°'];}
+ case 'zoom':{
+   const x=mid+(f.zoom[1]-260)*1.2;
+   ring(x,110,65,light);ring(x,110,46,light,1);bracket(x,110,81,light);
+   const d=f.zoom[0]-f.zoom[1];dot(x+d*7,110,10,ink);ring(x+d*7,110,19,ink);
+   return ['Depth disparity',fmt(Math.abs(d))+' px'];}
+ case 'warp':{
+   for(let k=0;k<42;k++){const a=k*Math.PI/21,r=58+(k*17)%47,R=r+f.accent*145;
+    if(R>r)line(mid+Math.cos(a)*r,114+Math.sin(a)*r,mid+Math.cos(a)*R,114+Math.sin(a)*R,ink,2)}
+   ring(mid,114,46,light,1);label(mid,119,fmt(f.host.speed,1)+'×');return ['Accent',fmt(f.accent)];}
+ case 'seam':{
+   const x=50+ref.edge*405;
+   g.setLineDash([5,6]);line(24,116,396,116,light);line(x,37,x,192,light);g.setLineDash([]);
+   dot(x+(f.edge-ref.edge)*1000,116,17,ink);ring(x,116,25,light);
+   return ['Track offset',fmt((f.edge-ref.edge)*100,1)+'%'];}
+ case 'contact':{
+   const d=f.pad[2]-ref.pad[2],x=mid+Math.sin(t/120)*25;
+   rect(37,157,346,18,'#a67951');line(37,156,383,156,gold,3);
+   line(x-60,32,x,100-d*920,ink,21);line(x,98-d*920,x+22,148-d*920,ink,18);
+   line(x+18,148-d*920,x+52,148-d*920,ink,15);dot(x+36,156,4,light);return ['Pad gap',fmt(d*1000,1)+' mm'];}
+ case 'handoff':{
+   const d=f.carried[0]-ref.carried[0],x=mid+d*630;
+   line(30,38,197,93,f.host.driver==='hand'?gold:'#627780',14);line(390,38,223,93,f.host.driver==='mount'?gold:'#627780',14);
+   ring(210,94,14,light);line(x,93,x,140,ink,3);ring(x,91,9,ink,4);rect(x-19,137,38,42,ink);rect(x-12,143,24,30,dark);dot(x,158,8,gold);
+   return ['Mount offset',fmt(Math.abs(d)*100,1)+' cm'];}
+ case 'marker':{
+   const x=ref.marker?ref.marker[0]:224;const y=ref.marker?ref.marker[1]-284:115;line(47,195,x,y,gold,6);dot(x,y,9,gold);
+   if(!ref.marker){line(360,198,130,16,'#63776d',43);line(326,163,354,41,'#63776d',21)}
+   if(f.marker)bracket(f.marker[0],f.marker[1]-284,21,ink);
+   return ['Contact cue',f.marker?'Visible':'Hidden'];}
+ case 'weave':{
+   for(let k=0;k<30;k++)rect(30+12*k,45,12*f.coverage,137,ink);
+   line(30,183,390,183,light,1);return ['Mean coverage',fmt(100*f.coverage,1)+'%'];}
+ case 'history':{
+   for(let k=0;k<3;k++){const x=40+k*114,w=k===1?f.wear:(t>=240?.73:t>=36?.55:0);rect(x,48,109,132,'#c89967');
+    rect(x,180-128*w,109,128*w,'#6e4a42');line(x+6,55,x+102,55,gold,1)}
+   if(t>=156)bracket(209,114,74,ink);return ['Centre wear',fmt(f.wear)];}
+ case 'lens':{
+   dot(210,114,76,'#295967');ring(210,114,76,light);
+   for(const x of [165,210,255]){line(x,18,x,75,ink,4);line(x,75,x+f.shift*1890,114,ink,4);line(x+f.shift*1890,114,x,153,ink,4);line(x,153,x,210,ink,4)}
+   return ['UV offset',fmt(f.shift,3)];}
+ case 'story':{
+   rect(136,58,148,138,dark);for(let k of [124,284])rect(k,44,12,152,gold);rect(114,32,192,14,light);
+   const y=f.evidence===2?-38:57;
+   for(let k=0;k<8;k++)rect(138+18*k,Math.max(57,y),16,129+y-Math.max(57,y),ink);
+   if(f.evidence===1)dot(265,160,9,gold);if(f.evidence===2){line(185,195,200,110,mint,3);line(241,195,220,110,mint,3)}
+   return ['Visible cause',['Closed','Lift','Open'][f.evidence]];}
+ case 'audio':{
+   line(38,114,382,114,light,1);f.sounds.forEach((e,n)=>{const x=mid+(n-(f.sounds.length-1)/2)*103;dot(x,114,16,ink);ring(x,114,29,ink);ring(x,114,39,ink);label(x,180,e)});
+   if(!f.sounds.length)label(mid,85,'No onset');return ['Onsets this frame',String(f.sounds.length)];}
+ case 'interrupt':{
+   if(f.insert){ring(210,112,77,ink,6);for(let k=0;k<8;k++){const a=k*Math.PI/4+t/90;line(210,112,210+74*Math.cos(a),112+74*Math.sin(a),ink,4)}dot(210,112,10,gold)}
+   else{line(0,95,420,95,light);for(let k of [-1,1])line(210+k*15,95,210+k*124,226,ink,3);bracket(210,95,18,gold)}
+   return ['Camera',f.insert?'Insert':'Player'];}
+ case 'comfort':{
+   const dy=210*Math.tan(f.roll);g.setLineDash([4,6]);line(0,114,420,114,light);g.setLineDash([]);line(0,114-dy,420,114+dy,ink,4);dot(210,114,10,gold);
+   return ['View roll',fmt(f.roll*180/Math.PI,1)+'°'];}
+ case 'quality':{
+   line(0,160,420,160,light);if(f.cueSize){const r=3.3*f.cueSize;
+   line(210-r,112+r*.7,210+r,112+r*.7,ink,4);for(let k of [-1,1])line(210+k*r,112+r*.7,210,112-r,ink,4);
+   line(210,112-r*.38,210,112+r*.12,ink,4);dot(210,112+r*.38,2.5,ink)}
+   return ['Warning size',f.cueSize?f.cueSize+' px':'Inactive'];}
+ }}
+choose(0);
+}
+</script>
+</html>

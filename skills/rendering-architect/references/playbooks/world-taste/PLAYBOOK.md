@@ -87,6 +87,10 @@ Prepare one comparison with values simplified and another at the busiest time of
 
 [Optional cases](references/cases.md) · Which part of the image makes the subject recognizable when the frame shrinks?
 
+## Which frame earns the colour accent?
+
+Try an ochre sail against grey water and a neutral sail beside an ochre exit. Judge the instant of choice in motion. If the bright sail draws a wrong turn, preserve that colour for the calmer return.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

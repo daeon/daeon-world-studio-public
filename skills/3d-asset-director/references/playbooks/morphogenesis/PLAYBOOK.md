@@ -84,3 +84,7 @@ Inspect the missing volume and deposits from the side. If the debris implies a l
 ## [Descent comparison](../../../../game-director/references/descent.md)
 
 Wind can scour a crest and deposit material behind it. Reverse the field and inspect where the displaced material goes.
+
+## Will a generated branch still support the pose?
+
+Preserve the branch attachment and its local surface frame across detail changes. Rotate the tree and inspect a held grip. If only twig shadows jitter, keep the topology and inspect shading. If the perch moves, check branch identity before increasing tessellation.

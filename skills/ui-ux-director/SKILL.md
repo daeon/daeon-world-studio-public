@@ -1,11 +1,13 @@
 ---
 name: ui-ux-director
-description: "Player Experience Studio (Experience Design). Design and diagnose game UI/UX, HUDs, menus, adaptive tutorials, mobile ergonomics, player psychology, interaction feedback, design systems, accessibility, navigation, Persian RTL localization and play camera comfort. Coordinate tutorial runtime, UX research and player analytics with their owners. Skip authored cinematic cuts or pure physics changes."
+description: "Follow gaze targets and world-anchored readouts. Player Experience Studio (Experience Design). Design and diagnose game UI/UX, HUDs, menus, adaptive tutorials, mobile ergonomics, player psychology, interaction feedback, design systems, accessibility, navigation, Persian RTL localization and play camera comfort. Coordinate tutorial runtime, UX research and player analytics with their owners. Skip authored cinematic cuts or pure physics changes."
 ---
 
 # Player Experience Studio
 
 Start with [Player Experience Studio](references/player-experience.md) for a journey across choices. Trace intent, accepted action and visible response. For a lost turn compare [input and camera](references/camera-control.md). If the action worked, check recognition before adding guidance. Compare a curious first visit with an urgent retry. Preserve the same action and escape route when the scene, hint or gesture disappears. A two-finger brake can compete with zoom. Test each gesture mid-turn and offer a reachable alternative when intent collides. If the landing marker softens at reduced resolution, compare the same frame with a native-size overlay. If its edge stays sharp but its bearing shifts, test projection and safe-area alignment before increasing contrast. Keep the touch target fixed. Ask for a prediction from the map, then remove it. If a familiar figure is misidentified, test silhouette and motion separately from destination choice.
+
+A disappearing landing cue can mean [gaze](references/attention-and-gaze-director.md) lost the opening or a [readout](references/spatial-information-director.md) missed its anchor. Hide the overlay and repeat the same turn to tell them apart.
 
 ## Choose a playbook
 
@@ -32,6 +34,8 @@ Start with [Player Experience Studio](references/player-experience.md) for a jou
 | [Localization Director](references/localization-director.md) | `interface` | Reading order, shaping or translation changes a live decision. |
 | [Perceptual Identity and Continuity](references/perceptual-identity-and-continuity.md) | `perception` | Players lose track of a familiar companion after its silhouette changes. |
 | [Living Cartography](references/living-cartography.md) | `interface` | The map looks familiar yet sends players to the wrong side of the bridge. |
+| [Attention & Gaze Director](references/attention-and-gaze-director.md) | `perception` | A player can steer on time but the view anticipates the wrong opening or keeps looking after a reversal. |
+| [Spatial Information Director](references/spatial-information-director.md) | `interface` | A readout drifts from its referent or survives occlusion while the underlying action remains valid. |
 
 ## Boundaries
 

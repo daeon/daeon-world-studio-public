@@ -83,11 +83,16 @@ Advect surface marks in world coordinates using the relevant flow sample and all
 
 [Optional cases](references/cases.md) · Does a stain move with the light, the medium or the surface?
 
+## Does the reveal preserve a letter opening?
+
+Hold the final shape under diffuse light, then move only the reflection. A lost counter in the unlit pass points to the mask. An opening filled by glare points to the highlight or finish. Compare a still at the smallest delivery size.
+
 <!-- generated: capabilities -->
 ## Focused guides
 
 - [Analytical Effects](../../analytical-effects.md) — Seeking or changing cadence breaks a predictable effect.
 - [Material History & Weathering Director](../../material-history-weathering-director.md) — Use, shelter and repairs should leave distinct surface histories under changing light.
+- [Procedural Graphics Director](../../procedural-graphics-director.md) — A reveal loses a letter opening, or a surface pattern swims and changes apparent weight at distance.
 <!-- end: capabilities -->
 
 ## [Descent comparison](../../../../game-director/references/descent.md)

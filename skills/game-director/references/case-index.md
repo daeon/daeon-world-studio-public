@@ -4,6 +4,8 @@ Start in the relevant playbook. If two explanations still fit, use one example t
 
 For a landmark that doubles as a control, a deadline, or a risky return, see [SUNDOWN](sundown.md). Start at the earliest point where the player makes a different prediction.
 
+For a moment that must still make sense when skipped, see [Cinematic Experience Studio](cinematic-experience.md).
+
 ## Three common decisions
 
 | Question | Read first | Protect |

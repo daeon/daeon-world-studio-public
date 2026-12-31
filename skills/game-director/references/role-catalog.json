@@ -386,7 +386,8 @@
         "codename": "Game Director",
         "aliases": [
           "Game Designer",
-          "Emotional Direction"
+          "Emotional Direction",
+          "Cinematic Experience Studio"
         ],
         "when": "Direct an open brief or decide across systems. Coordinate anticipation, tension, release or wonder across disciplines.",
         "skip": "One established craft can handle the request.",
@@ -530,7 +531,9 @@
         "codename": "Replay & Verification Director",
         "aliases": [
           "Replay Director",
-          "Replay Verification Director"
+          "Replay Verification Director",
+          "Cinematic Lab",
+          "Cinematic Simulation Lab"
         ],
         "when": "Design playback, takeover or a repeatable regression and locate where histories diverge",
         "skip": "A static visual verdict or a saved input mapping alone suffices.",
@@ -1889,6 +1892,119 @@
       "required_receipt": true,
       "path": "world-director/references/emotional-pacing-director.md",
       "studio": "world-director"
+    },
+    "procedural-film-director": {
+      "title": "Procedural Film Director",
+      "owner": "cinematography-director",
+      "package_path": "references/procedural-film-director.md",
+      "aliases": [
+        "Procedural film",
+        "Interactive shot direction"
+      ],
+      "trigger": "A sequence of clear actions leaves the cause of a change unclear, especially on skip or reordering.",
+      "exclude": "For the frequency of optional encounters use Emotional Pacing. For active steering use Perception.",
+      "required_receipt": true,
+      "path": "rendering-architect/references/procedural-film-director.md",
+      "studio": "rendering-architect"
+    },
+    "attention-and-gaze-director": {
+      "title": "Attention & Gaze Director",
+      "owner": "perception-director",
+      "package_path": "references/attention-and-gaze-director.md",
+      "aliases": [
+        "Attention Gaze Director",
+        "Gaze Director",
+        "Predictive gaze"
+      ],
+      "trigger": "A player can steer on time but the view anticipates the wrong opening or keeps looking after a reversal.",
+      "exclude": "A delayed input belongs to runtime. An authored cut belongs to cinematography.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/attention-and-gaze-director.md",
+      "studio": "ui-ux-director"
+    },
+    "motion-design-director": {
+      "title": "Motion Design Director",
+      "owner": "cinematography-director",
+      "package_path": "references/motion-design-director.md",
+      "aliases": [
+        "Shot transitions",
+        "Transition motion design"
+      ],
+      "trigger": "A change of shot jumps in scale or leaves optical fringes after the lens settles.",
+      "exclude": "An accepted warp multiplier or a missing terrain tile belongs to the host or streaming.",
+      "required_receipt": true,
+      "path": "rendering-architect/references/motion-design-director.md",
+      "studio": "rendering-architect"
+    },
+    "physical-performance-director": {
+      "title": "Physical Performance Director",
+      "owner": "motion-biomechanics-director",
+      "package_path": "references/physical-performance-director.md",
+      "aliases": [
+        "Grip performance",
+        "Expressive contact"
+      ],
+      "trigger": "A limb, tool or carried object slips at the instant weight or ownership changes.",
+      "exclude": "Collision and event order belong to runtime. An impossible rest pose belongs to the rig.",
+      "required_receipt": true,
+      "path": "game-dev-techniques/references/physical-performance-director.md",
+      "studio": "game-dev-techniques"
+    },
+    "optical-simulation-director": {
+      "title": "Optical Simulation Director",
+      "owner": "rendering-architect",
+      "package_path": "references/optical-simulation-director.md",
+      "aliases": [
+        "Localized optics",
+        "Localised optics"
+      ],
+      "trigger": "A refractive region displaces a foreground edge, leaks across a boundary or loses its background.",
+      "exclude": "If the undistorted frame already loses the object, inspect visibility before optics.",
+      "required_receipt": true,
+      "path": "rendering-architect/references/optical-simulation-director.md",
+      "studio": "rendering-architect"
+    },
+    "spatial-information-director": {
+      "title": "Spatial Information Director",
+      "owner": "ui-ux-director",
+      "package_path": "references/spatial-information-director.md",
+      "aliases": [
+        "World anchored readouts",
+        "Spatial AR"
+      ],
+      "trigger": "A readout drifts from its referent or survives occlusion while the underlying action remains valid.",
+      "exclude": "If the marker is registered but people misinterpret the task, inspect instruction or sign design.",
+      "required_receipt": true,
+      "path": "ui-ux-director/references/spatial-information-director.md",
+      "studio": "ui-ux-director"
+    },
+    "material-history-director": {
+      "title": "Material History Director",
+      "owner": "3d-asset-director",
+      "package_path": "references/material-history-director.md",
+      "aliases": [
+        "Construction history",
+        "Repair chronology"
+      ],
+      "trigger": "A replacement inherits impossible damage, a patch lacks support or the assembly tells the wrong sequence of repairs.",
+      "exclude": "The legacy material history alias selects Shader Atlas for surface weathering. Grip changes require host policy.",
+      "required_receipt": true,
+      "path": "3d-asset-director/references/material-history-director.md",
+      "studio": "3d-asset-director"
+    },
+    "procedural-graphics-director": {
+      "title": "Procedural Graphics Director",
+      "owner": "shader-atlas",
+      "package_path": "references/procedural-graphics-director.md",
+      "aliases": [
+        "Procedural lettering",
+        "Surface ornament"
+      ],
+      "trigger": "A reveal loses a letter opening, or a surface pattern swims and changes apparent weight at distance.",
+      "exclude": "For an already stable shape with a ghost in the final image, compare history rejection.",
+      "required_receipt": true,
+      "path": "rendering-architect/references/procedural-graphics-director.md",
+      "studio": "rendering-architect"
     }
   },
   "ambiguous_aliases": {
@@ -2922,13 +3038,77 @@
       "path": "world-director/references/emotional-pacing-director.md",
       "package_path": "references/emotional-pacing-director.md",
       "required_receipt": true
+    },
+    "procedural-film-director": {
+      "kind": "capability",
+      "owner": "cinematography-director",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/procedural-film-director.md",
+      "package_path": "references/procedural-film-director.md",
+      "required_receipt": true
+    },
+    "attention-and-gaze-director": {
+      "kind": "capability",
+      "owner": "perception-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/attention-and-gaze-director.md",
+      "package_path": "references/attention-and-gaze-director.md",
+      "required_receipt": true
+    },
+    "motion-design-director": {
+      "kind": "capability",
+      "owner": "cinematography-director",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/motion-design-director.md",
+      "package_path": "references/motion-design-director.md",
+      "required_receipt": true
+    },
+    "physical-performance-director": {
+      "kind": "capability",
+      "owner": "motion-biomechanics-director",
+      "studio": "game-dev-techniques",
+      "path": "game-dev-techniques/references/physical-performance-director.md",
+      "package_path": "references/physical-performance-director.md",
+      "required_receipt": true
+    },
+    "optical-simulation-director": {
+      "kind": "capability",
+      "owner": "rendering-architect",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/optical-simulation-director.md",
+      "package_path": "references/optical-simulation-director.md",
+      "required_receipt": true
+    },
+    "spatial-information-director": {
+      "kind": "capability",
+      "owner": "ui-ux-director",
+      "studio": "ui-ux-director",
+      "path": "ui-ux-director/references/spatial-information-director.md",
+      "package_path": "references/spatial-information-director.md",
+      "required_receipt": true
+    },
+    "material-history-director": {
+      "kind": "capability",
+      "owner": "3d-asset-director",
+      "studio": "3d-asset-director",
+      "path": "3d-asset-director/references/material-history-director.md",
+      "package_path": "references/material-history-director.md",
+      "required_receipt": true
+    },
+    "procedural-graphics-director": {
+      "kind": "capability",
+      "owner": "shader-atlas",
+      "studio": "rendering-architect",
+      "path": "rendering-architect/references/procedural-graphics-director.md",
+      "package_path": "references/procedural-graphics-director.md",
+      "required_receipt": true
     }
   },
   "release_expectations": {
     "public_studios": 8,
     "roles": 32,
     "decision_keys": 31,
-    "capabilities": 78,
+    "capabilities": 86,
     "dedicated_eval_suites": 32
   }
 }

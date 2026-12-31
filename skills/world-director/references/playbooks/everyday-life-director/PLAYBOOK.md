@@ -33,6 +33,10 @@ Use Living Worlds for broad ambience or Encounter Director for intentional press
 
 [Optional cases](references/cases.md) · Does interrupted work resume when the helper or the observer returns?
 
+## Does a witness need to repeat the gesture?
+
+Look away while a shopkeeper closes a shutter. On return, a fastened latch may explain the change more naturally than another closing animation. Repeat a deliberate greeting only when the encounter has a reason to restart.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

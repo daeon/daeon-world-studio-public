@@ -45,6 +45,10 @@ Players cannot infer what the air or weather will do. Consult the [decision guid
 
 [Optional cases](references/cases.md) · Did the front move, or did the observer cross it faster?
 
+## Can the cloud opening be trusted?
+
+Follow the same edge from below and above while the wind advances. A clearing that follows the eye can imply a safe passage where none exists. Keep a physical field for gameplay visibility and test a purely decorative opening in replay.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

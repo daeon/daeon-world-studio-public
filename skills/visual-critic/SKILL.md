@@ -1,11 +1,13 @@
 ---
 name: visual-critic
-description: "Independently inspect delivered frames, motion legibility, frame-time budgets, deterministic replay divergence, UX research, player analytics, Simulation Lab experiments and evidence limitations. Use for independent QA, performance profiling, or replay verification; skip when authoring code, art, or production fixes directly."
+description: "Check cinematic transitions, interrupted sequences and optical boundaries. Independently inspect delivered frames, motion legibility, frame-time budgets, deterministic replay divergence, UX research, player analytics, Simulation Lab experiments and evidence limitations. Use for independent QA, performance profiling, or replay verification; skip when authoring code, art, or production fixes directly."
 ---
 
 # Verification Studio
 
 Reproduce the action and try to break the test. Distinguish matched state, delivered cues and a person’s judgment. Use [Simulation Lab](references/playbooks/replay-verification-director/references/lab.md) for controlled comparisons. For moving landmarks, risky choices or mobile traces, try the [ten paired experiments](references/playbooks/replay-verification-director/references/sundown-lab.md). Separate a detected defect from a player judgment. Compare [player journeys](references/playbooks/replay-verification-director/references/player-lab.md) when a faster finish may hide dependence on a hint. Replay an oblique pass and a reversal. A clean still cannot establish temporal stability or contact accuracy. Use the [descent lab](references/playbooks/replay-verification-director/references/descent-lab.md) for coupled terrain and movement. A clean end state may hide a lost frame. Try the [rendering experiments](references/playbooks/replay-verification-director/references/render-lab.md) and compare the earliest rejected cue against a second reference before accepting a speedup. Use the [return lab](references/playbooks/replay-verification-director/references/return-lab.md) for interrupted transitions and traces. Separate an ID match from a person recognizing the place.
+
+For a suspected seam run the [Cinematic Lab](references/playbooks/replay-verification-director/references/cinematic-lab.md). Separate an intact event trace, visible evidence of the event and a viewer’s interpretation.
 
 ## Choose a playbook
 

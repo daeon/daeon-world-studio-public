@@ -37,6 +37,10 @@ Players stop experimenting once rewards disappear. Consult the [decision guide](
 
 [Optional cases](references/cases.md) · What makes someone choose a second attempt with no score?
 
+## Would someone choose the longer take?
+
+Offer a replay after a close pass and leave the next launch immediate. A voluntary second attempt with a different line suggests curiosity. Repeated skips while trying to restart suggest friction. Keep the fast return independent of the replay.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

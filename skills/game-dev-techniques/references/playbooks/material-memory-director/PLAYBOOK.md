@@ -37,6 +37,10 @@ Use Environmental Causality for downstream event scope or Shader Atlas for a pur
 
 A fading wake can live in a rolling texture. A trail someone must follow home needs durable world coordinates.
 
+## Which event started the surface clock?
+
+Replace a tread, then replay the repair from another camera. The fresh surface should start once. Old marks may remain on the surrounding frame. If only the highlight resets on the cut, investigate the view history before changing retention.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

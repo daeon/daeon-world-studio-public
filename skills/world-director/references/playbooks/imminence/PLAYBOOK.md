@@ -87,6 +87,10 @@ If the encounter changes pace, ask Encounter Director when the threat becomes co
 
 A plume that announces a gust after commitment adds surprise. Move its first readable change upstream if players need a choice.
 
+## When should a reveal expire?
+
+A signal meant to announce a bridge feels wrong after a shortcut across it. Compare replaying the signal with allowing a witness to notice the arrival. If the player is already avoiding danger, test a quiet arrival first.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

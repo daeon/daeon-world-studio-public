@@ -43,3 +43,7 @@ If one patch fails, fix the source view or overlap before spending more on the r
 ## [Descent comparison](../../../game-director/references/descent.md)
 
 Bake stable rock structure. Keep transient frost separate when the same slab must thaw in the afternoon.
+
+## Can an old stain cross a new join?
+
+Inspect projected coverage over the original piece and the replacement separately. A later spill may span both. If an earlier scar repeats on the new piece, check shared UVs and projection cages before repainting either surface.

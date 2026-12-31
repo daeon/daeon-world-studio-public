@@ -1,0 +1,39 @@
+{
+  "schema": 2,
+  "outcomes": [
+    {
+      "id": "cause",
+      "question": "Does an upstream visitor see what releases the mill gate even after skipping the insert?",
+      "keys": ["procedural-film-director", "audio"],
+      "outcome_owner": "cinematography",
+      "preserve": ["mill.gateEvent", "input.skip"],
+      "reopen_if": "Skipping changes the release tick or opens a second gate",
+      "escalate_to": "runtime",
+      "checks": [
+        {"claim": "Only one release survives skip", "requires": "trace"},
+        {"claim": "A visitor can explain the release with sound off", "requires": "human"}
+      ]
+    },
+    {
+      "id": "choice",
+      "question": "Does the opening remain visible during a late turn away from the wheel?",
+      "keys": ["attention-and-gaze-director", "spatial-information-director"],
+      "outcome_owner": "perception",
+      "preserve": ["input.acceptedYaw", "route.downstream"],
+      "reopen_if": "The gate is hidden with gaze and the marker disabled",
+      "escalate_to": "world",
+      "checks": [{"claim": "The exit remains legible during reversal in portrait", "requires": "device"}]
+    },
+    {
+      "id": "recovery",
+      "question": "Does the edit restore the same route, pose and listener on skip, loss of focus or completion?",
+      "keys": ["motion-design-director", "replay"],
+      "outcome_owner": "cinematography",
+      "depends": ["cause", "choice"],
+      "preserve": ["host.contactTrace", "input.firstUsableTick", "listener.owner"],
+      "reopen_if": "A duplicate support event appears before the edit",
+      "escalate_to": "runtime",
+      "checks": [{"claim": "Uncut and edited paths share the same committed events", "requires": "trace"}]
+    }
+  ]
+}

@@ -41,6 +41,10 @@ Study · Ikar src/globe.js 139–187. Separate build, upload and fetch policies 
 
 [Optional cases](references/cases.md) · What must already be resident when the player turns back?
 
+## Which view must stay resident?
+
+A cinematic orbit may request a district the player will never enter. Skip at peak demand and immediately look back. If the ordinary route stalls, reserve the fallback view first and cancel speculative work. A cheaper shot may preserve more of the world.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

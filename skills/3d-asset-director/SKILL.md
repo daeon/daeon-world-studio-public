@@ -1,11 +1,13 @@
 ---
 name: 3d-asset-director
-description: "Choose and construct 3D geometry, UVs, rigs, collision proxies, texture baking, procedural specimens, and Gaussian splat layers. Use when mesh topology, articulation, baked maps, or asset representation changes; skip for scene lighting, material shader math, or runtime physics alone."
+description: "Trace construction and repair history. Choose and construct 3D geometry, UVs, rigs, collision proxies, texture baking, procedural specimens, and Gaussian splat layers. Use when mesh topology, articulation, baked maps, or asset representation changes; skip for scene lighting, material shader math, or runtime physics alone."
 ---
 
 # Asset Studio
 
 Compare a silhouette, a contact pose and a close view under moving light. A wrong joint needs a different intervention from a highlight trapped in paint. An ornate prop can promise a handhold. Compare its visible edge with the swept body before choosing a simpler proxy or a clearer silhouette. A climbing pole can reveal scale better than more triangles. Remove it in a matched view before funding a denser ridge. When a tower shimmers, compare its silhouette unlit at two projected sizes. A stable outline with crawling highlights implicates material filtering. Split geometry along natural occluders only if the saved work repays extra draws and seams. Compare silhouettes at playing distance across styles. Preserve the grip, pivot and contact points before carrying decorative detail into a cheaper mesh.
+
+For [material history](references/material-history-director.md), trace a replacement stone back to its supports. If it bears weight convincingly in silhouette, test the finish before adding more geometry.
 
 ## Choose a playbook
 
@@ -21,6 +23,7 @@ Compare a silhouette, a contact pose and a close view under moving light. A wron
 | Guide | Decision owner | Use when |
 |---|---|---|
 | [Perceptual Geometry](references/perceptual-geometry.md) | `asset` | A distant outline or contact surface matters more than an equally expensive patch nearby. |
+| [Material History Director](references/material-history-director.md) | `asset` | A replacement inherits impossible damage, a patch lacks support or the assembly tells the wrong sequence of repairs. |
 
 ## Boundaries
 

@@ -51,6 +51,10 @@ Choose a cheap readable flowing surface before investing in physical optics. Sep
 
 [Optional cases](references/cases.md) · Which layer lost information when the passes were combined?
 
+## Where did the bend enter the image?
+
+Place a foreground edge across a refracting region. A clean source and bent foreground suggest a composite or visibility error. A corrupted source at unchanged projection calls for an earlier comparison. A local effect may be expendable when the route is at risk.
+
 <!-- generated: capabilities -->
 ## Focused guides
 
@@ -63,6 +67,7 @@ Choose a cheap readable flowing surface before investing in physical optics. Sep
 - [Temporal Stability Director](references/temporal-stability-director.md) — A cue trails, crawls or doubles during motion.
 - [Illumination Systems](references/illumination-systems.md) — A shaded space loses readable contact or a shadow detaches as the sun moves.
 - [Perceptual Sampling](references/perceptual-sampling.md) — Small lights pulse or a fine cable vanishes between samples.
+- [Optical Simulation Director](references/optical-simulation-director.md) — A refractive region displaces a foreground edge, leaks across a boundary or loses its background.
 <!-- end: capabilities -->
 
 ## [Descent comparison](../game-director/references/descent.md)

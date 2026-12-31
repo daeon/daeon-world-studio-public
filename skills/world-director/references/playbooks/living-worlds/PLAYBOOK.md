@@ -91,6 +91,10 @@ Water, sand and air flow across a place at multiple scales: the broad route, the
 
 Climbers signal scale only if their pace and footing survive a close pass. Spend updates there before extending distant crowds.
 
+## Is the reveal in the place or the lens?
+
+Move sideways past a sunlit arch. A reflection can leave the view while the light source remains. If a person on the other side also needs a navigation cue, offer a physical silhouette instead of pinning the reflection to the screen.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

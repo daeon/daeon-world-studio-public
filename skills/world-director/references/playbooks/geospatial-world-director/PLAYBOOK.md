@@ -41,6 +41,10 @@ Study · Ikar src/geo.js and src/main.js 213–219. The startup corridor probe i
 
 [Optional cases](references/cases.md) · Do the two landmarks share a coordinate frame and height reference?
 
+## Is the summit visible from here?
+
+Compare a showcase view and the normal approach using the same surveyed position, height reference and bearing. A misleading reveal can come from a shifted horizon or vertical datum. Label an authored exaggeration and preserve navigable saddles.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

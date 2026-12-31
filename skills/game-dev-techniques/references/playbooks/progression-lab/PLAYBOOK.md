@@ -85,6 +85,10 @@ For a traversal, completing it safely and crossing faster test different abiliti
 
 [Optional cases](references/cases.md) · Did a second visit reveal a new choice or only pay again?
 
+## Does skipping change what was earned?
+
+Dismiss a ceremony just before and after a grant. Check inventory and retry eligibility against the same host receipt. If both agree and the player still doubts the grant, leave a persistent sign in the next ordinary view.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

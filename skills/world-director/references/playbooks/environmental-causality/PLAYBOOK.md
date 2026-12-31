@@ -49,6 +49,10 @@ An obstacle can divert a current and generate upstream warning, an eddy, surface
 
 [Optional cases](references/cases.md) · What should remain unaffected by the disturbance?
 
+## What could have marked the replacement?
+
+Compare sheltered and exposed supports installed before and after a flood. A shared old watermark on a new support needs an explanation such as reclaimed timber. Check the component timeline before adding randomness to the mask.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

@@ -115,3 +115,7 @@ For a new experience, a changed control or a confusing journey, ask how a first-
 ## [Descent comparison](references/descent.md)
 
 A guided sunset may reward progress. In free exploration, check whether backtracking accidentally rewinds the day.
+
+## When is a cut worth the interruption?
+
+Use [Cinematic Experience Studio](references/cinematic-experience.md) to compare the uncut approach and an optional insert. If skipping hides the only evidence of the change, put a consequence in the world. If the uninterrupted path tells the story better, keep the camera with the player.

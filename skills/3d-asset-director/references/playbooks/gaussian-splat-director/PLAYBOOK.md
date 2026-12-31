@@ -68,3 +68,7 @@ For a fixed historical view, retain captured illumination if it fits the intende
 ## [Descent comparison](../../../../game-director/references/descent.md)
 
 Survey gaps can look solid from the capture path. Fly across the baseline and inspect occlusion before assigning collision.
+
+## Is there enough captured depth for the move?
+
+Check the near edge of a column during a lateral lean. A beautiful frontal view may expose holes as the far wall appears. Try a shorter eye path if the story survives. If parallax carries the clue, fill the missing surface or acquire another angle.

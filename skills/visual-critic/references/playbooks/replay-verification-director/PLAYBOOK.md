@@ -59,6 +59,10 @@ Use the [simulation lab](references/lab.md) for repeatable Node experiments with
 
 [Optional cases](references/cases.md) · Can the comparison detect a repeated event with an unchanged final position?
 
+## What if the seam lasts a single frame?
+
+Run the [Cinematic Lab](references/cinematic-lab.md) and compare a direct seek with the forward pass at the same sample. Inspect the interval around each splice as well as the endpoint. An event trace can exonerate the host while leaving an optical leak open.
+
 <!-- generated: capabilities -->
 ## Focused guides
 

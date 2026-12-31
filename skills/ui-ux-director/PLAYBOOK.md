@@ -55,6 +55,10 @@ The right finish may be fewer controls, not more. A guide that tourists can invo
 
 [Optional cases](references/cases.md) · Did the player miss the destination, the action or the way back?
 
+## Does the label point where the action happens?
+
+Rotate the display while a world callout is held. The caption may move clear of a thumb. Its endpoint should stay on the same eligible contact. If the contact vanishes, expose an accessible alternative or cancel the preview without changing selection.
+
 <!-- generated: capabilities -->
 ## Focused guides
 
@@ -69,6 +73,7 @@ The right finish may be fewer controls, not more. A guide that tourists can invo
 - [Information Architecture Director](references/information-architecture-director.md) — A detour, deep link or cancellation loses the player’s place.
 - [Localization Director](references/localization-director.md) — Reading order, shaping or translation changes a live decision.
 - [Living Cartography](references/living-cartography.md) — The map looks familiar yet sends players to the wrong side of the bridge.
+- [Spatial Information Director](references/spatial-information-director.md) — A readout drifts from its referent or survives occlusion while the underlying action remains valid.
 <!-- end: capabilities -->
 
 ## [Descent comparison](../game-director/references/descent.md)

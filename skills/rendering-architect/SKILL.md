@@ -1,11 +1,13 @@
 ---
 name: rendering-architect
-description: "Choose rendering pipelines, shader/material math, material history and weathering, procedural GPU execution, detail streaming, visual taste targets, and authored cinematography shots. Use for visual representation and authored cameras; skip for continuous player-steering camera comfort (Experience Design) or independent build QA (Verification Studio)."
+description: "Direct procedural film, transitions, local optics and animated graphics. Choose rendering pipelines, shader/material math, material history and weathering, procedural GPU execution, detail streaming, visual taste targets, and authored cinematography shots. Use for visual representation and authored cameras; skip for continuous player-steering camera comfort (Experience Design) or independent build QA (Verification Studio)."
 ---
 
 # Visual Studio
 
 Find the first pass that loses a cue under an unchanged camera. If the exit is already missing during player steering, inspect framing in Experience Design. Keep authored shots here. Compare the approach with the establishing shot. If an attractive light steals the last readable turn, find which layer can yield. Freeze exposure and move the sun. If the path still pulses with a fixed sun, isolate shadow updates and history rejection. For a disappearing detail compare the fresh frame with the moving view. Use [Geometry Intelligence](references/geometry-intelligence.md) for missing shape, [Perceptual Sampling](references/perceptual-sampling.md) for lost coverage and [Temporal Stability](references/temporal-stability-director.md) for stale colour. Orbit the landmark during a half-finished transformation. Check whether a mark belongs to the surface or the lens before choosing its coordinates.
+
+When a cut feels wrong, inspect [what the shot establishes](references/procedural-film-director.md), then compare the seam without effects. A displaced edge may instead belong to a lens or an undersampled motif.
 
 ## Choose a playbook
 
@@ -40,6 +42,10 @@ Find the first pass that loses a cue under an unchanged camera. If the exit is a
 | [Perceptual Sampling](references/perceptual-sampling.md) | `rendering` | Small lights pulse or a fine cable vanishes between samples. |
 | [Artistic World Transformation](references/artistic-world-transformation.md) | `art` | A painted district loses its character as soon as the camera orbits. |
 | [Environmental Transition Director](references/environmental-transition-director.md) | `streaming` | Turning back halfway through a reveal duplicates the destination event. |
+| [Procedural Film Director](references/procedural-film-director.md) | `cinematography` | A sequence of clear actions leaves the cause of a change unclear, especially on skip or reordering. |
+| [Motion Design Director](references/motion-design-director.md) | `cinematography` | A change of shot jumps in scale or leaves optical fringes after the lens settles. |
+| [Optical Simulation Director](references/optical-simulation-director.md) | `rendering` | A refractive region displaces a foreground edge, leaks across a boundary or loses its background. |
+| [Procedural Graphics Director](references/procedural-graphics-director.md) | `shader` | A reveal loses a letter opening, or a surface pattern swims and changes apparent weight at distance. |
 
 ## Boundaries
 
